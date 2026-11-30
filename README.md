@@ -1,6 +1,6 @@
-# عروض VPS — Black Friday / Cyber Monday 2026
+# عروض VPS لهذا الأسبوع — Black Friday / Cyber Monday 2026
 
-دليل عربي بسيط لأفضل 9 عروض VPS في موسم Black Friday 2026، مع المواصفات وأكواد الخصم وتفاصيل التجديد وروابط المزوّدين.
+دليل عربي بسيط لأفضل 9 عروض VPS لهذا الأسبوع في موسم Black Friday 2026، مع المواصفات وأكواد الخصم وتفاصيل التجديد وروابط المزوّدين.
 
 [![معاينة الموقع](docs/preview.png)](https://hfip.github.io/vps-deals-2026/)
 
