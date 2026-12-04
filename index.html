@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>عروض VPS لهذا الأسبوع — حتى 30$ | 4 ديسمبر 2026</title>
   <meta name="description" content="دليل بسيط لـ19 عرض VPS مدفوع و5 استضافات مجانية، مع فلاتر سنوي/شهري وسعر حتى 30$ والأسعار بالدولار والريال.">
-  <meta name="theme-color" content="#f8fafc">
+  <meta name="theme-color" content="#f3f6f8">
   <link rel="canonical" href="https://hfip.github.io/vps-deals-2026/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="عروض VPS لهذا الأسبوع">
@@ -14,21 +14,19 @@
   <meta property="og:image" content="https://hfip.github.io/vps-deals-2026/docs/og.png">
   <meta property="og:url" content="https://hfip.github.io/vps-deals-2026/">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d4ed8'/%3E%3Cpath d='M18 23h28M18 32h28M18 41h28' stroke='white' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M18 23h28M18 32h28M18 41h28' stroke='white' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
   <style>
     :root {
-      --primary: #1d4ed8;
-      --primary-light: #eff6ff;
-      --accent: #ea580c;
-      --green: #059669;
-      --bg: #f8fafc;
+      --primary: #0f766e;
+      --primary-light: #d7f3ef;
+      --accent: #f59e0b;
+      --green: #16a34a;
+      --bg: #f3f6f8;
       --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
+      --text: #0f1f2b;
+      --muted: #5b6b78;
+      --border: #dfe6eb;
+      --shadow: 0 1px 2px rgba(15, 31, 43, 0.06), 0 8px 24px rgba(15, 31, 43, 0.07);
     }
 
     * {
@@ -38,15 +36,18 @@
     }
 
     body {
-      font-family: "Cairo", system-ui, -apple-system, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Arabic", "Geeza Pro", "Segoe UI", "Noto Sans Arabic", "Noto Naskh Arabic", Tahoma, Arial, sans-serif;
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.7;
+      font-size: 16px;
       padding: 24px 16px 48px;
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
     }
 
     .container {
-      max-width: 960px;
+      max-width: 860px;
       margin: 0 auto;
     }
 
@@ -58,44 +59,63 @@
       border: 1px solid #fcd34d;
       border-right: 4px solid #f59e0b;
       color: #78350f;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
+      line-height: 1.8;
       padding: 12px 16px;
-      border-radius: 10px;
+      border-radius: 12px;
       margin-bottom: 16px;
     }
 
     header {
-      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      background: linear-gradient(135deg, #0f766e 0%, #0e7490 55%, #1e40af 100%);
       color: #fff;
-      padding: 30px 24px;
-      border-radius: 16px;
-      margin-bottom: 28px;
+      padding: 26px 22px;
+      border-radius: 24px;
+      margin-bottom: 16px;
       text-align: center;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: auto -40px -70px auto;
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      pointer-events: none;
     }
 
     header h1 {
-      font-size: clamp(22px, 4vw, 28px);
+      position: relative;
+      z-index: 1;
+      font-size: clamp(22px, 4vw, 26px);
       font-weight: 800;
-      line-height: 1.45;
-      margin-bottom: 6px;
+      line-height: 1.35;
+      margin-bottom: 3px;
     }
 
     header .title-sub {
       display: block;
       margin-top: 3px;
-      color: #dbeafe;
-      font-size: 0.72em;
+      color: #d7f3ef;
+      font-size: 0.7em;
       font-weight: 700;
     }
 
     header .meta {
+      position: relative;
+      z-index: 1;
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 3px 16px;
-      font-size: 14px;
-      color: #dbeafe;
+      gap: 3px 15px;
+      font-size: 13.5px;
+      color: #e3f4f2;
       line-height: 1.9;
     }
 
@@ -104,12 +124,12 @@
     }
 
     .section-title {
-      font-size: 20px;
+      font-size: 19px;
       font-weight: 800;
       color: var(--text);
-      margin: 30px 0 14px;
-      padding-bottom: 8px;
-      border-bottom: 3px solid var(--primary);
+      margin: 26px 4px 12px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--border);
       display: flex;
       align-items: center;
       gap: 8px;
@@ -117,16 +137,16 @@
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(420px, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
     }
 
     .card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 17px 18px;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -143,18 +163,19 @@
     }
 
     .card-title {
-      font-size: 17px;
+      font-size: 16.5px;
       font-weight: 800;
       color: var(--text);
-      line-height: 1.5;
+      line-height: 1.45;
     }
 
     .badge {
-      font-size: 11px;
+      flex: 0 0 auto;
+      font-size: 11.5px;
       font-weight: 700;
       background: var(--primary-light);
       color: var(--primary);
-      padding: 3px 10px;
+      padding: 3px 9px;
       border-radius: 999px;
       white-space: nowrap;
     }
@@ -167,7 +188,7 @@
     .section-sub {
       margin: -6px 2px 14px;
       color: var(--muted);
-      font-size: 13px;
+      font-size: 13.5px;
       line-height: 1.8;
     }
 
@@ -179,21 +200,21 @@
 
     .billing-pill {
       display: inline-block;
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      border-radius: 5px;
+      background: var(--primary-light);
+      border: 1px solid #99f6e4;
+      border-radius: 6px;
       color: var(--primary);
-      font-size: 10.5px;
+      font-size: 11px;
       font-weight: 700;
-      line-height: 1.7;
+      line-height: 1.65;
       padding: 0 7px;
       white-space: nowrap;
     }
 
     .billing-pill.monthly {
-      background: #fff7ed;
-      border-color: #fed7aa;
-      color: #c2410c;
+      background: #fef3c7;
+      border-color: #fde68a;
+      color: #92400e;
     }
 
     .price-alt {
@@ -214,9 +235,9 @@
       margin-bottom: 8px;
       padding: 10px 12px;
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: 16px;
       background: #fff;
-      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+      box-shadow: var(--shadow);
     }
 
     .filter-group {
@@ -228,14 +249,14 @@
     }
 
     .filter-btn {
-      min-height: 28px;
-      padding: 0 9px;
+      min-height: 30px;
+      padding: 0 10px;
       border: 0;
-      border-radius: 6px;
+      border-radius: 7px;
       background: transparent;
       color: var(--muted);
       font-family: inherit;
-      font-size: 11.5px;
+      font-size: 12.5px;
       font-weight: 700;
       cursor: pointer;
     }
@@ -254,13 +275,13 @@
       display: flex;
       align-items: center;
       gap: 6px;
-      height: 34px;
-      padding: 0 9px;
+      height: 38px;
+      padding: 0 10px;
       border: 1px solid var(--border);
-      border-radius: 8px;
-      background: #f8fafc;
+      border-radius: 10px;
+      background: var(--bg);
       color: var(--muted);
-      font-size: 11.5px;
+      font-size: 12.5px;
       font-weight: 700;
     }
 
@@ -282,26 +303,26 @@
 
     .filter-search input {
       width: 100%;
-      height: 34px;
-      padding: 0 10px;
+      height: 38px;
+      padding: 0 11px;
       border: 1px solid var(--border);
-      border-radius: 8px;
+      border-radius: 10px;
       outline: 0;
-      background: #f8fafc;
+      background: var(--bg);
       color: var(--text);
       font-family: inherit;
-      font-size: 12px;
+      font-size: 13px;
     }
 
     .filter-search input:focus {
-      border-color: #93c5fd;
-      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.08);
+      border-color: #5eead4;
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
     }
 
     .filter-count {
       margin-inline-start: auto;
       color: var(--muted);
-      font-size: 11.5px;
+      font-size: 12.5px;
       font-weight: 700;
       white-space: nowrap;
     }
@@ -312,7 +333,7 @@
       background: transparent;
       color: var(--primary);
       font-family: inherit;
-      font-size: 11.5px;
+      font-size: 12.5px;
       font-weight: 700;
       cursor: pointer;
     }
@@ -324,7 +345,7 @@
     .filter-note {
       margin: 0 2px 14px;
       color: var(--muted);
-      font-size: 11.5px;
+      font-size: 12.5px;
       line-height: 1.7;
     }
 
@@ -340,10 +361,10 @@
       margin-top: 14px;
       padding: 30px 20px;
       border: 1px dashed var(--border);
-      border-radius: 12px;
+      border-radius: 16px;
       background: #fff;
       color: var(--muted);
-      font-size: 13px;
+      font-size: 13.5px;
       text-align: center;
     }
 
@@ -368,10 +389,10 @@
     }
 
     .price {
-      font-size: 16px;
+      font-size: 18px;
       font-weight: 800;
       color: var(--green);
-      margin: 2px 0 10px;
+      margin: 3px 0 10px;
     }
 
     .price {
@@ -389,13 +410,13 @@
 
     .price .sar {
       display: inline-block;
-      background: #f0fdfa;
+      background: var(--primary-light);
       border: 1px solid #99f6e4;
-      border-radius: 6px;
-      color: #0f766e;
-      font-size: 11.5px;
+      border-radius: 7px;
+      color: var(--primary);
+      font-size: 12px;
       font-weight: 700;
-      line-height: 1.7;
+      line-height: 1.65;
       padding: 0 7px;
       white-space: nowrap;
     }
@@ -403,7 +424,7 @@
     .currency-note {
       margin: -4px 2px 0;
       color: var(--muted);
-      font-size: 12.5px;
+      font-size: 13px;
       line-height: 1.8;
     }
 
@@ -412,14 +433,14 @@
     }
 
     .free-note {
-      background: #f0fdf4;
-      border: 1px solid #bbf7d0;
-      border-right: 4px solid #16a34a;
-      border-radius: 10px;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-right: 4px solid #10b981;
+      border-radius: 12px;
       color: #166534;
-      font-size: 13px;
-      line-height: 1.9;
-      padding: 12px 16px;
+      font-size: 13.5px;
+      line-height: 1.8;
+      padding: 13px 16px;
       margin-bottom: 14px;
     }
 
@@ -436,9 +457,9 @@
     }
 
     .details {
-      font-size: 13.5px;
+      font-size: 14.5px;
       color: var(--muted);
-      line-height: 1.9;
+      line-height: 1.8;
     }
 
     .details p {
@@ -477,10 +498,10 @@
       color: var(--primary);
       text-decoration: none;
       font-weight: 700;
-      font-size: 13.5px;
-      padding: 8px 12px;
-      border-radius: 8px;
-      border: 1px solid #bfdbfe;
+      font-size: 14px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid #99f6e4;
       margin-top: 12px;
       transition: background 0.15s, color 0.15s, border-color 0.15s;
     }
@@ -495,10 +516,11 @@
       background: #fff;
       border: 1px solid var(--border);
       border-right: 4px solid var(--accent);
-      border-radius: 10px;
+      border-radius: 16px;
       padding: 16px 18px;
       margin-top: 20px;
-      font-size: 14px;
+      font-size: 14.5px;
+      box-shadow: var(--shadow);
     }
 
     .info-box h3 {
@@ -520,11 +542,11 @@
     .disclaimer {
       background: #fff;
       border: 1px solid var(--border);
-      border-right: 4px solid #64748b;
-      border-radius: 10px;
+      border-right: 4px solid #94a3b8;
+      border-radius: 16px;
       padding: 16px 18px;
-      margin-top: 28px;
-      font-size: 13.5px;
+      margin-top: 24px;
+      font-size: 14px;
       color: var(--muted);
       break-inside: avoid;
       page-break-inside: avoid;
@@ -559,6 +581,12 @@
       text-align: center;
     }
 
+    @media (max-width: 720px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media (max-width: 600px) {
       body {
         padding: 16px 12px 36px;
@@ -569,8 +597,8 @@
       }
 
       header {
-        padding: 24px 18px;
-        margin-bottom: 22px;
+        padding: 22px 18px;
+        margin-bottom: 14px;
       }
 
       .section-title {
@@ -642,7 +670,7 @@
 <body>
   <div class="container">
     <header>
-      <h1>🔥 عروض VPS لهذا الأسبوع<span class="title-sub">تقرير 4 ديسمبر 2026 · عروض سنوية وشهرية حتى 30$</span></h1>
+      <h1>🔥 عروض VPS لهذا الأسبوع<span class="title-sub">تقرير 4 ديسمبر 2026 · حتى 30$</span></h1>
       <div class="meta">
         <span>🗓 آخر تحديث: الجمعة 4 ديسمبر 2026</span>
         <span>📌 19 عرضًا مدفوعًا + 5 مجانيات</span>
@@ -691,7 +719,7 @@
             <div class="card-title">🇺🇸 CometVPS <span class="plan-name">Storage 250GB</span></div>
             <span class="badge hot">250GB HDD</span>
           </div>
-          <div class="price"><bdi>$19.99</bdi> <span class="sar">≈ 74.96 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$19.99</bdi> <span class="sar">≈ 74.96 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 250 GB HDD · 2 TB نقل</bdi></p>
@@ -711,7 +739,7 @@
             <div class="card-title">🇺🇸 ServerHost <span class="plan-name">4GB KVM</span></div>
             <span class="badge hot">أفضل قيمة</span>
           </div>
-          <div class="price"><bdi>$27.99</bdi> <span class="sar">≈ 104.96 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$27.99</bdi> <span class="sar">≈ 104.96 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>2 vCPU · 4 GB RAM · 60 GB NVMe · نقل غير محدود</bdi></p>
@@ -731,7 +759,7 @@
             <div class="card-title">🇺🇸 ServerHost <span class="plan-name">2GB KVM</span></div>
             <span class="badge">2GB RAM</span>
           </div>
-          <div class="price"><bdi>$16.99</bdi> <span class="sar">≈ 63.71 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$16.99</bdi> <span class="sar">≈ 63.71 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU · 2 GB RAM · 30 GB NVMe · نقل غير محدود</bdi></p>
@@ -751,7 +779,7 @@
             <div class="card-title">🌍 SmartHost <span class="plan-name">Ryzen 9900X</span></div>
             <span class="badge">Ryzen 9900X</span>
           </div>
-          <div class="price"><bdi>$15.95</bdi> <span class="sar">≈ 59.81 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$15.95</bdi> <span class="sar">≈ 59.81 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU (+1 بالطلب) · 1 GB DDR5 · 25 GB Gen4 NVMe · 2 TB</bdi></p>
@@ -771,7 +799,7 @@
             <div class="card-title">🇺🇸 CometVPS <span class="plan-name">Standard 1GB</span></div>
             <span class="badge">4 مواقع</span>
           </div>
-          <div class="price"><bdi>$12.99</bdi> <span class="sar">≈ 48.71 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$12.99</bdi> <span class="sar">≈ 48.71 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU Xeon E5 · 1 GB RAM · 20 GB NVMe · 2 TB</bdi></p>
@@ -791,7 +819,7 @@
             <div class="card-title">🇺🇸 D4 Networks <span class="plan-name">KVM 2GB</span></div>
             <span class="badge">2Gbps</span>
           </div>
-          <div class="price"><bdi>$28.00</bdi> <span class="sar">≈ 105.00 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$28.00</bdi> <span class="sar">≈ 105.00 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU · 2 GB RAM · 40 GB NVMe (15K IOPS) · 2 TB</bdi></p>
@@ -811,7 +839,7 @@
             <div class="card-title">🇩🇪 Servitro <span class="plan-name">Virtual-1</span></div>
             <span class="badge hot">4GB RAM</span>
           </div>
-          <div class="price"><bdi>$20.00</bdi> <span class="sar">≈ 75.00 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$20.00</bdi> <span class="sar">≈ 75.00 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU EPYC 7763 · 4 GB RAM · 25 GB SSD · 1 TB</bdi></p>
@@ -831,7 +859,7 @@
             <div class="card-title">🇺🇸 CloudCone <span class="plan-name">SSD VPS 1</span></div>
             <span class="badge">4TB نقل</span>
           </div>
-          <div class="price"><bdi>$28.00</bdi> <span class="sar">≈ 105.00 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$28.00</bdi> <span class="sar">≈ 105.00 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>2 vCPU · 1 GB RAM · 30 GB SSD RAID-10 · 4 TB</bdi></p>
@@ -851,7 +879,7 @@
             <div class="card-title">🌍 SmartHost <span class="plan-name">Basic KVM</span></div>
             <span class="badge hot">اختيار المحرر</span>
           </div>
-          <div class="price"><bdi>$10.95</bdi> <span class="sar">≈ 41.06 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$10.95</bdi> <span class="sar">≈ 41.06 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 10 GB NVMe · 1 TB (تتضاعف بالتعليق)</bdi></p>
@@ -871,7 +899,7 @@
             <div class="card-title">🇺🇸 SoftShellWeb <span class="plan-name">SLC 1GB</span></div>
             <span class="badge">10Gbps</span>
           </div>
-          <div class="price"><bdi>$21.95</bdi> <span class="sar">≈ 82.31 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$21.95</bdi> <span class="sar">≈ 82.31 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU Xeon Gold · 1 GB RAM · 20 GB SSD · 2.5 TB</bdi></p>
@@ -891,7 +919,7 @@
             <div class="card-title">🇳🇱 SoftShellWeb <span class="plan-name">AMS 1GB</span></div>
             <span class="badge">أوروبا</span>
           </div>
-          <div class="price"><bdi>$21.95</bdi> <span class="sar">≈ 82.31 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$21.95</bdi> <span class="sar">≈ 82.31 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB ECC · 20 GB SSD · 2 TB</bdi></p>
@@ -911,7 +939,7 @@
             <div class="card-title">🇺🇸 RackNerd <span class="plan-name">1GB KVM</span></div>
             <span class="badge">سمعة قوية</span>
           </div>
-          <div class="price"><bdi>$21.99</bdi> <span class="sar">≈ 82.46 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$21.99</bdi> <span class="sar">≈ 82.46 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 20 GB SSD · 3 TB</bdi></p>
@@ -931,7 +959,7 @@
             <div class="card-title">🇩🇪 Servitro <span class="plan-name">$1 Server</span></div>
             <span class="badge">أوروبا</span>
           </div>
-          <div class="price"><bdi>$12.00</bdi> <span class="sar">≈ 45.00 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          <div class="price"><bdi>$12.00</bdi> <span class="sar">≈ 45.00 ر.س</span> <small>/ سنة</small></div>
           
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU EPYC 7763 · 1 GB RAM · 10 GB NVMe · 1 TB</bdi></p>
@@ -951,7 +979,7 @@
             <div class="card-title">🇺🇸 CrownCloud <span class="plan-name">KVM HDD 1</span></div>
             <span class="badge">50GB HDD</span>
           </div>
-          <div class="price"><bdi>$5.00</bdi> <span class="sar">≈ 18.75 ر.س</span> <small>/ شهر</small> <span class="billing-pill monthly">شهري</span></div>
+          <div class="price"><bdi>$5.00</bdi> <span class="sar">≈ 18.75 ر.س</span> <small>/ شهر</small></div>
           <p class="price-alt">≈ <bdi>$60.00 / سنة</bdi> · ≈ <bdi>225.00 ر.س</bdi></p>
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>2 vCPU · 1 GB RAM · 50 GB HDD · 1 TB</bdi></p>
@@ -971,7 +999,7 @@
             <div class="card-title">🇬🇧 DataPasa <span class="plan-name">VPS-2 London</span></div>
             <span class="badge hot">أرخص 2GB</span>
           </div>
-          <div class="price"><bdi>$3.54</bdi> <span class="sar">≈ 13.28 ر.س</span> <small>/ شهر</small> <span class="billing-pill monthly">شهري</span></div>
+          <div class="price"><bdi>$3.54</bdi> <span class="sar">≈ 13.28 ر.س</span> <small>/ شهر</small></div>
           <p class="price-alt">≈ <bdi>$42.48 / سنة</bdi> · ≈ <bdi>159.30 ر.س</bdi></p>
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU · 2 GB RAM · 32 GB NVMe · 32 TB (FUP)</bdi></p>
@@ -991,7 +1019,7 @@
             <div class="card-title">🇺🇸 Godlike.host <span class="plan-name">Nitro 1</span></div>
             <span class="badge">5TB نقل</span>
           </div>
-          <div class="price"><bdi>$4.00</bdi> <span class="sar">≈ 15.00 ر.س</span> <small>/ شهر</small> <span class="billing-pill monthly">شهري</span></div>
+          <div class="price"><bdi>$4.00</bdi> <span class="sar">≈ 15.00 ر.س</span> <small>/ شهر</small></div>
           <p class="price-alt">≈ <bdi>$48.00 / سنة</bdi> · ≈ <bdi>180.00 ر.س</bdi></p>
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU EPYC 75F3 · 2 GB RAM · 30 GB NVMe · 5 TB</bdi></p>
@@ -1011,7 +1039,7 @@
             <div class="card-title">🇰🇷 Datascale <span class="plan-name">Micro Seoul</span></div>
             <span class="badge">آسيا</span>
           </div>
-          <div class="price"><bdi>$6.00</bdi> <span class="sar">≈ 22.50 ر.س</span> <small>/ شهر</small> <span class="billing-pill monthly">شهري</span></div>
+          <div class="price"><bdi>$6.00</bdi> <span class="sar">≈ 22.50 ر.س</span> <small>/ شهر</small></div>
           <p class="price-alt">≈ <bdi>$72.00 / سنة</bdi> · ≈ <bdi>270.00 ر.س</bdi></p>
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>2 vCPU EPYC · 2 GB RAM · 40 GB SSD · 1 TB</bdi></p>
@@ -1031,7 +1059,7 @@
             <div class="card-title">🇺🇸 CloudServer <span class="plan-name">1GB KVM</span></div>
             <span class="badge">5TB نقل</span>
           </div>
-          <div class="price"><bdi>$4.00</bdi> <span class="sar">≈ 15.00 ر.س</span> <small>/ شهر</small> <span class="billing-pill monthly">شهري</span></div>
+          <div class="price"><bdi>$4.00</bdi> <span class="sar">≈ 15.00 ر.س</span> <small>/ شهر</small></div>
           <p class="price-alt">≈ <bdi>$48.00 / سنة</bdi> · ≈ <bdi>180.00 ر.س</bdi></p>
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 25 GB SSD RAID-10 · 5 TB</bdi></p>
@@ -1051,7 +1079,7 @@
             <div class="card-title">🇺🇸 BuyVM <span class="plan-name">Slice 1024</span></div>
             <span class="badge">نقل غير محدود</span>
           </div>
-          <div class="price"><bdi>$3.50</bdi> <span class="sar">≈ 13.13 ر.س</span> <small>/ شهر</small> <span class="billing-pill monthly">شهري</span></div>
+          <div class="price"><bdi>$3.50</bdi> <span class="sar">≈ 13.13 ر.س</span> <small>/ شهر</small></div>
           <p class="price-alt">≈ <bdi>$42.00 / سنة</bdi> · ≈ <bdi>157.50 ر.س</bdi></p>
           <div class="details">
             <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 20 GB SSD · نقل غير محدود</bdi></p>
