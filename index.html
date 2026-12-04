@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>عروض VPS لهذا الأسبوع — Black Friday / Cyber Monday 2026</title>
-  <meta name="description" content="دليل بسيط لأفضل 12 عرض VPS مدفوع و5 استضافات مجانية في Black Friday 2026، مع المواصفات وأكواد الخصم والأسعار بالدولار والريال.">
+  <title>عروض VPS لهذا الأسبوع — حتى 30$ | 4 ديسمبر 2026</title>
+  <meta name="description" content="دليل بسيط لـ19 عرض VPS مدفوع و5 استضافات مجانية، مع فلاتر سنوي/شهري وسعر حتى 30$ والأسعار بالدولار والريال.">
   <meta name="theme-color" content="#f8fafc">
   <link rel="canonical" href="https://hfip.github.io/vps-deals-2026/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="عروض VPS لهذا الأسبوع">
-  <meta property="og:title" content="عروض VPS لهذا الأسبوع — Black Friday 2026">
-  <meta property="og:description" content="12 عرض VPS مدفوع و5 استضافات مجانية مختارة، مع المواصفات وأكواد الخصم والأسعار بالدولار والريال.">
+  <meta property="og:title" content="عروض VPS لهذا الأسبوع — حتى 30$ | 4 ديسمبر 2026">
+  <meta property="og:description" content="19 عرض VPS مدفوع و5 استضافات مجانية، مع فلاتر سنوي/شهري وسعر حتى 30$.">
   <meta property="og:image" content="https://hfip.github.io/vps-deals-2026/docs/og.png">
   <meta property="og:url" content="https://hfip.github.io/vps-deals-2026/">
   <meta name="twitter:card" content="summary_large_image">
@@ -85,9 +85,8 @@
       display: block;
       margin-top: 3px;
       color: #dbeafe;
-      font-size: 0.8em;
+      font-size: 0.72em;
       font-weight: 700;
-      direction: ltr;
     }
 
     header .meta {
@@ -163,6 +162,209 @@
     .badge.hot {
       background: #fff7ed;
       color: #c2410c;
+    }
+
+    .section-sub {
+      margin: -6px 2px 14px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .plan-name {
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .billing-pill {
+      display: inline-block;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      border-radius: 5px;
+      color: var(--primary);
+      font-size: 10.5px;
+      font-weight: 700;
+      line-height: 1.7;
+      padding: 0 7px;
+      white-space: nowrap;
+    }
+
+    .billing-pill.monthly {
+      background: #fff7ed;
+      border-color: #fed7aa;
+      color: #c2410c;
+    }
+
+    .price-alt {
+      margin: -5px 0 8px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .filters {
+      position: sticky;
+      top: 12px;
+      z-index: 30;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 8px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    .filter-group {
+      display: flex;
+      gap: 3px;
+      padding: 3px;
+      border-radius: 8px;
+      background: #f1f5f9;
+    }
+
+    .filter-btn {
+      min-height: 28px;
+      padding: 0 9px;
+      border: 0;
+      border-radius: 6px;
+      background: transparent;
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .filter-btn span {
+      font-size: 9px;
+      opacity: 0.7;
+    }
+
+    .filter-btn.is-active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .filter-field {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      height: 34px;
+      padding: 0 9px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: #f8fafc;
+      color: var(--muted);
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+
+    .filter-field select {
+      border: 0;
+      outline: 0;
+      background: transparent;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .filter-search {
+      flex: 1 1 170px;
+      min-width: 145px;
+    }
+
+    .filter-search input {
+      width: 100%;
+      height: 34px;
+      padding: 0 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      outline: 0;
+      background: #f8fafc;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 12px;
+    }
+
+    .filter-search input:focus {
+      border-color: #93c5fd;
+      box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.08);
+    }
+
+    .filter-count {
+      margin-inline-start: auto;
+      color: var(--muted);
+      font-size: 11.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .filter-reset {
+      padding: 4px;
+      border: 0;
+      background: transparent;
+      color: var(--primary);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .filter-reset:hover {
+      text-decoration: underline;
+    }
+
+    .filter-note {
+      margin: 0 2px 14px;
+      color: var(--muted);
+      font-size: 11.5px;
+      line-height: 1.7;
+    }
+
+    .offer-card.is-hidden {
+      display: none;
+    }
+
+    .no-results {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      margin-top: 14px;
+      padding: 30px 20px;
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      background: #fff;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .no-results strong {
+      color: var(--text);
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
     }
 
     .price {
@@ -376,6 +578,20 @@
         margin-top: 26px;
       }
 
+      .filters {
+        position: static;
+        padding: 9px;
+      }
+
+      .filter-search {
+        flex-basis: 100%;
+        order: 3;
+      }
+
+      .filter-count {
+        margin-inline-start: 0;
+      }
+
       .card {
         padding: 15px 16px;
       }
@@ -426,258 +642,434 @@
 <body>
   <div class="container">
     <header>
-      <h1>🔥 عروض VPS لهذا الأسبوع<span class="title-sub">Black Friday / Cyber Monday 2026</span></h1>
+      <h1>🔥 عروض VPS لهذا الأسبوع<span class="title-sub">تقرير 4 ديسمبر 2026 · عروض سنوية وشهرية حتى 30$</span></h1>
       <div class="meta">
-        <span>🗓 آخر تحديث: الاثنين 30 نوفمبر 2026</span>
-        <span>📌 12 عرضًا مدفوعًا + 5 مجانيات</span>
-        <span>💵 أقل سعر يبدأ من <bdi>$8.99 / سنة</bdi></span>
+        <span>🗓 آخر تحديث: الجمعة 4 ديسمبر 2026</span>
+        <span>📌 19 عرضًا مدفوعًا + 5 مجانيات</span>
+        <span>💵 أقل سعر يبدأ من <bdi>$3.50 / شهر</bdi></span>
       </div>
     </header>
 
     <div class="update-banner">
       <span>⚡</span>
-      <span><strong>عروض محدودة:</strong> بعض عروض Cyber Monday تنتهي الليلة عند <bdi>23:59 EST/CST</bdi>. تحقق من السعر والتجديد في صفحة المزوّد قبل الدفع.</span>
+      <span><strong>تحديث أسبوعي:</strong> عروض Black Friday انتهت معظمها. المعروض هنا هو الباقي فعليًا هذا الأسبوع، وبحد أقصى 30$ للدورة. تحقق من السعر والتجديد قبل الدفع.</span>
     </div>
 
     <p class="currency-note"><strong>ملاحظة العملة:</strong> الأسعار بالدولار الأمريكي، وما يعادلها تقريبيًا بالريال السعودي بسعر <bdi>1$ = 3.75 ر.س</bdi>.</p>
 
-    <h2 class="section-title">🏆 أفضل عروض VPS لهذا الأسبوع</h2>
-    <div class="grid">
+    <h2 class="section-title" id="paid-offers">💳 عروض VPS المدفوعة</h2>
+    <p class="section-sub">13 عرضًا سنويًا + 6 عروض شهرية · كل الأسعار المعروضة 30$ أو أقل حسب دورة الفوترة.</p>
 
-      <article class="card">
+    <div class="filters" id="filters" aria-label="تصفية عروض VPS">
+      <div class="filter-group" role="group" aria-label="دورة الفوترة">
+        <button type="button" class="filter-btn is-active" data-cycle="all" aria-pressed="true">الكل <span>19</span></button>
+        <button type="button" class="filter-btn" data-cycle="annual" aria-pressed="false">سنوي <span>13</span></button>
+        <button type="button" class="filter-btn" data-cycle="monthly" aria-pressed="false">شهري <span>6</span></button>
+      </div>
+      <label class="filter-field">السعر
+        <select id="priceFilter" aria-label="الحد الأقصى للسعر">
+          <option value="30" selected>حتى 30$</option>
+          <option value="20">حتى 20$</option>
+          <option value="10">حتى 10$</option>
+          <option value="all">كل الأسعار</option>
+        </select>
+      </label>
+      <label class="filter-search">
+        <span class="sr-only">البحث في العروض</span>
+        <input type="search" id="providerSearch" placeholder="ابحث عن مزوّد أو خطة…" autocomplete="off">
+      </label>
+      <span class="filter-count" id="filterCount" aria-live="polite">19 من 19</span>
+      <button type="button" class="filter-reset" id="resetFilters">مسح</button>
+    </div>
+    <p class="filter-note">الفلتر يطبق على السعر المعروض حسب الدورة؛ عرض «شهري» يُقارن بسعره الشهري وليس معادله السنوي.</p>
+
+    <div class="grid" id="offersGrid">
+
+      <article class="card offer-card" data-billing="annual" data-price="19.99" data-provider="CometVPS" data-search="CometVPS Storage 250GB دنفر — الولايات المتحدة · IPv4 + IPv6 250GB HDD 1 vCPU · 1 GB RAM · 250 GB HDD · 2 TB نقل بدون كود · ينتهي 6 ديسمبر">
         <div>
           <div class="card-header">
-            <div class="card-title">🌍 SmartHost</div>
-            <span class="badge">اختيار المحرر</span>
+            <div class="card-title">🇺🇸 CometVPS <span class="plan-name">Storage 250GB</span></div>
+            <span class="badge hot">250GB HDD</span>
           </div>
-          <div class="price"><bdi>$10.95</bdi> <span class="sar">≈ 41.06 ر.س</span> <small>/ سنة</small></div>
+          <div class="price"><bdi>$19.99</bdi> <span class="sar">≈ 74.96 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
           <div class="details">
-            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 10 GB NVMe · 1 TB نقل</bdi></p>
-            <p><strong>الموقع:</strong> عالمي — أكثر من 30 موقعًا (لاس فيغاس، هونغ كونغ، طوكيو، سنغافورة، فرانكفورت، لندن، كندا…)</p>
-            <p><strong>ميزة إضافية:</strong> مضاعفة مجانية بالتعليق في موضوع العرض · IPv4 + IPv6</p>
-            <p><strong>النوع:</strong> KVM / SolusVM · Root كامل · Linux/Windows · تفعيل فوري</p>
-            <p><strong>كود الخصم:</strong> <span class="code">BF2026-LLRF</span></p>
-            <p><strong>التجديد:</strong> بنفس السعر · العرض حتى 15 ديسمبر</p>
-            <p class="verdict"><strong>الخلاصة:</strong> أفضل قيمة إجمالًا. مرونة جغرافية كبيرة وسعر تجديد ثابت، من مزوّد فعّال على LET منذ 1998.</p>
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 250 GB HDD · 2 TB نقل</bdi></p>
+            <p><strong>الموقع:</strong> دنفر — الولايات المتحدة · IPv4 + IPv6</p>
+            <p><strong>النوع:</strong> KVM · Root كامل · 1Gbps</p>
+            <p><strong>العرض:</strong> بدون كود · ينتهي 6 ديسمبر</p>
+            <p><strong>التجديد:</strong> غير موضّح</p>
+            <p class="verdict"><strong>الخلاصة:</strong> أكبر مساحة بسعر سنوي زهيد، مناسبة للتخزين والاستخدامات الخفيفة.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://cometvps.com/black-friday" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض CometVPS</a>
+      </article>
+
+      <article class="card offer-card" data-billing="annual" data-price="27.99" data-provider="ServerHost" data-search="ServerHost 4GB KVM 7 مواقع — أمريكا / كندا / أوروبا أفضل قيمة 2 vCPU · 4 GB RAM · 60 GB NVMe · نقل غير محدود بدون كود">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇺🇸 ServerHost <span class="plan-name">4GB KVM</span></div>
+            <span class="badge hot">أفضل قيمة</span>
+          </div>
+          <div class="price"><bdi>$27.99</bdi> <span class="sar">≈ 104.96 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>2 vCPU · 4 GB RAM · 60 GB NVMe · نقل غير محدود</bdi></p>
+            <p><strong>الموقع:</strong> 7 مواقع — أمريكا / كندا / أوروبا</p>
+            <p><strong>النوع:</strong> KVM · Root عبر SSH · 1Gbps</p>
+            <p><strong>العرض:</strong> بدون كود</p>
+            <p><strong>التجديد:</strong> غير معلن</p>
+            <p class="verdict"><strong>الخلاصة:</strong> أفضل توازن رام ومساحة في التقرير، مع نقل غير محدود.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://serverhost.com/sale/2026/leb-ads.html" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض ServerHost</a>
+      </article>
+
+      <article class="card offer-card" data-billing="annual" data-price="16.99" data-provider="ServerHost" data-search="ServerHost 2GB KVM أمريكا / كندا / أوروبا 2GB RAM 1 vCPU · 2 GB RAM · 30 GB NVMe · نقل غير محدود بدون كود">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇺🇸 ServerHost <span class="plan-name">2GB KVM</span></div>
+            <span class="badge">2GB RAM</span>
+          </div>
+          <div class="price"><bdi>$16.99</bdi> <span class="sar">≈ 63.71 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 2 GB RAM · 30 GB NVMe · نقل غير محدود</bdi></p>
+            <p><strong>الموقع:</strong> أمريكا / كندا / أوروبا</p>
+            <p><strong>النوع:</strong> KVM · Root عبر SSH · 1Gbps</p>
+            <p><strong>العرض:</strong> بدون كود</p>
+            <p><strong>التجديد:</strong> غير معلن</p>
+            <p class="verdict"><strong>الخلاصة:</strong> أرخص خيار موثوق بـ 2GB رام و30GB NVMe.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://serverhost.com/sale/2026/leb-ads.html" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض ServerHost</a>
+      </article>
+
+      <article class="card offer-card" data-billing="annual" data-price="15.95" data-provider="SmartHost" data-search="SmartHost Ryzen 9900X 30+ موقعًا — آسيا وأوروبا وأمريكا Ryzen 9900X 1 vCPU (+1 بالطلب) · 1 GB DDR5 · 25 GB Gen4 NVMe · 2 TB كود BF2026-VCXV · حتى 15 ديسمبر">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🌍 SmartHost <span class="plan-name">Ryzen 9900X</span></div>
+            <span class="badge">Ryzen 9900X</span>
+          </div>
+          <div class="price"><bdi>$15.95</bdi> <span class="sar">≈ 59.81 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU (+1 بالطلب) · 1 GB DDR5 · 25 GB Gen4 NVMe · 2 TB</bdi></p>
+            <p><strong>الموقع:</strong> 30+ موقعًا — آسيا وأوروبا وأمريكا</p>
+            <p><strong>النوع:</strong> KVM / SolusVM · Root كامل · IPv4 + IPv6</p>
+            <p><strong>العرض:</strong> كود BF2026-VCXV · حتى 15 ديسمبر</p>
+            <p><strong>التجديد:</strong> ثابت بنفس السعر</p>
+            <p class="verdict"><strong>الخلاصة:</strong> معالج حديث ومساحة NVMe أكبر، مع مرونة مواقع كبيرة.</p>
           </div>
         </div>
         <a class="deal-link" href="https://lowendtalk.com/discussion/224205" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض SmartHost</a>
       </article>
 
-      <article class="card">
+      <article class="card offer-card" data-billing="annual" data-price="12.99" data-provider="CometVPS" data-search="CometVPS Standard 1GB شيكاغو، دالاس، دنفر، سياتل 4 مواقع 1 vCPU Xeon E5 · 1 GB RAM · 20 GB NVMe · 2 TB بدون كود · ينتهي 6 ديسمبر">
         <div>
           <div class="card-header">
-            <div class="card-title">🇩🇪 Servitro</div>
-            <span class="badge">أفضل قيمة أوروبية</span>
+            <div class="card-title">🇺🇸 CometVPS <span class="plan-name">Standard 1GB</span></div>
+            <span class="badge">4 مواقع</span>
           </div>
-          <div class="price"><bdi>$12.00</bdi> <span class="sar">≈ 45.00 ر.س</span> <small>/ سنة</small></div>
+          <div class="price"><bdi>$12.99</bdi> <span class="sar">≈ 48.71 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
           <div class="details">
-            <p><strong>المواصفات:</strong> <bdi>1 vCPU EPYC 7763 · 1 GB DDR4 · 10 GB NVMe · 1 TB نقل</bdi></p>
-            <p><strong>الموقع:</strong> ألمانيا — فرانكفورت · IPv4 + /64 IPv6</p>
-            <p><strong>النوع:</strong> KVM / VirtFusion · Root كامل · Linux/Windows أو ISO خاص</p>
-            <p><strong>ميزة إضافية:</strong> مضاعفة vCPU والقرص مجانًا بفتح تذكرة وذكر عرض LowEndBox ← <bdi>2 vCPU / 20 GB</bdi></p>
-            <p><strong>التجديد:</strong> بنفس السعر · ضمان استرداد 7 أيام</p>
-            <p class="verdict"><strong>الخلاصة:</strong> الأقرب لأوروبا وأفضل قيمة عند تفعيل المضاعفة. بدون كود خصم.</p>
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU Xeon E5 · 1 GB RAM · 20 GB NVMe · 2 TB</bdi></p>
+            <p><strong>الموقع:</strong> شيكاغو، دالاس، دنفر، سياتل</p>
+            <p><strong>النوع:</strong> KVM · Root كامل · 1Gbps · IPv4 + IPv6</p>
+            <p><strong>العرض:</strong> بدون كود · ينتهي 6 ديسمبر</p>
+            <p><strong>التجديد:</strong> غير موضّح</p>
+            <p class="verdict"><strong>الخلاصة:</strong> الأرخص مع NVMe في التقرير، و4 مواقع أمريكية.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://cometvps.com/black-friday" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض CometVPS</a>
+      </article>
+
+      <article class="card offer-card" data-billing="annual" data-price="28.0" data-provider="D4 Networks" data-search="D4 Networks KVM 2GB الولايات المتحدة / هولندا · IPv4 + /64 IPv6 2Gbps 1 vCPU · 2 GB RAM · 40 GB NVMe (15K IOPS) · 2 TB كود I9BK22TZ4R · 10 نسخ/موقع">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇺🇸 D4 Networks <span class="plan-name">KVM 2GB</span></div>
+            <span class="badge">2Gbps</span>
+          </div>
+          <div class="price"><bdi>$28.00</bdi> <span class="sar">≈ 105.00 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 2 GB RAM · 40 GB NVMe (15K IOPS) · 2 TB</bdi></p>
+            <p><strong>الموقع:</strong> الولايات المتحدة / هولندا · IPv4 + /64 IPv6</p>
+            <p><strong>النوع:</strong> KVM · Root كامل · 2Gbps (دالاس 3Gbps)</p>
+            <p><strong>العرض:</strong> كود I9BK22TZ4R · 10 نسخ/موقع</p>
+            <p><strong>التجديد:</strong> بنفس السعر</p>
+            <p class="verdict"><strong>الخلاصة:</strong> شبكة سريعة ومزوّد منذ 2014، مع NVMe عالي الأداء.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://lowendtalk.com/discussion/224365" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض D4 Networks</a>
+      </article>
+
+      <article class="card offer-card" data-billing="annual" data-price="20.0" data-provider="Servitro" data-search="Servitro Virtual-1 فرانكفورت — ألمانيا 4GB RAM 1 vCPU EPYC 7763 · 4 GB RAM · 25 GB SSD · 1 TB كود S8KQX51KF6 (بدل 44$)">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇩🇪 Servitro <span class="plan-name">Virtual-1</span></div>
+            <span class="badge hot">4GB RAM</span>
+          </div>
+          <div class="price"><bdi>$20.00</bdi> <span class="sar">≈ 75.00 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU EPYC 7763 · 4 GB RAM · 25 GB SSD · 1 TB</bdi></p>
+            <p><strong>الموقع:</strong> فرانكفورت — ألمانيا</p>
+            <p><strong>النوع:</strong> KVM / VirtFusion · Root كامل · ISO خاص · 10Gbps</p>
+            <p><strong>العرض:</strong> كود S8KQX51KF6 (بدل 44$)</p>
+            <p><strong>التجديد:</strong> غير معلن</p>
+            <p class="verdict"><strong>الخلاصة:</strong> أعلى رام بأقل سعر سنوي؛ أفضل خيار أوروبي في التقرير.</p>
           </div>
         </div>
         <a class="deal-link" href="https://my.servitro.com/store/virtual-servers/usd1-server" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض Servitro</a>
       </article>
 
-      <article class="card">
+      <article class="card offer-card" data-billing="annual" data-price="28.0" data-provider="CloudCone" data-search="CloudCone SSD VPS 1 لوس أنجلوس — الولايات المتحدة 4TB نقل 2 vCPU · 1 GB RAM · 30 GB SSD RAID-10 · 4 TB بدون كود">
         <div>
           <div class="card-header">
-            <div class="card-title">🇺🇸 RAVNIX</div>
-            <span class="badge">الأفضل للـ VPN</span>
+            <div class="card-title">🇺🇸 CloudCone <span class="plan-name">SSD VPS 1</span></div>
+            <span class="badge">4TB نقل</span>
           </div>
-          <div class="price"><bdi>$10.00</bdi> <span class="sar">≈ 37.50 ر.س</span> <small>/ سنة</small></div>
+          <div class="price"><bdi>$28.00</bdi> <span class="sar">≈ 105.00 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
           <div class="details">
-            <p><strong>المواصفات:</strong> <bdi>1 vCPU fair-share (حد 60%) · 1 GB RAM · 10 GB SSD · 2 TB نقل</bdi></p>
-            <p><strong>الموقع:</strong> أتلانتا — الولايات المتحدة · IPv4 + /48 IPv6 · سرعة 250Mbps</p>
-            <p><strong>النوع:</strong> KVM · Root كامل · Linux/Windows · دعم ISO مخصص</p>
-            <p><strong>التجديد:</strong> بنفس السعر · بدون كود</p>
-            <p class="verdict"><strong>الخلاصة:</strong> الأرخص مع IPv6 وعنوان IP مخصص. ممتاز للـ VPN والمراقبة، وغير مناسب لموقع ثقيل.</p>
+            <p><strong>المواصفات:</strong> <bdi>2 vCPU · 1 GB RAM · 30 GB SSD RAID-10 · 4 TB</bdi></p>
+            <p><strong>الموقع:</strong> لوس أنجلوس — الولايات المتحدة</p>
+            <p><strong>النوع:</strong> KVM · Root كامل · 1Gbps · IPv4 + 3×IPv6</p>
+            <p><strong>العرض:</strong> بدون كود</p>
+            <p><strong>التجديد:</strong> غير معلن</p>
+            <p class="verdict"><strong>الخلاصة:</strong> نطاق 4TB وسمعة قوية، مع قرص RAID-10.</p>
           </div>
         </div>
-        <a class="deal-link" href="https://lowendtalk.com/discussion/224211" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض RAVNIX</a>
+        <a class="deal-link" href="https://cloudcone.com/vps/" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض CloudCone</a>
       </article>
 
-      <article class="card">
+      <article class="card offer-card" data-billing="annual" data-price="10.95" data-provider="SmartHost" data-search="SmartHost Basic KVM 30+ موقعًا — آسيا وأوروبا وأمريكا اختيار المحرر 1 vCPU · 1 GB RAM · 10 GB NVMe · 1 TB (تتضاعف بالتعليق) كود BF2026-LLRF · حتى 15 ديسمبر">
         <div>
           <div class="card-header">
-            <div class="card-title">🇺🇸 ServerHost — 2GB</div>
-            <span class="badge">أكبر رام ومساحة</span>
+            <div class="card-title">🌍 SmartHost <span class="plan-name">Basic KVM</span></div>
+            <span class="badge hot">اختيار المحرر</span>
           </div>
-          <div class="price"><bdi>$14.99</bdi> <span class="sar">≈ 56.21 ر.س</span> <small>/ سنة</small></div>
+          <div class="price"><bdi>$10.95</bdi> <span class="sar">≈ 41.06 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
           <div class="details">
-            <p><strong>المواصفات:</strong> <bdi>1 vCPU Xeon 2.0GHz+ · 2 GB RAM · 30 GB NVMe · نقل غير محدود</bdi></p>
-            <p><strong>الموقع:</strong> الولايات المتحدة / كندا · سرعة 1Gbps</p>
-            <p><strong>النوع:</strong> KVM · Root كامل عبر SSH · تثبيت أنظمة متعددة</p>
-            <p><strong>كود الخصم:</strong> <span class="code">BF2GBLX</span></p>
-            <p><strong>التجديد:</strong> خصم متكرر · ينتهي 23:59 EST</p>
-            <p class="verdict"><strong>الخلاصة:</strong> أكبر مساحة مع 2 GB رام بأقل من 15 دولارًا. الخيار العملي لموقع صغير أو تطبيق خفيف.</p>
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 10 GB NVMe · 1 TB (تتضاعف بالتعليق)</bdi></p>
+            <p><strong>الموقع:</strong> 30+ موقعًا — آسيا وأوروبا وأمريكا</p>
+            <p><strong>النوع:</strong> KVM / SolusVM · Root كامل · IPv4 + IPv6</p>
+            <p><strong>العرض:</strong> كود BF2026-LLRF · حتى 15 ديسمبر</p>
+            <p><strong>التجديد:</strong> ثابت بنفس السعر</p>
+            <p class="verdict"><strong>الخلاصة:</strong> الأرخص مع مرونة مواقع كبيرة، لكن المساحة 10GB فقط.</p>
           </div>
         </div>
-        <a class="deal-link" href="https://serverhost.com/blackfriday/2026/ad.html" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض ServerHost</a>
+        <a class="deal-link" href="https://lowendtalk.com/discussion/224205" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض SmartHost</a>
+      </article>
+
+      <article class="card offer-card" data-billing="annual" data-price="21.95" data-provider="SoftShellWeb" data-search="SoftShellWeb SLC 1GB سولت ليك سيتي — الولايات المتحدة 10Gbps 1 vCPU Xeon Gold · 1 GB RAM · 20 GB SSD · 2.5 TB عرض Black Friday · بدون كود">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇺🇸 SoftShellWeb <span class="plan-name">SLC 1GB</span></div>
+            <span class="badge">10Gbps</span>
+          </div>
+          <div class="price"><bdi>$21.95</bdi> <span class="sar">≈ 82.31 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU Xeon Gold · 1 GB RAM · 20 GB SSD · 2.5 TB</bdi></p>
+            <p><strong>الموقع:</strong> سولت ليك سيتي — الولايات المتحدة</p>
+            <p><strong>النوع:</strong> KVM · Root كامل · 10Gbps · ISO/Windows BYOL</p>
+            <p><strong>العرض:</strong> عرض Black Friday · بدون كود</p>
+            <p><strong>التجديد:</strong> غير معلن</p>
+            <p class="verdict"><strong>الخلاصة:</strong> منفذ 10Gbps ونطاق كبير يتضاعف إلى 5TB بالتعليق.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://softshellweb.com/black-friday" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض SoftShellWeb</a>
+      </article>
+
+      <article class="card offer-card" data-billing="annual" data-price="21.95" data-provider="SoftShellWeb" data-search="SoftShellWeb AMS 1GB أمستردام — هولندا · IPv4 + /64 IPv6 أوروبا 1 vCPU · 1 GB ECC · 20 GB SSD · 2 TB بدون كود">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇳🇱 SoftShellWeb <span class="plan-name">AMS 1GB</span></div>
+            <span class="badge">أوروبا</span>
+          </div>
+          <div class="price"><bdi>$21.95</bdi> <span class="sar">≈ 82.31 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB ECC · 20 GB SSD · 2 TB</bdi></p>
+            <p><strong>الموقع:</strong> أمستردام — هولندا · IPv4 + /64 IPv6</p>
+            <p><strong>النوع:</strong> KVM · Root كامل · 1Gbps</p>
+            <p><strong>العرض:</strong> بدون كود</p>
+            <p><strong>التجديد:</strong> غير معلن</p>
+            <p class="verdict"><strong>الخلاصة:</strong> خيار أوروبي مستقر، والنطاق يتضاعف إلى 4TB.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://softshellweb.com/black-friday" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض SoftShellWeb</a>
+      </article>
+
+      <article class="card offer-card" data-billing="annual" data-price="21.99" data-provider="RackNerd" data-search="RackNerd 1GB KVM 8 مواقع — أمريكا / كندا سمعة قوية 1 vCPU · 1 GB RAM · 20 GB SSD · 3 TB بدون كود">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇺🇸 RackNerd <span class="plan-name">1GB KVM</span></div>
+            <span class="badge">سمعة قوية</span>
+          </div>
+          <div class="price"><bdi>$21.99</bdi> <span class="sar">≈ 82.46 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 20 GB SSD · 3 TB</bdi></p>
+            <p><strong>الموقع:</strong> 8 مواقع — أمريكا / كندا</p>
+            <p><strong>النوع:</strong> KVM / ctrl · Root SSH · 1Gbps</p>
+            <p><strong>العرض:</strong> بدون كود</p>
+            <p><strong>التجديد:</strong> بنفس السعر</p>
+            <p class="verdict"><strong>الخلاصة:</strong> السمعة والدعم معروفان، لكن السعر ارتفع بعد انتهاء عرض 15.98$.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://www.racknerd.com/specials" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض RackNerd</a>
+      </article>
+
+      <article class="card offer-card" data-billing="annual" data-price="12.0" data-provider="Servitro" data-search="Servitro $1 Server فرانكفورت — ألمانيا أوروبا 1 vCPU EPYC 7763 · 1 GB RAM · 10 GB NVMe · 1 TB بدون كود">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇩🇪 Servitro <span class="plan-name">$1 Server</span></div>
+            <span class="badge">أوروبا</span>
+          </div>
+          <div class="price"><bdi>$12.00</bdi> <span class="sar">≈ 45.00 ر.س</span> <small>/ سنة</small> <span class="billing-pill annual">سنوي</span></div>
+          
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU EPYC 7763 · 1 GB RAM · 10 GB NVMe · 1 TB</bdi></p>
+            <p><strong>الموقع:</strong> فرانكفورت — ألمانيا</p>
+            <p><strong>النوع:</strong> KVM / VirtFusion · Root كامل · IPv4 + IPv6</p>
+            <p><strong>العرض:</strong> بدون كود</p>
+            <p><strong>التجديد:</strong> غير معلن</p>
+            <p class="verdict"><strong>الخلاصة:</strong> تجربة أوروبية رخيصة مع مضاعفة vCPU/القرص بتذكرة.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://my.servitro.com/store/virtual-servers/usd1-server" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض Servitro</a>
+      </article>
+
+      <article class="card offer-card" data-billing="monthly" data-price="5.0" data-provider="CrownCloud" data-search="CrownCloud KVM HDD 1 أمريكا / ألمانيا / هولندا 50GB HDD 2 vCPU · 1 GB RAM · 50 GB HDD · 1 TB بدون كود · لقطة مجانية">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇺🇸 CrownCloud <span class="plan-name">KVM HDD 1</span></div>
+            <span class="badge">50GB HDD</span>
+          </div>
+          <div class="price"><bdi>$5.00</bdi> <span class="sar">≈ 18.75 ر.س</span> <small>/ شهر</small> <span class="billing-pill monthly">شهري</span></div>
+          <p class="price-alt">≈ <bdi>$60.00 / سنة</bdi> · ≈ <bdi>225.00 ر.س</bdi></p>
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>2 vCPU · 1 GB RAM · 50 GB HDD · 1 TB</bdi></p>
+            <p><strong>الموقع:</strong> أمريكا / ألمانيا / هولندا</p>
+            <p><strong>النوع:</strong> KVM / CrownPanel · Root كامل · IPv4 + IPv6</p>
+            <p><strong>العرض:</strong> بدون كود · لقطة مجانية</p>
+            <p><strong>التجديد:</strong> بنفس السعر</p>
+            <p class="verdict"><strong>الخلاصة:</strong> مساحة كبيرة بسعر شهري منخفض، لكن القرص HDD.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://crowncloud.net/classic_kvm.php" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض CrownCloud</a>
+      </article>
+
+      <article class="card offer-card" data-billing="monthly" data-price="3.54" data-provider="DataPasa" data-search="DataPasa VPS-2 London لندن — المملكة المتحدة أرخص 2GB 1 vCPU · 2 GB RAM · 32 GB NVMe · 32 TB (FUP) بدون كود">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇬🇧 DataPasa <span class="plan-name">VPS-2 London</span></div>
+            <span class="badge hot">أرخص 2GB</span>
+          </div>
+          <div class="price"><bdi>$3.54</bdi> <span class="sar">≈ 13.28 ر.س</span> <small>/ شهر</small> <span class="billing-pill monthly">شهري</span></div>
+          <p class="price-alt">≈ <bdi>$42.48 / سنة</bdi> · ≈ <bdi>159.30 ر.س</bdi></p>
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 2 GB RAM · 32 GB NVMe · 32 TB (FUP)</bdi></p>
+            <p><strong>الموقع:</strong> لندن — المملكة المتحدة</p>
+            <p><strong>النوع:</strong> KVM · Root كامل · 100Mbps · فوترة بالساعة</p>
+            <p><strong>العرض:</strong> بدون كود</p>
+            <p><strong>التجديد:</strong> فوترة بالساعة</p>
+            <p class="verdict"><strong>الخلاصة:</strong> أرخص خيار 2GB شهريًا، ومناسب للتجربة والاستخدام المتوسط.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://datapasa.com/pricing" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض DataPasa</a>
+      </article>
+
+      <article class="card offer-card" data-billing="monthly" data-price="4.0" data-provider="Godlike.host" data-search="Godlike.host Nitro 1 أمريكا / هولندا 5TB نقل 1 vCPU EPYC 75F3 · 2 GB RAM · 30 GB NVMe · 5 TB كود LEB50 لأول شهر (2$)">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇺🇸 Godlike.host <span class="plan-name">Nitro 1</span></div>
+            <span class="badge">5TB نقل</span>
+          </div>
+          <div class="price"><bdi>$4.00</bdi> <span class="sar">≈ 15.00 ر.س</span> <small>/ شهر</small> <span class="billing-pill monthly">شهري</span></div>
+          <p class="price-alt">≈ <bdi>$48.00 / سنة</bdi> · ≈ <bdi>180.00 ر.س</bdi></p>
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU EPYC 75F3 · 2 GB RAM · 30 GB NVMe · 5 TB</bdi></p>
+            <p><strong>الموقع:</strong> أمريكا / هولندا</p>
+            <p><strong>النوع:</strong> KVM / VirtFusion · Root كامل · 1Gbps</p>
+            <p><strong>العرض:</strong> كود LEB50 لأول شهر (2$)</p>
+            <p><strong>التجديد:</strong> 4$ شهريًا</p>
+            <p class="verdict"><strong>الخلاصة:</strong> 5TB نقل وسعر تجربة منخفض، مع معالج EPYC حديث.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://lowendtalk.com/discussion/224481" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض Godlike.host</a>
+      </article>
+
+      <article class="card offer-card" data-billing="monthly" data-price="6.0" data-provider="Datascale" data-search="Datascale Micro Seoul سيول — كوريا الجنوبية آسيا 2 vCPU EPYC · 2 GB RAM · 40 GB SSD · 1 TB بدون كود · cloud-init">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇰🇷 Datascale <span class="plan-name">Micro Seoul</span></div>
+            <span class="badge">آسيا</span>
+          </div>
+          <div class="price"><bdi>$6.00</bdi> <span class="sar">≈ 22.50 ر.س</span> <small>/ شهر</small> <span class="billing-pill monthly">شهري</span></div>
+          <p class="price-alt">≈ <bdi>$72.00 / سنة</bdi> · ≈ <bdi>270.00 ر.س</bdi></p>
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>2 vCPU EPYC · 2 GB RAM · 40 GB SSD · 1 TB</bdi></p>
+            <p><strong>الموقع:</strong> سيول — كوريا الجنوبية</p>
+            <p><strong>النوع:</strong> KVM · Root كامل · 3Gbps · IPv4 فقط</p>
+            <p><strong>العرض:</strong> بدون كود · cloud-init</p>
+            <p><strong>التجديد:</strong> سعر متكرر</p>
+            <p class="verdict"><strong>الخلاصة:</strong> الأفضل لآسيا الشرقية، مع 2 vCPU و2GB رام.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://lowendtalk.com/discussion/224501" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض Datascale</a>
+      </article>
+
+      <article class="card offer-card" data-billing="monthly" data-price="4.0" data-provider="CloudServer" data-search="CloudServer 1GB KVM لوس أنجلوس / نيويورك 5TB نقل 1 vCPU · 1 GB RAM · 25 GB SSD RAID-10 · 5 TB بدون كود">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇺🇸 CloudServer <span class="plan-name">1GB KVM</span></div>
+            <span class="badge">5TB نقل</span>
+          </div>
+          <div class="price"><bdi>$4.00</bdi> <span class="sar">≈ 15.00 ر.س</span> <small>/ شهر</small> <span class="billing-pill monthly">شهري</span></div>
+          <p class="price-alt">≈ <bdi>$48.00 / سنة</bdi> · ≈ <bdi>180.00 ر.س</bdi></p>
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 25 GB SSD RAID-10 · 5 TB</bdi></p>
+            <p><strong>الموقع:</strong> لوس أنجلوس / نيويورك</p>
+            <p><strong>النوع:</strong> KVM · Root كامل · 1Gbps · ISO</p>
+            <p><strong>العرض:</strong> بدون كود</p>
+            <p><strong>التجديد:</strong> غير معلن</p>
+            <p class="verdict"><strong>الخلاصة:</strong> نطاق 5TB ممتاز، مع قرص RAID-10.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://cloudserver.net/" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض CloudServer</a>
+      </article>
+
+      <article class="card offer-card" data-billing="monthly" data-price="3.5" data-provider="BuyVM" data-search="BuyVM Slice 1024 أمريكا / لوكسمبورغ نقل غير محدود 1 vCPU · 1 GB RAM · 20 GB SSD · نقل غير محدود بدون كود">
+        <div>
+          <div class="card-header">
+            <div class="card-title">🇺🇸 BuyVM <span class="plan-name">Slice 1024</span></div>
+            <span class="badge">نقل غير محدود</span>
+          </div>
+          <div class="price"><bdi>$3.50</bdi> <span class="sar">≈ 13.13 ر.س</span> <small>/ شهر</small> <span class="billing-pill monthly">شهري</span></div>
+          <p class="price-alt">≈ <bdi>$42.00 / سنة</bdi> · ≈ <bdi>157.50 ر.س</bdi></p>
+          <div class="details">
+            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 20 GB SSD · نقل غير محدود</bdi></p>
+            <p><strong>الموقع:</strong> أمريكا / لوكسمبورغ</p>
+            <p><strong>النوع:</strong> KVM / Stallion · Root كامل · 1Gbps · DirectAdmin</p>
+            <p><strong>العرض:</strong> بدون كود</p>
+            <p><strong>التجديد:</strong> غير معلن</p>
+            <p class="verdict"><strong>الخلاصة:</strong> استقرار معروف ونقل مفتوح، مع لوحة DirectAdmin مجانية.</p>
+          </div>
+        </div>
+        <a class="deal-link" href="https://buyvm.net/kvm-dedicated-server-slices/" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض BuyVM</a>
       </article>
 
     </div>
 
-    <h2 class="section-title">🆕 عروض جديدة هذا الأسبوع</h2>
-    <div class="grid">
-
-      <article class="card">
-        <div>
-          <div class="card-header">
-            <div class="card-title">🇺🇸 CometVPS</div>
-            <span class="badge">20 GB NVMe</span>
-          </div>
-          <div class="price"><bdi>$12.99</bdi> <span class="sar">≈ 48.71 ر.س</span> <small>/ سنة</small></div>
-          <div class="details">
-            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 20 GB NVMe · 2 TB نقل</bdi></p>
-            <p><strong>الموقع:</strong> شيكاغو، دالاس، دنفر، سياتل — الولايات المتحدة · IPv4 مخصص</p>
-            <p><strong>النوع:</strong> KVM · Root كامل</p>
-            <p><strong>التجديد:</strong> السعر ثابت طوال العرض · ينتهي 6 ديسمبر · التجديد غير موضّح</p>
-            <p class="verdict"><strong>الخلاصة:</strong> أفضل مساحة جديدة بسعر أقل من 13 دولارًا، مع 20 GB NVMe و4 مواقع أمريكية.</p>
-          </div>
-        </div>
-        <a class="deal-link" href="https://portal.cometvps.com/get-started/black-friday-vps/standard-1gb" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض CometVPS</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="card-header">
-            <div class="card-title">🇳🇱 SoftShellWeb</div>
-            <span class="badge hot">فلاش · 20 نسخة</span>
-          </div>
-          <div class="price"><bdi>$14.95</bdi> <span class="sar">≈ 56.06 ر.س</span> <small>/ سنة</small></div>
-          <div class="details">
-            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 20 GB SSD · 2 TB نقل</bdi></p>
-            <p><strong>الموقع:</strong> أمستردام — هولندا · IPv4 مخصص</p>
-            <p><strong>النوع:</strong> KVM · Root كامل · حماية DDoS</p>
-            <p><strong>كود الخصم:</strong> <span class="code">AMS-U93AJ0YRDB</span></p>
-            <p><strong>التجديد:</strong> عرض فلاش اليوم · 20 نسخة فقط</p>
-            <p class="verdict"><strong>الخلاصة:</strong> خيار أوروبي جديد مع DDoS و20 GB SSD، لكن الكمية محدودة جدًا.</p>
-          </div>
-        </div>
-        <a class="deal-link" href="https://softshellweb.com/client/store/eu-kvm-nvme-vps/kvm-nvme-1gb" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض SoftShellWeb</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="card-header">
-            <div class="card-title">🌍 RareCloud</div>
-            <span class="badge">12 موقعًا</span>
-          </div>
-          <div class="price"><bdi>€12.50</bdi> <span class="sar">≈ $14.50 · 54.38 ر.س</span> <small>/ سنة</small></div>
-          <div class="details">
-            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 768 MB RAM · 15 GB NVMe · 1 TB نقل</bdi></p>
-            <p><strong>الموقع:</strong> 12 موقعًا في أوروبا وأمريكا وآسيا</p>
-            <p><strong>النوع:</strong> KVM · Root كامل · دعم ISO خاص</p>
-            <p><strong>السعر:</strong> <bdi>€12.50 ≈ $14.50</bdi> · يمكن الدفع <bdi>€10</bdi> اليوم عبر رصيد المكافأة</p>
-            <p><strong>التجديد:</strong> سعر تجديدي كل سنة · ينتهي 1 ديسمبر</p>
-            <p class="verdict"><strong>الخلاصة:</strong> مرونة كبيرة مقابل السعر مع 12 موقعًا وISO خاص، لكن الرام 768 MB فقط.</p>
-          </div>
-        </div>
-        <a class="deal-link" href="https://lowendtalk.com/discussion/224005" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض RareCloud</a>
-      </article>
-
-    </div>
-
-    <h2 class="section-title">💰 عروض اقتصادية لهذا الأسبوع (تحت $15 / سنة)</h2>
-    <div class="grid">
-
-      <article class="card">
-        <div>
-          <div class="card-header">
-            <div class="card-title">🇺🇸 ServerHost — 1GB</div>
-            <span class="badge hot">الأرخص</span>
-          </div>
-          <div class="price"><bdi>$8.99</bdi> <span class="sar">≈ 33.71 ر.س</span> <small>/ سنة</small></div>
-          <div class="details">
-            <p><strong>المواصفات:</strong> <bdi>1 vCPU Xeon · 1 GB RAM · 15 GB NVMe · نقل غير محدود</bdi></p>
-            <p><strong>الموقع:</strong> لوس أنجلوس أو بوفالو · سرعة 1Gbps</p>
-            <p><strong>النوع:</strong> KVM · Root كامل عبر SSH</p>
-            <p><strong>كود الخصم:</strong> <span class="code">BF1GBLX</span></p>
-            <p><strong>التجديد:</strong> السنة الأولى · التجديد غير معلن · ينتهي الليلة</p>
-            <p class="verdict"><strong>الخلاصة:</strong> الأرخص في القائمة مع 15 GB NVMe. مناسب للتجربة والاستخدام الخفيف.</p>
-          </div>
-        </div>
-        <a class="deal-link" href="https://serverhost.com/blackfriday/2026/ad.html" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض ServerHost</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="card-header">
-            <div class="card-title">🇺🇸 CentrixNodes</div>
-            <span class="badge">20 TB نقل</span>
-          </div>
-          <div class="price"><bdi>$10.00</bdi> <span class="sar">≈ 37.50 ر.س</span> <small>/ سنة</small></div>
-          <div class="details">
-            <p><strong>المواصفات:</strong> <bdi>1 vCPU Xeon E5-2690 v4 · 1 GB DDR4 · 10 GB SSD · 20 TB نقل</bdi></p>
-            <p><strong>الموقع:</strong> بوفالو — نيويورك · سرعة 1Gbps</p>
-            <p><strong>النوع:</strong> KVM · Root كامل · Linux/Windows · حماية DDoS</p>
-            <p><strong>التجديد:</strong> السنة الأولى فقط · سعر التجديد غير معلن</p>
-            <p class="verdict"><strong>الخلاصة:</strong> 20 TB نقل بسعر 10 دولارات، ممتاز للبث والبروكسي، لكن العتاد أقدم والمساحة 10 GB فقط.</p>
-          </div>
-        </div>
-        <a class="deal-link" href="https://centrixnodes.net/let-deals/2" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض CentrixNodes</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="card-header">
-            <div class="card-title">🇺🇸 CloudServer</div>
-            <span class="badge">5 TB نقل</span>
-          </div>
-          <div class="price"><bdi>$11.99</bdi> <span class="sar">≈ 44.96 ر.س</span> <small>/ سنة</small></div>
-          <div class="details">
-            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 20 GB SSD RAID-10 · 5 TB نقل</bdi></p>
-            <p><strong>الموقع:</strong> لوس أنجلوس أو نيويورك · عنوان IPv4 واحد</p>
-            <p><strong>النوع:</strong> KVM · Root كامل · دعم تثبيت ISO خاص</p>
-            <p><strong>التجديد:</strong> غير معلن · تتوفر نسخة FLASH بـ $9.00/سنة</p>
-            <p class="verdict"><strong>الخلاصة:</strong> ثاني أكبر مساحة بعد ServerHost، مع 5 TB نقل. خيار متوازن لميزانية صغيرة.</p>
-          </div>
-        </div>
-        <a class="deal-link" href="https://cloudserver.net/billing/index.php?rp=/store/black-friday-2026/1gb-vps-bf-2026" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض CloudServer</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="card-header">
-            <div class="card-title">🇺🇸 DartNode</div>
-            <span class="badge">IPv6 أصلي</span>
-          </div>
-          <div class="price"><bdi>$12.00</bdi> <span class="sar">≈ 45.00 ر.س</span> <small>/ سنة</small></div>
-          <div class="details">
-            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 1 GB RAM · 10 GB SSD · منفذ 1Gbps</bdi></p>
-            <p><strong>الموقع:</strong> الولايات المتحدة — 5 مواقع منها بوفالو، نيويورك</p>
-            <p><strong>النوع:</strong> KVM · Root كامل · تثبيت أي نظام (ISO) · IPv6 أصلي + IPv4 بإضافة</p>
-            <p><strong>السعر:</strong> $10 + $2 لعنوان IPv4</p>
-            <p><strong>التجديد:</strong> بنفس السعر · ينتهي 23:59 CST</p>
-            <p class="verdict"><strong>الخلاصة:</strong> مرونة عالية وIPv6 أصلي، لكن المساحة 10 GB فقط. مناسب للاستخدام الخفيف.</p>
-          </div>
-        </div>
-        <a class="deal-link" href="https://dartnode.com/landing/black-friday" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض DartNode</a>
-      </article>
-
-      <article class="card">
-        <div>
-          <div class="card-header">
-            <div class="card-title">🌍 HostNamaste</div>
-            <span class="badge">2 GB رام</span>
-          </div>
-          <div class="price"><bdi>$14.99</bdi> <span class="sar">≈ 56.21 ر.س</span> <small>/ سنة</small></div>
-          <div class="details">
-            <p><strong>المواصفات:</strong> <bdi>1 vCPU · 2 GB RAM (1+1 مجانًا دائمًا) · 20 GB NVMe · 2 TB نقل</bdi></p>
-            <p><strong>الموقع:</strong> لوس أنجلوس / تورونتو / هولندا</p>
-            <p><strong>النوع:</strong> KVM · Root كامل · مزوّد منذ 2016</p>
-            <p><strong>التجديد:</strong> السنة الأولى · التجديد غير معلن · ينتهي الليلة</p>
-            <p class="verdict"><strong>الخلاصة:</strong> عرض نادر بـ 2 GB رام و20 GB تخزين تحت 15 دولارًا، لكن بمعالج واحد فقط.</p>
-          </div>
-        </div>
-        <a class="deal-link" href="https://www.hostnamaste.com/clients/store/kvm-vps-black-offers" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض HostNamaste</a>
-      </article>
-
+    <div class="no-results" id="noResults" hidden>
+      <strong>لا توجد عروض مطابقة.</strong>
+      <span>جرّب دورة فوترة أخرى أو ارفع الحد السعري.</span>
     </div>
 
     <h2 class="section-title">🆓 استضافات مجانية</h2>
@@ -785,13 +1177,12 @@
     <div class="info-box">
       <h3>🧭 الخلاصة السريعة</h3>
       <ul>
-        <li><strong>أفضل قيمة إجمالًا:</strong> SmartHost — $10.95/سنة (41.06 ر.س)، مع NVMe وسعر تجديد ثابت وأكثر من 30 موقعًا.</li>
-        <li><strong>الأرخص:</strong> ServerHost 1GB — $8.99/سنة (33.71 ر.س)، مع 15 GB NVMe ونقل غير محدود.</li>
-        <li><strong>أكبر رام ومساحة:</strong> ServerHost 2GB — 2 GB رام و30 GB NVMe بـ $14.99/سنة (56.21 ر.س).</li>
-        <li><strong>أكبر نقل بيانات:</strong> CentrixNodes — 20 TB نقل بـ $10/سنة (37.50 ر.س)، مع الانتباه لسعر التجديد.</li>
-        <li><strong>أفضل خيار أوروبي:</strong> Servitro — فرانكفورت، مع إمكانية مضاعفة الموارد مجانًا.</li>
-        <li><strong>إضافات جديدة:</strong> CometVPS بمساحة 20 GB NVMe، وSoftShellWeb في أمستردام، وRareCloud بـ12 موقعًا.</li>
-        <li><strong>مجانيات:</strong> Oracle Cloud وGoogle Cloud لخادم حقيقي، وInstaBox للتطوير، وServ00 لموقع صغير، وHidenCloud للبوتات.</li>
+        <li><strong>أفضل رام:</strong> Servitro Virtual-1 — 4GB RAM مقابل $20/سنة (75.00 ر.س).</li>
+        <li><strong>أفضل مساحة:</strong> CometVPS Storage — 250GB HDD مقابل $19.99/سنة (74.96 ر.س).</li>
+        <li><strong>أفضل قيمة إجمالًا:</strong> ServerHost 4GB — 4GB + 60GB NVMe مقابل $27.99/سنة (104.96 ر.س).</li>
+        <li><strong>أفضل خيار شهري:</strong> DataPasa VPS-2 — 2GB/32GB NVMe في لندن بـ $3.54/شهر (13.28 ر.س).</li>
+        <li><strong>أفضل خيار آسيوي:</strong> Datascale Micro — 2GB/40GB SSD في سيول بـ $6/شهر (22.50 ر.س).</li>
+        <li><strong>مجانيات:</strong> Oracle وGoogle Cloud لخادم حقيقي، وInstaBox للتطوير، وServ00 لموقع صغير، وHidenCloud للبوتات.</li>
       </ul>
     </div>
 
@@ -799,7 +1190,7 @@
       <strong>⚠️ تنبيه مهم</strong>
       <ul>
         <li>هذا الموقع دليلي فقط، وليس تابعًا لأي مزوّد استضافة ولا يحتوي روابط مدفوعة.</li>
-        <li>الأسعار لا تشمل الضرائب أو رسوم الدفع إن وُجدت، وتُعرض بالدولار الأمريكي سنويًا.</li>
+        <li>الأسعار لا تشمل الضرائب أو رسوم الدفع إن وُجدت، وتُعرض بالدولار الأمريكي حسب دورة الفوترة (شهري/سنوي) مع معادل تقريبي بالريال.</li>
         <li>«سعر التجديد غير معلن» يعني أنه غير مؤكد، وليس مجانيًا بالضرورة.</li>
         <li>العروض والمواعيد قابلة للتغيير أو الانتهاء في أي وقت، لذلك تحقق من صفحة المزوّد قبل الشراء.</li>
       </ul>
@@ -808,12 +1199,85 @@
     <p class="sources">
       المصادر: <a href="https://lowendbox.com" target="_blank" rel="noopener noreferrer">LowEndBox</a> ·
       <a href="https://lowendtalk.com" target="_blank" rel="noopener noreferrer">LowEndTalk</a> ·
-      BFRadar · قناة عروض LET · <a href="https://freevps.surge.sh/" target="_blank" rel="noopener noreferrer">Free VPS List</a>
+      BFRadar · قناة عروض LET · صفحات المزودين · <a href="https://freevps.surge.sh/" target="_blank" rel="noopener noreferrer">Free VPS List</a>
     </p>
 
     <p class="footer-note">
-      البيانات ملخصة بتاريخ 30 نوفمبر 2026. الأسعار والمواصفات كما وردت في المصادر، وتحتاج تأكيدًا من المزوّد.
+      البيانات ملخصة بتاريخ 4 ديسمبر 2026. الأسعار والمواصفات كما وردت في المصادر، وتحتاج تأكيدًا من المزوّد.
     </p>
   </div>
+
+  <script>
+    (() => {
+      const grid = document.getElementById("offersGrid");
+      if (!grid) return;
+
+      const cards = [...grid.querySelectorAll(".offer-card")];
+      const cycleButtons = [...document.querySelectorAll("[data-cycle]")];
+      const priceFilter = document.getElementById("priceFilter");
+      const searchInput = document.getElementById("providerSearch");
+      const filterCount = document.getElementById("filterCount");
+      const noResults = document.getElementById("noResults");
+      const resetButton = document.getElementById("resetFilters");
+      const total = cards.length;
+
+      const normalize = (value) => String(value)
+        .toLowerCase()
+        .replace(/[\u064B-\u065F\u0670]/g, "")
+        .replace(/[أإآٱ]/g, "ا")
+        .replace(/ى/g, "ي")
+        .replace(/ة/g, "ه")
+        .trim();
+
+      let cycle = "all";
+
+      function applyFilters() {
+        const maxPrice = priceFilter.value === "all" ? Infinity : Number(priceFilter.value);
+        const query = normalize(searchInput.value);
+        let visible = 0;
+
+        cards.forEach((card) => {
+          const cycleMatch = cycle === "all" || card.dataset.billing === cycle;
+          const priceMatch = Number(card.dataset.price) <= maxPrice;
+          const searchMatch = !query || normalize(card.dataset.search).includes(query);
+          const show = cycleMatch && priceMatch && searchMatch;
+          card.classList.toggle("is-hidden", !show);
+          if (show) visible += 1;
+        });
+
+        filterCount.textContent = `${visible} من ${total}`;
+        noResults.hidden = visible !== 0;
+      }
+
+      cycleButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          cycle = button.dataset.cycle;
+          cycleButtons.forEach((item) => {
+            const active = item === button;
+            item.classList.toggle("is-active", active);
+            item.setAttribute("aria-pressed", String(active));
+          });
+          applyFilters();
+        });
+      });
+
+      priceFilter.addEventListener("change", applyFilters);
+      searchInput.addEventListener("input", applyFilters);
+
+      resetButton.addEventListener("click", () => {
+        cycle = "all";
+        priceFilter.value = "30";
+        searchInput.value = "";
+        cycleButtons.forEach((button) => {
+          const active = button.dataset.cycle === "all";
+          button.classList.toggle("is-active", active);
+          button.setAttribute("aria-pressed", String(active));
+        });
+        applyFilters();
+      });
+
+      applyFilters();
+    })();
+  </script>
 </body>
 </html>
