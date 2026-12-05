@@ -582,6 +582,51 @@
       text-align: center;
     }
 
+    .site-author {
+      margin-top: 28px;
+      padding: 20px 12px 4px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+      line-height: 1.9;
+    }
+
+    .site-author p {
+      margin: 0 0 6px;
+    }
+
+    .telegram {
+      display: inline-block;
+      color: var(--primary);
+      font-weight: 800;
+      text-decoration: none;
+      border-bottom: 1px dashed var(--primary);
+    }
+
+    .telegram:hover {
+      color: #0b5f59;
+    }
+
+    .tg-handle {
+      direction: ltr;
+      unicode-bidi: isolate;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11.5px;
+      margin-inline-start: 3px;
+    }
+
+    .dua {
+      display: inline-block;
+      margin-top: 2px;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+
     @media (max-width: 720px) {
       .grid {
         grid-template-columns: 1fr;
@@ -2619,6 +2664,11 @@
     <p class="footer-note">
       البيانات ملخصة بتاريخ 4 ديسمبر 2026. الأسعار والمواصفات كما وردت في المصادر، وتحتاج تأكيدًا من المزوّد.
     </p>
+
+    <footer class="site-author">
+      <p>إعداد وتنسيق: <a class="telegram" href="https://t.me/Abdulluh_X" target="_blank" rel="noopener noreferrer">عبدالله <span class="tg-handle">@Abdulluh_X</span></a> — للتواصل والجديد</p>
+      <p class="dua">هذه الصفحة مجانية، ولا تنسونا من صالح دعواتكم 🤍</p>
+    </footer>
   </div>
 
   <script>
