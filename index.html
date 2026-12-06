@@ -616,6 +616,42 @@
       margin-inline-start: 3px;
     }
 
+    .tg-group {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      margin-inline-start: 2px;
+      border-radius: 8px;
+      color: var(--primary);
+      vertical-align: -7px;
+      text-decoration: none;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .tg-group svg {
+      width: 13.5px;
+      height: 13.5px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .tg-group:hover {
+      background: var(--primary-light);
+      color: #0b5f59;
+      transform: translateY(-1px);
+    }
+
+    .tg-group:focus-visible {
+      outline: 2px solid var(--primary);
+      outline-offset: 2px;
+      background: var(--primary-light);
+    }
+
     .dua {
       display: inline-block;
       margin-top: 2px;
@@ -2666,7 +2702,7 @@
     </p>
 
     <footer class="site-author">
-      <p>إعداد وتنسيق: <a class="telegram" href="https://t.me/Abdulluh_X" target="_blank" rel="noopener noreferrer">عبدالله <span class="tg-handle">@Abdulluh_X</span></a> — للتواصل والجديد</p>
+      <p>إعداد وتنسيق: <a class="telegram" href="https://t.me/Abdulluh_X" target="_blank" rel="noopener noreferrer">عبدالله <span class="tg-handle">@Abdulluh_X</span></a> — للتواصل والجديد<a class="tg-group" href="https://t.me/plex_arab" target="_blank" rel="noopener noreferrer" aria-label="انضم إلى مجموعة تيليجرام" title="انضم إلى مجموعة تيليجرام"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></a></p>
       <p class="dua">هذه الصفحة مجانية، ولا تنسونا من صالح دعواتكم 🤍</p>
     </footer>
   </div>
