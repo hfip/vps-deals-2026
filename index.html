@@ -251,106 +251,140 @@
     }
 
     .filters {
-      position: sticky;
-      top: 12px;
-      z-index: 30;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 9px;
+      display: block;
       margin-bottom: 8px;
-      padding: 10px 12px;
+      padding: 14px;
       border: 1px solid var(--border);
       border-radius: 16px;
       background: #fff;
       box-shadow: var(--shadow);
     }
 
-    .filter-group {
-      display: flex;
-      gap: 3px;
-      padding: 3px;
-      border-radius: 8px;
-      background: #f1f5f9;
-    }
-
-    .filter-btn {
-      min-height: 30px;
-      padding: 0 10px;
-      border: 0;
-      border-radius: 7px;
-      background: transparent;
-      color: var(--muted);
-      font-family: inherit;
-      font-size: 12.5px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .filter-btn span {
-      font-size: 9px;
-      opacity: 0.7;
-    }
-
-    .filter-btn.is-active {
-      background: var(--primary);
-      color: #fff;
-    }
-
-    .filter-field {
+    .search {
       display: flex;
       align-items: center;
-      gap: 6px;
-      height: 38px;
-      padding: 0 10px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
+      gap: 8px;
+      padding: 9px 13px;
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
       background: var(--bg);
-      color: var(--muted);
-      font-size: 12.5px;
-      font-weight: 700;
     }
 
-    .filter-field select {
+    .search svg {
+      width: 18px;
+      height: 18px;
+      flex: none;
+      color: var(--muted);
+    }
+
+    .search input {
+      flex: 1;
+      min-width: 0;
       border: 0;
       outline: 0;
       background: transparent;
       color: var(--text);
-      font-family: inherit;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
+      font: inherit;
     }
 
-    .filter-search {
-      flex: 1 1 170px;
-      min-width: 145px;
+    .search input::placeholder {
+      color: var(--muted);
     }
 
-    .filter-search input {
-      width: 100%;
-      height: 38px;
-      padding: 0 11px;
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      outline: 0;
+    .search:focus-within {
+      border-color: #5eead4;
+      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 38px;
+      padding: 8px 13px;
+      border: 1.5px solid transparent;
+      border-radius: 999px;
       background: var(--bg);
       color: var(--text);
       font-family: inherit;
-      font-size: 13px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
     }
 
-    .filter-search input:focus {
-      border-color: #5eead4;
-      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.1);
+    .chip .c {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 21px;
+      padding: 1px 7px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--card);
+      color: var(--muted);
+      font-size: 11.5px;
+      font-weight: 800;
+    }
+
+    .chip.is-active {
+      border-color: var(--primary);
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .chip.is-active .c {
+      border-color: transparent;
+      background: var(--card);
+      color: var(--primary);
+    }
+
+    .fRow {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .selWrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .selWrap select {
+      padding: 8px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      outline: 0;
+      background: var(--card);
+      color: var(--text);
+      font: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
     }
 
     .filter-count {
       margin-inline-start: auto;
       color: var(--muted);
-      font-size: 12.5px;
+      font-size: 13px;
       font-weight: 700;
       white-space: nowrap;
+    }
+
+    .filter-count b {
+      color: var(--primary);
     }
 
     .filter-reset {
@@ -366,6 +400,28 @@
 
     .filter-reset:hover {
       text-decoration: underline;
+    }
+
+    .sec-count {
+      flex: none;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--primary-light);
+      color: var(--primary);
+      font-size: 11.5px;
+      font-weight: 800;
+    }
+
+    .new-tag {
+      display: inline-block;
+      margin-inline-start: 4px;
+      padding: 1px 7px;
+      border-radius: 999px;
+      background: #dcfce7;
+      color: #15803d;
+      font-size: 10.5px;
+      font-weight: 800;
+      vertical-align: 2px;
     }
 
     .filter-note {
@@ -738,13 +794,22 @@
       }
 
       .filters {
-        position: static;
-        padding: 9px;
+        padding: 11px;
       }
 
-      .filter-search {
-        flex-basis: 100%;
-        order: 3;
+      .chip {
+        min-height: 34px;
+        padding: 6px 10px;
+        font-size: 12.5px;
+      }
+
+      .fRow {
+        gap: 8px;
+      }
+
+      .selWrap {
+        flex: 1;
+        justify-content: space-between;
       }
 
       .filter-count {
@@ -822,36 +887,52 @@
 
     <p class="currency-note"><strong>ملاحظة العملة:</strong> الأسعار كما هي بالدولار أو اليورو، مع معادل تقريبي بالريال: <bdi>1$ = 3.75 ر.س</bdi> · <bdi>1€ ≈ 1.10$</bdi>.</p>
 
-    <h2 class="section-title" id="paid-offers">💳 عروض VPS المدفوعة</h2>
+    <h2 class="section-title" id="paid-offers">💳 عروض VPS المدفوعة <span class="sec-count">78</span></h2>
     <p class="section-sub">21 عرضًا سنويًا + 57 عرضًا شهريًا · كل العروض ضمن ميزانية 30$ شهريًا حسب المعادل.</p>
 
     <div class="filters" id="filters" aria-label="تصفية عروض VPS">
-      <div class="filter-group" role="group" aria-label="دورة الفوترة">
-        <button type="button" class="filter-btn is-active" data-cycle="all" aria-pressed="true">الكل <span>78</span></button>
-        <button type="button" class="filter-btn" data-cycle="annual" aria-pressed="false">سنوي <span>21</span></button>
-        <button type="button" class="filter-btn" data-cycle="monthly" aria-pressed="false">شهري <span>57</span></button>
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+        <input type="search" id="providerSearch" placeholder="ابحث باسم المزوّد أو الميزة…" aria-label="بحث في العروض" autocomplete="off">
       </div>
-      <label class="filter-field">السعر
-        <select id="priceFilter" aria-label="الحد الأقصى للسعر">
-          <option value="30" selected>حتى 30$ شهريًا</option>
-          <option value="20">حتى 20$ شهريًا</option>
-          <option value="10">حتى 10$ شهريًا</option>
-          <option value="all">كل الأسعار</option>
-        </select>
-      </label>
-      <label class="filter-search">
-        <span class="sr-only">البحث في العروض</span>
-        <input type="search" id="providerSearch" placeholder="ابحث عن مزوّد أو خطة…" autocomplete="off">
-      </label>
-      <span class="filter-count" id="filterCount" aria-live="polite">78 من 78</span>
-      <button type="button" class="filter-reset" id="resetFilters">مسح</button>
+      <div class="chips" id="filterChips" role="group" aria-label="تصفية العروض">
+        <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">الكل <span class="c" data-chip-count="all">78</span></button>
+        <button type="button" class="chip" data-filter="new" aria-pressed="false">⭐ جديد <span class="c" data-chip-count="new">13</span></button>
+        <button type="button" class="chip" data-filter="annual" aria-pressed="false">سنوي <span class="c" data-chip-count="annual">21</span></button>
+        <button type="button" class="chip" data-filter="monthly" aria-pressed="false">شهري <span class="c" data-chip-count="monthly">57</span></button>
+        <button type="button" class="chip" data-filter="dedicated" aria-pressed="false">🖥️ مخصص <span class="c" data-chip-count="dedicated">1</span></button>
+        <button type="button" class="chip" data-filter="soon" aria-pressed="false">⏳ ينتهي قريبًا <span class="c" data-chip-count="soon">6</span></button>
+        <button type="button" class="chip" data-filter="eur" aria-pressed="false">يورو € <span class="c" data-chip-count="eur">18</span></button>
+        <button type="button" class="chip" data-filter="usd" aria-pressed="false">دولار $ <span class="c" data-chip-count="usd">60</span></button>
+      </div>
+      <div class="fRow">
+        <label class="selWrap">ترتيب
+          <select id="sortSelect" aria-label="ترتيب العروض">
+            <option value="default">الافتراضي</option>
+            <option value="price-asc">الأرخص شهريًا</option>
+            <option value="price-desc">الأغلى شهريًا</option>
+            <option value="new">الجديد أولًا</option>
+            <option value="expiry">الأقرب انتهاءً</option>
+          </select>
+        </label>
+        <label class="selWrap">السعر
+          <select id="priceFilter" aria-label="الحد الأقصى للسعر">
+            <option value="30" selected>حتى 30$ شهريًا</option>
+            <option value="20">حتى 20$ شهريًا</option>
+            <option value="10">حتى 10$ شهريًا</option>
+            <option value="all">كل الأسعار</option>
+          </select>
+        </label>
+        <span class="filter-count" id="filterCount" aria-live="polite">يظهر <b>78</b> من 78</span>
+        <button type="button" class="filter-reset" id="resetFilters">مسح</button>
+      </div>
     </div>
     <p class="filter-note">الفلتر يطبق على المعادل الشهري: العرض الشهري بسعره، والعرض السنوي يُقسَم على 12. تحويل اليورو والدولار تقريبي.</p>
 
     <div class="grid" id="offersGrid">
 
 
-      <article class="card offer-card" data-billing="annual" data-price="2.500" data-provider="VPSNerds" data-search="VPSNerds Cloud Geek 8GB RAM 3 vCPU 256GB SSD 7TB 33 locations KVM root">
+      <article class="card offer-card" data-new="1" data-billing="annual" data-price="2.500" data-provider="VPSNerds" data-search="VPSNerds Cloud Geek 8GB RAM 3 vCPU 256GB SSD 7TB 33 locations KVM root">
         <div>
           <div class="card-header">
             <div class="card-title">🌍 VPSNerds <span class="plan-name">Cloud Geek</span></div>
@@ -872,7 +953,7 @@
         <a class="deal-link" href="https://vpsnerds.com/christmas-specials" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض VPSNerds</a>
       </article>
 
-      <article class="card offer-card" data-billing="annual" data-price="2.167" data-provider="VPSNerds" data-search="VPSNerds Cloud Giver 4GB RAM 2 vCPU 100GB SSD 7TB 33 locations KVM root">
+      <article class="card offer-card" data-new="1" data-billing="annual" data-price="2.167" data-provider="VPSNerds" data-search="VPSNerds Cloud Giver 4GB RAM 2 vCPU 100GB SSD 7TB 33 locations KVM root">
         <div>
           <div class="card-header">
             <div class="card-title">🌍 VPSNerds <span class="plan-name">Cloud Giver</span></div>
@@ -893,7 +974,7 @@
         <a class="deal-link" href="https://vpsnerds.com/christmas-specials" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض VPSNerds</a>
       </article>
 
-      <article class="card offer-card" data-billing="annual" data-price="1.750" data-provider="VPSNerds" data-search="VPSNerds Cloud Duppa 2GB RAM 2 vCPU 80GB SSD 7TB 33 locations KVM root">
+      <article class="card offer-card" data-new="1" data-billing="annual" data-price="1.750" data-provider="VPSNerds" data-search="VPSNerds Cloud Duppa 2GB RAM 2 vCPU 80GB SSD 7TB 33 locations KVM root">
         <div>
           <div class="card-header">
             <div class="card-title">🌍 VPSNerds <span class="plan-name">Cloud Duppa</span></div>
@@ -914,7 +995,7 @@
         <a class="deal-link" href="https://vpsnerds.com/christmas-specials" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض VPSNerds</a>
       </article>
 
-      <article class="card offer-card" data-billing="annual" data-price="1.500" data-provider="VPSNerds" data-search="VPSNerds Cloud Starter 1GB RAM 1 vCPU 25GB SSD 7TB 33 locations KVM root">
+      <article class="card offer-card" data-new="1" data-billing="annual" data-price="1.500" data-provider="VPSNerds" data-search="VPSNerds Cloud Starter 1GB RAM 1 vCPU 25GB SSD 7TB 33 locations KVM root">
         <div>
           <div class="card-header">
             <div class="card-title">🌍 VPSNerds <span class="plan-name">Cloud Starter</span></div>
@@ -935,7 +1016,7 @@
         <a class="deal-link" href="https://vpsnerds.com/christmas-specials" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض VPSNerds</a>
       </article>
 
-      <article class="card offer-card" data-billing="annual" data-price="2.291" data-provider="Trivox" data-search="Trivox KVM-1 2GB 1 vCPU 10GB NVMe 10TB Netherlands Amsterdam KVM root LETAMS">
+      <article class="card offer-card" data-new="1" data-billing="annual" data-price="2.291" data-provider="Trivox" data-search="Trivox KVM-1 2GB 1 vCPU 10GB NVMe 10TB Netherlands Amsterdam KVM root LETAMS">
         <div>
           <div class="card-header">
             <div class="card-title">🇳🇱 Trivox <span class="plan-name">KVM-1</span></div>
@@ -956,7 +1037,7 @@
         <a class="deal-link" href="https://trivox.sh/services/vps-kvm" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض Trivox</a>
       </article>
 
-      <article class="card offer-card" data-billing="monthly" data-price="7.990" data-provider="HostCry" data-search="HostCry VPS-STARTER 4GB 2 vCPU 60GB SSD 5TB Buffalo KVM root LOWENDBOX">
+      <article class="card offer-card" data-new="1" data-billing="monthly" data-price="7.990" data-provider="HostCry" data-search="HostCry VPS-STARTER 4GB 2 vCPU 60GB SSD 5TB Buffalo KVM root LOWENDBOX">
         <div>
           <div class="card-header">
             <div class="card-title">🇺🇸 HostCry <span class="plan-name">VPS-STARTER</span></div>
@@ -975,7 +1056,7 @@
         <a class="deal-link" href="https://hostcry.com/clientarea/index.php/store/vps/starter?billingcycle=monthly&promocode=LOWENDBOX" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض HostCry</a>
       </article>
 
-      <article class="card offer-card" data-billing="monthly" data-price="4.000" data-provider="INET.WS" data-search="INET.WS VPS-1 2GB 1 vCPU 30GB 10TB 14 locations Xeon Gold KVM root LL7X516MK2">
+      <article class="card offer-card" data-new="1" data-billing="monthly" data-price="4.000" data-provider="INET.WS" data-search="INET.WS VPS-1 2GB 1 vCPU 30GB 10TB 14 locations Xeon Gold KVM root LL7X516MK2">
         <div>
           <div class="card-header">
             <div class="card-title">🌍 INET.WS <span class="plan-name">VPS-1</span></div>
@@ -994,7 +1075,7 @@
         <a class="deal-link" href="https://inet.ws/manage/store/vps" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض INET.WS</a>
       </article>
 
-      <article class="card offer-card" data-billing="monthly" data-price="6.000" data-provider="EnderHost" data-search="EnderHost Budget 4GB 2 vCPU 40GB SSD 2TB Buffalo Toronto KVM root">
+      <article class="card offer-card" data-new="1" data-billing="monthly" data-price="6.000" data-provider="EnderHost" data-search="EnderHost Budget 4GB 2 vCPU 40GB SSD 2TB Buffalo Toronto KVM root">
         <div>
           <div class="card-header">
             <div class="card-title">🇺🇸 EnderHost <span class="plan-name">Budget 4GB</span></div>
@@ -1013,7 +1094,7 @@
         <a class="deal-link" href="https://enderhost.co/vps" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض EnderHost</a>
       </article>
 
-      <article class="card offer-card" data-billing="monthly" data-price="5.000" data-provider="D4 Networks" data-search="D4 Networks 1GB 30GB NVMe 1 vCPU New York Dallas Amsterdam KVM root">
+      <article class="card offer-card" data-new="1" data-billing="monthly" data-price="5.000" data-provider="D4 Networks" data-search="D4 Networks 1GB 30GB NVMe 1 vCPU New York Dallas Amsterdam KVM root">
         <div>
           <div class="card-header">
             <div class="card-title">🇺🇸 D4 Networks <span class="plan-name">1GB KVM</span></div>
@@ -1032,7 +1113,7 @@
         <a class="deal-link" href="https://www.d4networks.com/cloud-vps" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض D4 Networks</a>
       </article>
 
-      <article class="card offer-card" data-billing="monthly" data-price="4.000" data-provider="Fourplex" data-search="Fourplex VPS M 2GB 2 vCPU 20GB NVMe 10Gbps Ryzen 9900X New York KVM root CODE_C4a">
+      <article class="card offer-card" data-new="1" data-billing="monthly" data-price="4.000" data-provider="Fourplex" data-search="Fourplex VPS M 2GB 2 vCPU 20GB NVMe 10Gbps Ryzen 9900X New York KVM root CODE_C4a">
         <div>
           <div class="card-header">
             <div class="card-title">🇺🇸 Fourplex <span class="plan-name">VPS M</span></div>
@@ -1051,7 +1132,7 @@
         <a class="deal-link" href="https://billing.fourplex.net/index.php?rp=/store/nyc-ryzen-vps/vps-m&promocode=CODE_C4a" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض Fourplex</a>
       </article>
 
-      <article class="card offer-card" data-billing="monthly" data-price="8.000" data-provider="Fourplex" data-search="Fourplex VPS L 4GB 2 vCPU 40GB NVMe 10Gbps Ryzen New York KVM root CODE_C4a">
+      <article class="card offer-card" data-new="1" data-billing="monthly" data-price="8.000" data-provider="Fourplex" data-search="Fourplex VPS L 4GB 2 vCPU 40GB NVMe 10Gbps Ryzen New York KVM root CODE_C4a">
         <div>
           <div class="card-header">
             <div class="card-title">🇺🇸 Fourplex <span class="plan-name">VPS L</span></div>
@@ -1070,7 +1151,7 @@
         <a class="deal-link" href="https://billing.fourplex.net/index.php?rp=/store/nyc-ryzen-vps/vps-l&promocode=CODE_C4a" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض Fourplex</a>
       </article>
 
-      <article class="card offer-card" data-billing="monthly" data-price="5.000" data-provider="CrownCloud" data-search="CrownCloud KVM SSD 1GB 25GB SSD 1TB 8 datacenters KVM root IPv6">
+      <article class="card offer-card" data-new="1" data-billing="monthly" data-price="5.000" data-provider="CrownCloud" data-search="CrownCloud KVM SSD 1GB 25GB SSD 1TB 8 datacenters KVM root IPv6">
         <div>
           <div class="card-header">
             <div class="card-title">🌍 CrownCloud <span class="plan-name">KVM SSD</span></div>
@@ -1089,7 +1170,7 @@
         <a class="deal-link" href="https://crowncloud.net/classic_kvm.php" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى عرض CrownCloud</a>
       </article>
 
-      <article class="card offer-card" data-billing="monthly" data-price="29.990" data-provider="TinyDedi" data-search="TinyDedi Ryzen 7 5700U dedicated server 16GB 1TB NVMe Texas KVM root no IPMI">
+      <article class="card offer-card" data-new="1" data-billing="monthly" data-price="29.990" data-provider="TinyDedi" data-search="TinyDedi Ryzen 7 5700U dedicated server 16GB 1TB NVMe Texas KVM root no IPMI" data-type="dedicated">
         <div>
           <div class="card-header">
             <div class="card-title">🖥️ TinyDedi <span class="plan-name">Ryzen 7 5700U</span></div>
@@ -2944,13 +3025,17 @@
       if (!grid) return;
 
       const cards = [...grid.querySelectorAll(".offer-card")];
-      const cycleButtons = [...document.querySelectorAll("[data-cycle]")];
+      cards.forEach((card, index) => { card.dataset.order = index; });
+
+      const chips = [...document.querySelectorAll("[data-filter]")];
       const priceFilter = document.getElementById("priceFilter");
+      const sortSelect = document.getElementById("sortSelect");
       const searchInput = document.getElementById("providerSearch");
       const filterCount = document.getElementById("filterCount");
       const noResults = document.getElementById("noResults");
       const resetButton = document.getElementById("resetFilters");
       const total = cards.length;
+      const soonWindow = 30 * 86400000;
 
       const normalize = (value) => String(value)
         .toLowerCase()
@@ -2960,7 +3045,76 @@
         .replace(/ة/g, "ه")
         .trim();
 
-      let cycle = "all";
+      const currencyOf = (card) => {
+        const price = card.querySelector(".price bdi");
+        return price && price.textContent.includes("€") ? "eur" : "usd";
+      };
+
+      const expiryOf = (card) => {
+        const node = card.dataset.expires ? card : card.querySelector("[data-expires]");
+        if (!node || !node.dataset.expires) return Infinity;
+        return new Date(node.dataset.expires).getTime();
+      };
+
+      const isSoon = (card) => {
+        const end = expiryOf(card);
+        return Number.isFinite(end) && end > Date.now() && end - Date.now() <= soonWindow;
+      };
+
+      // Add visual "new" tags
+      cards.filter((card) => card.dataset.new === "1").forEach((card) => {
+        const title = card.querySelector(".card-title");
+        if (title && !title.querySelector(".new-tag")) {
+          const tag = document.createElement("span");
+          tag.className = "new-tag";
+          tag.textContent = "جديد";
+          title.appendChild(tag);
+        }
+      });
+
+      // Fill chip counts from actual cards
+      const counts = {
+        all: total,
+        new: cards.filter((card) => card.dataset.new === "1").length,
+        annual: cards.filter((card) => card.dataset.billing === "annual").length,
+        monthly: cards.filter((card) => card.dataset.billing === "monthly").length,
+        dedicated: cards.filter((card) => card.dataset.type === "dedicated").length,
+        soon: cards.filter(isSoon).length,
+        eur: cards.filter((card) => currencyOf(card) === "eur").length,
+        usd: cards.filter((card) => currencyOf(card) === "usd").length
+      };
+      document.querySelectorAll("[data-chip-count]").forEach((el) => {
+        el.textContent = counts[el.dataset.chipCount] ?? 0;
+      });
+
+      let filter = "all";
+
+      function matchesFilter(card) {
+        if (filter === "all") return true;
+        if (filter === "new") return card.dataset.new === "1";
+        if (filter === "annual" || filter === "monthly") return card.dataset.billing === filter;
+        if (filter === "dedicated") return card.dataset.type === "dedicated";
+        if (filter === "soon") return isSoon(card);
+        if (filter === "eur" || filter === "usd") return currencyOf(card) === filter;
+        return true;
+      }
+
+      function sortCards() {
+        const mode = sortSelect.value;
+        const sorted = [...cards];
+        if (mode === "price-asc") {
+          sorted.sort((a, b) => Number(a.dataset.price) - Number(b.dataset.price));
+        } else if (mode === "price-desc") {
+          sorted.sort((a, b) => Number(b.dataset.price) - Number(a.dataset.price));
+        } else if (mode === "new") {
+          sorted.sort((a, b) => (Number(b.dataset.new === "1") - Number(a.dataset.new === "1")) || Number(a.dataset.order) - Number(b.dataset.order));
+        } else if (mode === "expiry") {
+          sorted.sort((a, b) => expiryOf(a) - expiryOf(b));
+        } else {
+          sorted.sort((a, b) => Number(a.dataset.order) - Number(b.dataset.order));
+        }
+        sorted.forEach((card) => grid.appendChild(card));
+      }
 
       function applyFilters() {
         const maxPrice = priceFilter.value === "all" ? Infinity : Number(priceFilter.value);
@@ -2968,22 +3122,21 @@
         let visible = 0;
 
         cards.forEach((card) => {
-          const cycleMatch = cycle === "all" || card.dataset.billing === cycle;
           const priceMatch = Number(card.dataset.price) <= maxPrice;
           const searchMatch = !query || normalize(card.dataset.search).includes(query);
-          const show = cycleMatch && priceMatch && searchMatch;
+          const show = matchesFilter(card) && priceMatch && searchMatch;
           card.classList.toggle("is-hidden", !show);
           if (show) visible += 1;
         });
 
-        filterCount.textContent = `${visible} من ${total}`;
+        filterCount.innerHTML = `يظهر <b>${visible}</b> من ${total}`;
         noResults.hidden = visible !== 0;
       }
 
-      cycleButtons.forEach((button) => {
+      chips.forEach((button) => {
         button.addEventListener("click", () => {
-          cycle = button.dataset.cycle;
-          cycleButtons.forEach((item) => {
+          filter = button.dataset.filter;
+          chips.forEach((item) => {
             const active = item === button;
             item.classList.toggle("is-active", active);
             item.setAttribute("aria-pressed", String(active));
@@ -2994,19 +3147,26 @@
 
       priceFilter.addEventListener("change", applyFilters);
       searchInput.addEventListener("input", applyFilters);
-
-      resetButton.addEventListener("click", () => {
-        cycle = "all";
-        priceFilter.value = "30";
-        searchInput.value = "";
-        cycleButtons.forEach((button) => {
-          const active = button.dataset.cycle === "all";
-          button.classList.toggle("is-active", active);
-          button.setAttribute("aria-pressed", String(active));
-        });
+      sortSelect.addEventListener("change", () => {
+        sortCards();
         applyFilters();
       });
 
+      resetButton.addEventListener("click", () => {
+        filter = "all";
+        priceFilter.value = "30";
+        sortSelect.value = "default";
+        searchInput.value = "";
+        chips.forEach((button) => {
+          const active = button.dataset.filter === "all";
+          button.classList.toggle("is-active", active);
+          button.setAttribute("aria-pressed", String(active));
+        });
+        sortCards();
+        applyFilters();
+      });
+
+      sortCards();
       applyFilters();
     })();
   </script>
