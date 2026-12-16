@@ -4,13 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>عروض VPS لهذا الأسبوع — حتى 30$ شهريًا | 11 ديسمبر 2026</title>
-  <meta name="description" content="دليل بسيط لـ85 عرض VPS مدفوع و22 استضافة مجانية، مع فلاتر سنوي/شهري وميزانية حتى 30$ شهريًا والأسعار بالدولار واليورو والريال.">
+  <meta name="description" content="دليل بسيط لـ85 عرض VPS مدفوع و4 أسعار رسمية و22 استضافة مجانية، مع فلاتر سنوي/شهري وميزانية حتى 30$ شهريًا والأسعار بالدولار واليورو والريال.">
   <meta name="theme-color" content="#f3f6f8">
   <link rel="canonical" href="https://hfip.github.io/vps-deals-2026/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="عروض VPS لهذا الأسبوع">
   <meta property="og:title" content="عروض VPS لهذا الأسبوع — حتى 30$ شهريًا | 11 ديسمبر 2026">
-  <meta property="og:description" content="85 عرض VPS مدفوع و22 استضافة مجانية، مع فلاتر سنوي/شهري وميزانية حتى 30$ شهريًا.">
+  <meta property="og:description" content="85 عرض VPS مدفوع و4 أسعار رسمية و22 استضافة مجانية، مع فلاتر سنوي/شهري وميزانية حتى 30$ شهريًا.">
   <meta property="og:image" content="https://hfip.github.io/vps-deals-2026/docs/og.png">
   <meta property="og:url" content="https://hfip.github.io/vps-deals-2026/">
   <meta name="twitter:card" content="summary_large_image">
@@ -487,7 +487,8 @@
       line-height: 1.7;
     }
 
-    .offer-card.is-hidden {
+    .offer-card.is-hidden,
+    .official-card.is-hidden {
       display: none;
     }
 
@@ -938,7 +939,7 @@
       <h1>🔥 عروض VPS لهذا الأسبوع<span class="title-sub">تقرير 11 ديسمبر 2026 · حتى 30$ شهريًا</span></h1>
       <div class="meta">
         <span>🗓 آخر تحديث: الجمعة 11 ديسمبر 2026</span>
-        <span>📌 85 عرضًا مدفوعًا + 22 مجانية</span>
+        <span>📌 85 عرضًا مدفوعًا + 4 أسعار رسمية + 22 مجانية</span>
         <span>💵 أقل سعر يبدأ من <bdi>$1.50 / شهر</bdi></span>
       </div>
     </header>
@@ -965,14 +966,16 @@
         <input type="search" id="providerSearch" placeholder="ابحث باسم المزوّد أو الميزة…" aria-label="بحث في العروض" autocomplete="off">
       </div>
       <div class="chips" id="filterChips" role="group" aria-label="تصفية العروض">
-        <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">الكل <span class="c" data-chip-count="all">85</span></button>
+        <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">الكل <span class="c" data-chip-count="all">89</span></button>
+        <button type="button" class="chip" data-filter="offer" aria-pressed="false">عرض <span class="c" data-chip-count="offer">85</span></button>
+        <button type="button" class="chip" data-filter="official" aria-pressed="false">سعر رسمي <span class="c" data-chip-count="official">4</span></button>
         <button type="button" class="chip" data-filter="new" aria-pressed="false">⭐ جديد <span class="c" data-chip-count="new">22</span></button>
         <button type="button" class="chip" data-filter="annual" aria-pressed="false">سنوي <span class="c" data-chip-count="annual">19</span></button>
-        <button type="button" class="chip" data-filter="monthly" aria-pressed="false">شهري <span class="c" data-chip-count="monthly">66</span></button>
+        <button type="button" class="chip" data-filter="monthly" aria-pressed="false">شهري <span class="c" data-chip-count="monthly">70</span></button>
         <button type="button" class="chip" data-filter="dedicated" aria-pressed="false">🖥️ مخصص <span class="c" data-chip-count="dedicated">1</span></button>
         <button type="button" class="chip" data-filter="soon" aria-pressed="false">⏳ ينتهي قريبًا <span class="c" data-chip-count="soon">4</span></button>
         <button type="button" class="chip" data-filter="eur" aria-pressed="false">يورو € <span class="c" data-chip-count="eur">18</span></button>
-        <button type="button" class="chip" data-filter="usd" aria-pressed="false">دولار $ <span class="c" data-chip-count="usd">67</span></button>
+        <button type="button" class="chip" data-filter="usd" aria-pressed="false">دولار $ <span class="c" data-chip-count="usd">71</span></button>
       </div>
       <div class="fRow">
         <label class="selWrap">ترتيب
@@ -992,7 +995,7 @@
             <option value="all">كل الأسعار</option>
           </select>
         </label>
-        <span class="filter-count" id="filterCount" aria-live="polite">يظهر <b>85</b> من 85</span>
+        <span class="filter-count" id="filterCount" aria-live="polite">يظهر <b>89</b> من 89</span>
         <button type="button" class="filter-reset" id="resetFilters">مسح</button>
       </div>
     </div>
@@ -2766,15 +2769,15 @@
     </div>
 
     <div class="no-results" id="noResults" hidden>
-      <strong>لا توجد عروض مطابقة.</strong>
+      <strong>لا توجد نتائج مطابقة.</strong>
       <span>جرّب دورة فوترة أخرى أو ارفع الحد السعري.</span>
     </div>
 
-    <h2 class="section-title">💵 أسعار رسمية بدون عرض <span class="sec-count neutral">4</span></h2>
+    <h2 class="section-title" id="official-prices">💵 أسعار رسمية بدون عرض <span class="sec-count neutral">4</span></h2>
     <p class="official-note">هذه أسعار VPSNerds الشهرية الرسمية بدون عرض حالي؛ للمقارنة فقط وليست ضمن عروض الأسبوع.</p>
-    <div class="grid">
+    <div class="grid" id="officialGrid">
 
-      <article class="card official-card">
+      <article class="card official-card" data-billing="monthly" data-price="2.500" data-provider="VPSNerds" data-search="VPSNerds Cloud Starter 1 vCPU 1 GB RAM 25 GB SSD 7TB 33 locations KVM root official price monthly">
         <div>
           <div class="card-header">
             <div class="card-title">🌍 VPSNerds <span class="plan-name">Cloud Starter</span></div>
@@ -2794,7 +2797,7 @@
         <a class="deal-link" href="https://myaccount.vpsnerds.com/store/cloud-servers/cloud-starter" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى VPSNerds</a>
       </article>
 
-      <article class="card official-card">
+      <article class="card official-card" data-billing="monthly" data-price="7.000" data-provider="VPSNerds" data-search="VPSNerds Cloud Duppa 2 vCPU 2 GB RAM 80 GB SSD 7TB 33 locations KVM root official price monthly">
         <div>
           <div class="card-header">
             <div class="card-title">🌍 VPSNerds <span class="plan-name">Cloud Duppa</span></div>
@@ -2814,7 +2817,7 @@
         <a class="deal-link" href="https://myaccount.vpsnerds.com/store/cloud-servers/cloud-duppa" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى VPSNerds</a>
       </article>
 
-      <article class="card official-card">
+      <article class="card official-card" data-billing="monthly" data-price="11.000" data-provider="VPSNerds" data-search="VPSNerds Cloud Giver 2 vCPU 4 GB RAM 100 GB SSD 7TB 33 locations KVM root official price monthly">
         <div>
           <div class="card-header">
             <div class="card-title">🌍 VPSNerds <span class="plan-name">Cloud Giver</span></div>
@@ -2834,7 +2837,7 @@
         <a class="deal-link" href="https://myaccount.vpsnerds.com/store/cloud-servers/cloud-giver" target="_blank" rel="noopener noreferrer">🔗 الانتقال إلى VPSNerds</a>
       </article>
 
-      <article class="card official-card">
+      <article class="card official-card" data-billing="monthly" data-price="17.500" data-provider="VPSNerds" data-search="VPSNerds Cloud Geek 3 vCPU 8 GB RAM 256 GB SSD 7TB 33 locations KVM root official price monthly">
         <div>
           <div class="card-header">
             <div class="card-title">🌍 VPSNerds <span class="plan-name">Cloud Geek</span></div>
@@ -3343,10 +3346,13 @@
   <script>
     (() => {
       const grid = document.getElementById("offersGrid");
-      if (!grid) return;
+      const officialGrid = document.getElementById("officialGrid");
+      if (!grid || !officialGrid) return;
 
-      const cards = [...grid.querySelectorAll(".offer-card")];
-      cards.forEach((card, index) => { card.dataset.order = index; });
+      const offerCards = [...grid.querySelectorAll(".offer-card")];
+      const officialCards = [...officialGrid.querySelectorAll(".official-card")];
+      const allCards = [...offerCards, ...officialCards];
+      allCards.forEach((card, index) => { card.dataset.order = index; });
 
       const chips = [...document.querySelectorAll("[data-filter]")];
       const priceFilter = document.getElementById("priceFilter");
@@ -3355,7 +3361,11 @@
       const filterCount = document.getElementById("filterCount");
       const noResults = document.getElementById("noResults");
       const resetButton = document.getElementById("resetFilters");
-      const total = cards.length;
+      const paidTitle = document.getElementById("paid-offers");
+      const paidSub = document.querySelector(".section-sub");
+      const officialTitle = document.getElementById("official-prices");
+      const officialNote = document.querySelector(".official-note");
+      const total = allCards.length;
       const soonWindow = 30 * 86400000;
 
       const normalize = (value) => String(value)
@@ -3382,8 +3392,8 @@
         return Number.isFinite(end) && end > Date.now() && end - Date.now() <= soonWindow;
       };
 
-      // Add visual "new" tags
-      cards.filter((card) => card.dataset.new === "1").forEach((card) => {
+      // Add visual "new" tags to offers only
+      offerCards.filter((card) => card.dataset.new === "1").forEach((card) => {
         const title = card.querySelector(".card-title");
         if (title && !title.querySelector(".new-tag")) {
           const tag = document.createElement("span");
@@ -3393,8 +3403,8 @@
         }
       });
 
-      // Add offer status pill to each active offer card
-      cards.forEach((card) => {
+      // Add offer status pill to each active offer card only
+      offerCards.forEach((card) => {
         if (card.querySelector(".status-pill")) return;
         const price = card.querySelector(".price");
         if (!price) return;
@@ -3406,14 +3416,16 @@
 
       // Fill chip counts from actual cards
       const counts = {
-        all: total,
-        new: cards.filter((card) => card.dataset.new === "1").length,
-        annual: cards.filter((card) => card.dataset.billing === "annual").length,
-        monthly: cards.filter((card) => card.dataset.billing === "monthly").length,
-        dedicated: cards.filter((card) => card.dataset.type === "dedicated").length,
-        soon: cards.filter(isSoon).length,
-        eur: cards.filter((card) => currencyOf(card) === "eur").length,
-        usd: cards.filter((card) => currencyOf(card) === "usd").length
+        all: allCards.length,
+        offer: offerCards.length,
+        official: officialCards.length,
+        new: offerCards.filter((card) => card.dataset.new === "1").length,
+        annual: allCards.filter((card) => card.dataset.billing === "annual").length,
+        monthly: allCards.filter((card) => card.dataset.billing === "monthly").length,
+        dedicated: allCards.filter((card) => card.dataset.type === "dedicated").length,
+        soon: allCards.filter(isSoon).length,
+        eur: allCards.filter((card) => currencyOf(card) === "eur").length,
+        usd: allCards.filter((card) => currencyOf(card) === "usd").length
       };
       document.querySelectorAll("[data-chip-count]").forEach((el) => {
         el.textContent = counts[el.dataset.chipCount] ?? 0;
@@ -3423,6 +3435,8 @@
 
       function matchesFilter(card) {
         if (filter === "all") return true;
+        if (filter === "offer") return card.classList.contains("offer-card");
+        if (filter === "official") return card.classList.contains("official-card");
         if (filter === "new") return card.dataset.new === "1";
         if (filter === "annual" || filter === "monthly") return card.dataset.billing === filter;
         if (filter === "dedicated") return card.dataset.type === "dedicated";
@@ -3431,9 +3445,9 @@
         return true;
       }
 
-      function sortCards() {
+      function sortedList(list) {
         const mode = sortSelect.value;
-        const sorted = [...cards];
+        const sorted = [...list];
         if (mode === "price-asc") {
           sorted.sort((a, b) => Number(a.dataset.price) - Number(b.dataset.price));
         } else if (mode === "price-desc") {
@@ -3445,22 +3459,38 @@
         } else {
           sorted.sort((a, b) => Number(a.dataset.order) - Number(b.dataset.order));
         }
-        sorted.forEach((card) => grid.appendChild(card));
+        return sorted;
+      }
+
+      function sortCards() {
+        sortedList(offerCards).forEach((card) => grid.appendChild(card));
+        sortedList(officialCards).forEach((card) => officialGrid.appendChild(card));
       }
 
       function applyFilters() {
         const maxPrice = priceFilter.value === "all" ? Infinity : Number(priceFilter.value);
         const query = normalize(searchInput.value);
-        let visible = 0;
+        let visibleOffers = 0;
+        let visibleOfficial = 0;
 
-        cards.forEach((card) => {
+        allCards.forEach((card) => {
           const priceMatch = Number(card.dataset.price) <= maxPrice;
           const searchMatch = !query || normalize(card.dataset.search).includes(query);
           const show = matchesFilter(card) && priceMatch && searchMatch;
           card.classList.toggle("is-hidden", !show);
-          if (show) visible += 1;
+          if (show) {
+            if (card.classList.contains("offer-card")) visibleOffers += 1;
+            else visibleOfficial += 1;
+          }
         });
 
+        const showPaid = visibleOffers > 0;
+        const showOfficial = visibleOfficial > 0;
+        [paidTitle, paidSub].forEach((el) => { if (el) el.hidden = !showPaid; });
+        grid.hidden = !showPaid;
+        [officialTitle, officialNote, officialGrid].forEach((el) => { if (el) el.hidden = !showOfficial; });
+
+        const visible = visibleOffers + visibleOfficial;
         filterCount.innerHTML = `يظهر <b>${visible}</b> من ${total}`;
         noResults.hidden = visible !== 0;
       }
