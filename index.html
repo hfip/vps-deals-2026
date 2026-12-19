@@ -192,8 +192,23 @@
     }
 
     .offer-card {
-      background: linear-gradient(180deg, #e7f9ee 0%, #f0fdf4 55%, #fbfffc 100%);
-      border-color: #bbf7d0;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, #fbfefc 0%, #ffffff 100%);
+      border-color: #d1fae5;
+    }
+
+    .offer-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 18px;
+      height: 18px;
+      background: linear-gradient(135deg, #34d399 0 50%, transparent 50%);
+      border-top-left-radius: 17px;
+      opacity: 0.45;
+      pointer-events: none;
     }
 
     .official-card {
@@ -219,9 +234,9 @@
     }
 
     .status-pill.offer {
-      border-color: #bbf7d0;
-      background: #dcfce7;
-      color: #166534;
+      border-color: #d1fae5;
+      background: #f0fdf4;
+      color: #15803d;
     }
 
     .status-pill.official {
