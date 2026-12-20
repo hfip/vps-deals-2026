@@ -271,7 +271,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 
   <div class="notice">
     <div class="ni">⏳</div>
-    <div><b>ينتهي قريبًا: </b><span>عروض VPSNerds السنوية حتى 2 يناير 2027 — متبقٍ <span class="cd" data-until="2027-01-02T23:59:59Z"><b>—</b></span></span></div>
+    <div><b>ينتهي قريبًا: </b><span>عروض VPSNerds السنوية حتى 2 يناير 2027 — متبقٍ <span class="cd" data-until="2027-01-02T23:59:59+03:00"><b>—</b></span></span></div>
   </div>
 
   <div class="hero">
@@ -281,6 +281,11 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       <span class="pill"><b>126</b> عرضًا</span>
       <span class="pill"><b>126</b> متحقق هذا الأسبوع</span>
       <span class="pill"><b>$0.84</b> أقل معادل شهري</span>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+      <a href="#bundles" style="background:var(--brand);color:#fff;font-weight:800;font-size:13px;padding:8px 14px;border-radius:999px;text-decoration:none">🧭 باقات للمبتدئ</a>
+      <a href="#backup" style="background:var(--brand);color:#fff;font-weight:800;font-size:13px;padding:8px 14px;border-radius:999px;text-decoration:none">🛟 البديل الأرخص</a>
+      <a href="#sec-free" style="background:var(--brand);color:#fff;font-weight:800;font-size:13px;padding:8px 14px;border-radius:999px;text-decoration:none">🆓 المجانيات</a>
     </div>
   </div>
 
@@ -303,6 +308,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       <button class="chip" data-cat="official" aria-pressed="false">🏷️ أسعار رسمية <span class="c">4</span></button>
       <button class="chip" data-cat="free" aria-pressed="false">🆓 مجانية <span class="c">25</span></button>
       <button class="chip" data-cat="soon" aria-pressed="false">⏳ ينتهي قريبًا <span class="c">5</span></button>
+      <button class="chip" data-cat="fixed" aria-pressed="false">🔄 تجديد ثابت <span class="c">13</span></button>
       <button class="chip" data-cat="ver" aria-pressed="false">✔ متحقق <span class="c">126</span></button>
       <button class="chip" data-cat="eu" aria-pressed="false">يورو €</button>
       <button class="chip" data-cat="us" aria-pressed="false">دولار $</button>
@@ -320,10 +326,10 @@ html[data-theme="dark"] .cd{color:#fbbf24}
   </div>
   <div class="rateNote">💱 الأسعار بالريال تقديرية بسعر صرف 1$ = 3.75 ر.س و1€ ≈ 1.10$، الدفع حسب عملة المزوّد.</div>
 
-    <section class="sec" data-sec="best">
+    <section class="sec" id="sec-best" data-sec="best">
       <div class="sectionTitle"><h3>🏆 أفضل قيمة هذا الأسبوع</h3><span class="secCount">4</span></div>
       <div class="grid">
-      <article id="offer-vpsnerds-cloud-geek" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver us" data-disc="0" data-monthly="2.5" data-ram="8.0" data-new="0">
+      <article id="offer-vpsnerds-cloud-geek" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver fixed us" data-disc="0" data-monthly="2.5" data-ram="8.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -426,10 +432,10 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       </article>
       </div>
     </section>
-    <section class="sec" data-sec="annual">
+    <section class="sec" id="sec-annual" data-sec="annual">
       <div class="sectionTitle"><h3>📅 عروض سنوية</h3><span class="secCount">31</span></div>
       <div class="grid">
-      <article id="offer-st-hosting-kvm-frankfurt" class="offer card" data-name="ST-Hosting" data-tags="paid annual new ver eu" data-disc="0" data-monthly="4.492" data-ram="8.0" data-new="1">
+      <article id="offer-st-hosting-kvm-frankfurt" class="offer card" data-name="ST-Hosting" data-tags="paid annual new ver fixed eu" data-disc="0" data-monthly="4.492" data-ram="8.0" data-new="1">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0284c7,#38bdf8)">SH</div>
@@ -729,7 +735,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://pawnhoster.com/vps-hosting" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-geek" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver us" data-disc="0" data-monthly="2.5" data-ram="8.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-geek" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver fixed us" data-disc="0" data-monthly="2.5" data-ram="8.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -754,7 +760,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://vpsnerds.com/christmas-specials" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-giver" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver us" data-disc="0" data-monthly="2.167" data-ram="4.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-giver" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver fixed us" data-disc="0" data-monthly="2.167" data-ram="4.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -779,7 +785,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://vpsnerds.com/christmas-specials" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-duppa" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver us" data-disc="0" data-monthly="1.75" data-ram="2.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-duppa" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver fixed us" data-disc="0" data-monthly="1.75" data-ram="2.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -804,7 +810,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://vpsnerds.com/christmas-specials" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-starter" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver us" data-disc="0" data-monthly="1.5" data-ram="1.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-starter" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver fixed us" data-disc="0" data-monthly="1.5" data-ram="1.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -904,7 +910,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://serverhost.com/sale/2026/leb-ads.html" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-d4-networks-kvm-2gb" class="offer card" data-name="D4 Networks" data-tags="paid annual ver us" data-disc="0" data-monthly="2.333" data-ram="2.0" data-new="0">
+      </article><article id="offer-d4-networks-kvm-2gb" class="offer card" data-name="D4 Networks" data-tags="paid annual ver fixed us" data-disc="0" data-monthly="2.333" data-ram="2.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">DN</div>
@@ -979,7 +985,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://cloudcone.com/vps/" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-racknerd-1gb-kvm" class="offer card" data-name="RackNerd" data-tags="paid annual ver us" data-disc="0" data-monthly="1.832" data-ram="1.0" data-new="0">
+      </article><article id="offer-racknerd-1gb-kvm" class="offer card" data-name="RackNerd" data-tags="paid annual ver fixed us" data-disc="0" data-monthly="1.832" data-ram="1.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0e7490,#22d3ee)">R</div>
@@ -1207,7 +1213,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       </article>
       </div>
     </section>
-    <section class="sec" data-sec="monthly">
+    <section class="sec" id="sec-monthly" data-sec="monthly">
       <div class="sectionTitle"><h3>🗓️ عروض شهرية</h3><span class="secCount">66</span></div>
       <div class="grid">
       <article id="offer-vds-net-nl-vps-1" class="offer card" data-name="VDS.net" data-tags="paid monthly new ver us" data-disc="0" data-monthly="3.992" data-ram="2.0" data-new="1">
@@ -1460,7 +1466,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://myaccount.vpsnerds.com/store/cloud-servers/cloud-gold-digger" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-hostcry-vps-starter" class="offer card" data-name="HostCry" data-tags="paid monthly ver us" data-disc="0" data-monthly="7.99" data-ram="4.0" data-new="0">
+      </article><article id="offer-hostcry-vps-starter" class="offer card" data-name="HostCry" data-tags="paid monthly ver fixed us" data-disc="0" data-monthly="7.99" data-ram="4.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#334155,#64748b)">H</div>
@@ -1660,7 +1666,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://lowendtalk.com/discussion/224796" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-crowncloud-kvm-hdd-1" class="offer card" data-name="CrownCloud" data-tags="paid monthly ver us" data-disc="0" data-monthly="5.0" data-ram="1.0" data-new="0">
+      </article><article id="offer-crowncloud-kvm-hdd-1" class="offer card" data-name="CrownCloud" data-tags="paid monthly ver fixed us" data-disc="0" data-monthly="5.0" data-ram="1.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">C</div>
@@ -2685,7 +2691,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://buyvm.net/kvm-dedicated-server-slices/" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-racknerd-1gb-kvm" class="offer card" data-name="RackNerd" data-tags="paid monthly ver us" data-disc="0" data-monthly="17.99" data-ram="0" data-new="0">
+      </article><article id="offer-racknerd-1gb-kvm-2" class="offer card" data-name="RackNerd" data-tags="paid monthly ver us" data-disc="0" data-monthly="17.99" data-ram="0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0e7490,#22d3ee)">R</div>
@@ -2863,10 +2869,10 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       </article>
       </div>
     </section>
-    <section class="sec" data-sec="official">
+    <section class="sec" id="sec-official" data-sec="official">
       <div class="sectionTitle"><h3>🏷️ الأسعار الرسمية</h3><span class="secCount">4</span></div>
       <div class="grid">
-      <article id="offer-vpsnerds-cloud-starter" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver us" data-disc="0" data-monthly="2.5" data-ram="1.0" data-new="0">
+      <article id="offer-vpsnerds-cloud-starter-2" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver fixed us" data-disc="0" data-monthly="2.5" data-ram="1.0" data-new="0">
         <div class="officialBadge">رسمي</div>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -2891,7 +2897,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://myaccount.vpsnerds.com/store/cloud-servers/cloud-starter" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-duppa" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver us" data-disc="0" data-monthly="7.0" data-ram="2.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-duppa-2" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver fixed us" data-disc="0" data-monthly="7.0" data-ram="2.0" data-new="0">
         <div class="officialBadge">رسمي</div>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -2916,7 +2922,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://myaccount.vpsnerds.com/store/cloud-servers/cloud-duppa" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-giver" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver us" data-disc="0" data-monthly="11.0" data-ram="4.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-giver-2" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver fixed us" data-disc="0" data-monthly="11.0" data-ram="4.0" data-new="0">
         <div class="officialBadge">رسمي</div>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -2941,7 +2947,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://myaccount.vpsnerds.com/store/cloud-servers/cloud-giver" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-geek" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver us" data-disc="0" data-monthly="17.5" data-ram="8.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-geek-2" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver fixed us" data-disc="0" data-monthly="17.5" data-ram="8.0" data-new="0">
         <div class="officialBadge">رسمي</div>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -2969,7 +2975,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       </article>
       </div>
     </section>
-    <section class="sec" data-sec="free">
+    <section class="sec" id="sec-free" data-sec="free">
       <div class="sectionTitle"><h3>🆓 استضافات مجانية</h3><span class="secCount">25</span></div>
       <div class="grid">
       <article id="offer-vyce-vps-mini" class="offer card" data-name="vyce.cloud" data-tags="free new ver" data-disc="0" data-monthly="0" data-ram="2" data-new="1">
@@ -3603,9 +3609,9 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 
   <div class="expBox" id="bundles"><h3>🧭 وش أشتري؟ باقات جاهزة للمبتدئ</h3>
 <div class="bundleGrid">
-<div class="bundle"><b class="t">💸 اقتصادية</b>DediRock 2GB سنوي<div class="tot">≈ 48 ر.س / سنة</div><small>أرخص دخول، لكن التجديد غير معلن</small></div>
-<div class="bundle"><b class="t">⚖️ متوازنة</b>ST-Hosting 8GB فرانكفورت<div class="tot">≈ 202 ر.س / سنة</div><small>10TB وتجديد بنفس السعر</small></div>
-<div class="bundle"><b class="t">🏆 أقوى قيمة</b>VPSNerds Cloud Geek 8GB<div class="tot">≈ 113 ر.س / سنة</div><small>256GB تخزين و7TB نقل</small></div>
+<div class="bundle"><b class="t">💸 اقتصادية</b>DediRock 2GB سنوي<div class="tot">≈ 48 ر.س / سنة</div><small>أرخص دخول، لكن التجديد غير معلن</small><div style="margin-top:8px;display:flex;gap:8px;align-items:center"><a href="#offer-dedirock-2gb-kvm" style="font-weight:800;font-size:13px">اذهب للعرض ↑</a><button type="button" class="bundleCopy" data-card="offer-dedirock-2gb-kvm" title="نسخ رابط العرض" style="background:none;border:none;font-size:16px;cursor:pointer;padding:2px 4px">🔗</button></div></div>
+<div class="bundle" style="outline:2px solid var(--brand)"><b class="t">🏆 أقوى قيمة — الأنسب لأغلب الناس</b>VPSNerds Cloud Geek 8GB<div class="tot">≈ 113 ر.س / سنة</div><small>256GB تخزين و7TB نقل وتجديد بنفس السعر</small><div style="margin-top:8px;display:flex;gap:8px;align-items:center"><a href="#offer-vpsnerds-cloud-geek" style="font-weight:800;font-size:13px">اذهب للعرض ↑</a><button type="button" class="bundleCopy" data-card="offer-vpsnerds-cloud-geek" title="نسخ رابط العرض" style="background:none;border:none;font-size:16px;cursor:pointer;padding:2px 4px">🔗</button></div></div>
+<div class="bundle"><b class="t">⚖️ متوازنة أوروبية</b>ST-Hosting 8GB فرانكفورت<div class="tot">≈ 202 ر.س / سنة</div><small>أغلى لأنها فرانكفورت أوروبا + 10TB + تجديد ثابت بنفس السعر</small><div style="margin-top:8px;display:flex;gap:8px;align-items:center"><a href="#offer-st-hosting-kvm-frankfurt" style="font-weight:800;font-size:13px">اذهب للعرض ↑</a><button type="button" class="bundleCopy" data-card="offer-st-hosting-kvm-frankfurt" title="نسخ رابط العرض" style="background:none;border:none;font-size:16px;cursor:pointer;padding:2px 4px">🔗</button></div></div>
 </div></div>
 <div class="expBox" id="backup"><h3>🛟 عندي سيرفر، وش البديل الأرخص؟</h3>
 <p style="margin:0;color:var(--muted);font-size:13.5px">اختر مزوّدك الحالي ونقترح أرخص عرض بنفس الرام أو أكثر.</p>
@@ -3772,12 +3778,12 @@ html[data-theme="dark"] .cd{color:#fbbf24}
    d.style.cssText='position:fixed;bottom:22px;inset-inline:0;margin:auto;width:max-content;max-width:90vw;background:#92400e;color:#fff;font-weight:800;padding:11px 20px;border-radius:16px;z-index:999;box-shadow:0 8px 26px rgba(0,0,0,.3);text-align:center;line-height:1.7';
    document.body.appendChild(d); setTimeout(function(){d.remove();},4500); }
  var cards=[].slice.call(document.querySelectorAll('.offer'));
- cards.forEach(function(c){ var r=c.querySelector('.renew'); if(!r) return;
+ cards.forEach(function(c){ var r=c.querySelector('.renewWarn'); if(!r) return;
    var full=r.getAttribute('data-full')||r.textContent.trim();
    var same=full.indexOf('بنفس السعر')>-1||full.indexOf('نفس السعر')>-1;
    var icon=document.createElement('span');
    icon.className='renewWarn'; icon.textContent=same?'🔄':'⚠️';
-   icon.title=same?'التجديد':'فخ التجديد';
+   icon.title=same?'التجديد':'فخ التجديد'; icon.setAttribute('data-full',full);
    icon.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation();
      toastR((same?'🔄 التجديد: ':'⚠️ فخ التجديد: ')+full+(same?'':' — ألغِ التجديد التلقائي بعد الاشتراك')); });
    r.parentNode.insertBefore(icon,r); r.remove(); });
@@ -3825,10 +3831,27 @@ html[data-theme="dark"] .cd{color:#fbbf24}
     var cur=cards.filter(function(c){return c.dataset.name===sel.value;})[0];
     if(!cur){out.textContent='';return;}
     var curRam=parseFloat(cur.dataset.ram||0);
-    var cands=cards.filter(function(c){return c!==cur&&(c.dataset.tags||'').indexOf('paid')>-1&&parseFloat(c.dataset.ram||0)>=curRam&&parseFloat(c.dataset.monthly)<parseFloat(cur.dataset.monthly);})
+    var seenId={};
+    var cands=cards.filter(function(c){ if(seenId[c.id])return false; seenId[c.id]=1;
+      return c!==cur&&c.dataset.name!==cur.dataset.name&&(c.dataset.tags||'').indexOf('paid')>-1&&parseFloat(c.dataset.ram||0)>=curRam&&parseFloat(c.dataset.monthly)<parseFloat(cur.dataset.monthly);})
       .sort(function(a,b){return parseFloat(a.dataset.monthly)-parseFloat(b.dataset.monthly);});
-    out.innerHTML=cands.length?('بديل أرخص بنفس الرام أو أكثر: '+cands[0].dataset.name+' — '+price(cands[0])+' '+sar(cands[0])):'ما لقينا بديلًا أرخص بنفس الرام — عرضك الحالي قوي.';
+    if(!cands.length){ out.textContent='ما لقينا بديلًا أرخص بنفس الرام — عرضك الحالي قوي.'; return; }
+    function line(label,c){ if(!c) return '';
+      var r=c.querySelector('.renewWarn'); var full=r?(r.getAttribute('data-full')||''):'';
+      var fixed=(c.dataset.tags||'').indexOf('fixed')>-1;
+      return label+': '+c.dataset.name+' — '+price(c)+' '+sar(c)
+        +(fixed?' 🔄 تجديد ثابت':' ⚠️ انتبه للتجديد: '+full)
+        +' <a href="#'+c.id+'" style="font-weight:800">اذهب للعرض ↑</a>'; }
+    var fixedC=cands.filter(function(c){return (c.dataset.tags||'').indexOf('fixed')>-1;})[0];
+    out.innerHTML=line('💸 أرخص سنة أولى',cands[0])
+      +(fixedC&&fixedC!==cands[0]?'<br>'+line('🔄 أرخص بتجديد ثابت',fixedC):'');
   }); }
+ document.querySelectorAll('.bundleCopy').forEach(function(b){
+   b.addEventListener('click',function(){
+     var txt=location.origin+location.pathname+'#'+b.getAttribute('data-card');
+     (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject())
+       .then(function(){ toastR('تم نسخ رابط العرض ✅'); })
+       .catch(function(){ toastR(txt); }); }); });
  cards.forEach(function(c){
    var cd=c.querySelector('.cd[data-until]');
    if(cd){ var b=document.createElement('button'); b.className='calBtn'; b.title='ذكّرني قبل الانتهاء'; b.textContent='📅';
