@@ -3777,7 +3777,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
    d.style.cssText='position:fixed;bottom:22px;inset-inline:0;margin:auto;width:max-content;max-width:90vw;background:#92400e;color:#fff;font-weight:800;padding:11px 20px;border-radius:16px;z-index:999;box-shadow:0 8px 26px rgba(0,0,0,.3);text-align:center;line-height:1.7';
    document.body.appendChild(d); setTimeout(function(){d.remove();},4500); }
  var cards=[].slice.call(document.querySelectorAll('.offer'));
- cards.forEach(function(c){ var r=c.querySelector('.renewWarn'); if(!r) return;
+ cards.forEach(function(c){ var r=c.querySelector('.renew'); if(!r) return;
    var full=r.getAttribute('data-full')||r.textContent.trim();
    var same=full.indexOf('بنفس السعر')>-1||full.indexOf('نفس السعر')>-1;
    var icon=document.createElement('span');
@@ -3836,7 +3836,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       .sort(function(a,b){return parseFloat(a.dataset.monthly)-parseFloat(b.dataset.monthly);});
     if(!cands.length){ out.textContent='ما لقينا بديلًا أرخص بنفس الرام — عرضك الحالي قوي.'; return; }
     function line(label,c){ if(!c) return '';
-      var r=c.querySelector('.renewWarn'); var full=r?(r.getAttribute('data-full')||''):'';
+      var r=c.querySelector('.renewWarn')||c.querySelector('.renew'); var full=r?(r.getAttribute('data-full')||r.textContent.replace('🔄','').trim()):'';
       var fixed=(c.dataset.tags||'').indexOf('fixed')>-1;
       return label+': '+c.dataset.name+' — '+price(c)+' '+sar(c)
         +(fixed?' 🔄 تجديد ثابت':' ⚠️ انتبه للتجديد: '+full)
