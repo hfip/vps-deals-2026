@@ -275,7 +275,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 
   <div class="notice">
     <div class="ni">⏳</div>
-    <div><b>ينتهي قريبًا: </b><span>عروض VPSNerds السنوية حتى 2 يناير 2027 — متبقٍ <span class="cd" data-until="2027-01-02T23:59:59Z"><b>—</b></span></span></div>
+    <div><b>ينتهي قريبًا: </b><span>عروض VPSNerds السنوية حتى 2 يناير 2027 — متبقٍ <span class="cd" data-until="2027-01-02T23:59:59+03:00"><b>—</b></span></span></div>
   </div>
 
   <div class="hero">
@@ -288,6 +288,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
     </div>
   </div>
 
+  <div style="display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:14px 0"><a href="#bundles" style="background:var(--card);color:var(--text);border:1px solid var(--line);text-decoration:none;font-weight:800;padding:10px 18px;border-radius:999px">🧭 باقات للمبتدئ</a><a href="#backup" style="background:var(--card);color:var(--text);border:1px solid var(--line);text-decoration:none;font-weight:800;padding:10px 18px;border-radius:999px">🛟 البديل الأرخص</a><a href="#sec-free" style="background:var(--card);color:var(--text);border:1px solid var(--line);text-decoration:none;font-weight:800;padding:10px 18px;border-radius:999px">🆓 المجانيات</a></div>
   <a class="xlink" href="https://hfip.github.io/usenet-deals-2026/" target="_blank" rel="noopener">
     <span class="xi">🛰️</span>
     <span class="xt"><b>عروض اليوزنت</b><small>دليل منفصل محدّث — اشتراكات وبلوكات وفهارس بأسعار مخفّضة</small></span>
@@ -307,6 +308,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       <button class="chip" data-cat="official" aria-pressed="false">🏷️ أسعار رسمية <span class="c">4</span></button>
       <button class="chip" data-cat="free" aria-pressed="false">🆓 مجانية <span class="c">25</span></button>
       <button class="chip" data-cat="soon" aria-pressed="false">⏳ ينتهي قريبًا <span class="c">5</span></button>
+      <button class="chip" data-cat="fixed" aria-pressed="false">🔄 تجديد ثابت <span class="c">13</span></button>
       <button class="chip" data-cat="ver" aria-pressed="false">✔ متحقق <span class="c">126</span></button>
       <button class="chip" data-cat="eu" aria-pressed="false">يورو €</button>
       <button class="chip" data-cat="us" aria-pressed="false">دولار $</button>
@@ -324,10 +326,10 @@ html[data-theme="dark"] .cd{color:#fbbf24}
   </div>
   <div class="rateNote">💱 الأسعار بالريال تقديرية بسعر صرف 1$ = 3.75 ر.س و1€ ≈ 1.10$، الدفع حسب عملة المزوّد.</div>
 
-    <section class="sec" data-sec="best">
+    <section class="sec" id="sec-best" data-sec="best">
       <div class="sectionTitle"><h3>🏆 أفضل قيمة هذا الأسبوع</h3><span class="secCount">4</span></div>
       <div class="grid">
-      <article id="offer-vpsnerds-cloud-geek" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver us" data-disc="0" data-monthly="2.5" data-ram="8.0" data-new="0">
+      <article id="offer-vpsnerds-cloud-geek" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver fixed us" data-disc="0" data-monthly="2.5" data-ram="8.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -430,10 +432,10 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       </article>
       </div>
     </section>
-    <section class="sec" data-sec="annual">
+    <section class="sec" id="sec-annual" data-sec="annual">
       <div class="sectionTitle"><h3>📅 عروض سنوية</h3><span class="secCount">31</span></div>
       <div class="grid">
-      <article id="offer-st-hosting-kvm-frankfurt" class="offer card" data-name="ST-Hosting" data-tags="paid annual new ver eu" data-disc="0" data-monthly="4.492" data-ram="8.0" data-new="1">
+      <article id="offer-st-hosting-kvm-frankfurt" class="offer card" data-name="ST-Hosting" data-tags="paid annual new ver fixed eu" data-disc="0" data-monthly="4.492" data-ram="8.0" data-new="1">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0284c7,#38bdf8)">SH</div>
@@ -733,7 +735,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://pawnhoster.com/vps-hosting" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-geek" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver us" data-disc="0" data-monthly="2.5" data-ram="8.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-geek" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver fixed us" data-disc="0" data-monthly="2.5" data-ram="8.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -758,7 +760,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://vpsnerds.com/christmas-specials" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-giver" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver us" data-disc="0" data-monthly="2.167" data-ram="4.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-giver" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver fixed us" data-disc="0" data-monthly="2.167" data-ram="4.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -783,7 +785,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://vpsnerds.com/christmas-specials" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-duppa" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver us" data-disc="0" data-monthly="1.75" data-ram="2.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-duppa" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver fixed us" data-disc="0" data-monthly="1.75" data-ram="2.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -808,7 +810,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://vpsnerds.com/christmas-specials" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-starter" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver us" data-disc="0" data-monthly="1.5" data-ram="1.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-starter" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver fixed us" data-disc="0" data-monthly="1.5" data-ram="1.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -908,7 +910,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://serverhost.com/sale/2026/leb-ads.html" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-d4-networks-kvm-2gb" class="offer card" data-name="D4 Networks" data-tags="paid annual ver us" data-disc="0" data-monthly="2.333" data-ram="2.0" data-new="0">
+      </article><article id="offer-d4-networks-kvm-2gb" class="offer card" data-name="D4 Networks" data-tags="paid annual ver fixed us" data-disc="0" data-monthly="2.333" data-ram="2.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">DN</div>
@@ -983,7 +985,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://cloudcone.com/vps/" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-racknerd-1gb-kvm" class="offer card" data-name="RackNerd" data-tags="paid annual ver us" data-disc="0" data-monthly="1.832" data-ram="1.0" data-new="0">
+      </article><article id="offer-racknerd-1gb-kvm" class="offer card" data-name="RackNerd" data-tags="paid annual ver fixed us" data-disc="0" data-monthly="1.832" data-ram="1.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0e7490,#22d3ee)">R</div>
@@ -1211,7 +1213,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       </article>
       </div>
     </section>
-    <section class="sec" data-sec="monthly">
+    <section class="sec" id="sec-monthly" data-sec="monthly">
       <div class="sectionTitle"><h3>🗓️ عروض شهرية</h3><span class="secCount">66</span></div>
       <div class="grid">
       <article id="offer-vds-net-nl-vps-1" class="offer card" data-name="VDS.net" data-tags="paid monthly new ver us" data-disc="0" data-monthly="3.992" data-ram="2.0" data-new="1">
@@ -1464,7 +1466,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://myaccount.vpsnerds.com/store/cloud-servers/cloud-gold-digger" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-hostcry-vps-starter" class="offer card" data-name="HostCry" data-tags="paid monthly ver us" data-disc="0" data-monthly="7.99" data-ram="4.0" data-new="0">
+      </article><article id="offer-hostcry-vps-starter" class="offer card" data-name="HostCry" data-tags="paid monthly ver fixed us" data-disc="0" data-monthly="7.99" data-ram="4.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#334155,#64748b)">H</div>
@@ -1664,7 +1666,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://lowendtalk.com/discussion/224796" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-crowncloud-kvm-hdd-1" class="offer card" data-name="CrownCloud" data-tags="paid monthly ver us" data-disc="0" data-monthly="5.0" data-ram="1.0" data-new="0">
+      </article><article id="offer-crowncloud-kvm-hdd-1" class="offer card" data-name="CrownCloud" data-tags="paid monthly ver fixed us" data-disc="0" data-monthly="5.0" data-ram="1.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">C</div>
@@ -2689,7 +2691,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://buyvm.net/kvm-dedicated-server-slices/" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-racknerd-1gb-kvm" class="offer card" data-name="RackNerd" data-tags="paid monthly ver us" data-disc="0" data-monthly="17.99" data-ram="0" data-new="0">
+      </article><article id="offer-racknerd-1gb-kvm-2" class="offer card" data-name="RackNerd" data-tags="paid monthly ver us" data-disc="0" data-monthly="17.99" data-ram="0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0e7490,#22d3ee)">R</div>
@@ -2867,10 +2869,10 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       </article>
       </div>
     </section>
-    <section class="sec" data-sec="official">
+    <section class="sec" id="sec-official" data-sec="official">
       <div class="sectionTitle"><h3>🏷️ الأسعار الرسمية</h3><span class="secCount">4</span></div>
       <div class="grid">
-      <article id="offer-vpsnerds-cloud-starter" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver us" data-disc="0" data-monthly="2.5" data-ram="1.0" data-new="0">
+      <article id="offer-vpsnerds-cloud-starter-2" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver fixed us" data-disc="0" data-monthly="2.5" data-ram="1.0" data-new="0">
         <div class="officialBadge">رسمي</div>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -2895,7 +2897,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://myaccount.vpsnerds.com/store/cloud-servers/cloud-starter" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-duppa" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver us" data-disc="0" data-monthly="7.0" data-ram="2.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-duppa-2" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver fixed us" data-disc="0" data-monthly="7.0" data-ram="2.0" data-new="0">
         <div class="officialBadge">رسمي</div>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -2920,7 +2922,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://myaccount.vpsnerds.com/store/cloud-servers/cloud-duppa" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-giver" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver us" data-disc="0" data-monthly="11.0" data-ram="4.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-giver-2" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver fixed us" data-disc="0" data-monthly="11.0" data-ram="4.0" data-new="0">
         <div class="officialBadge">رسمي</div>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -2945,7 +2947,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://myaccount.vpsnerds.com/store/cloud-servers/cloud-giver" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vpsnerds-cloud-geek" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver us" data-disc="0" data-monthly="17.5" data-ram="8.0" data-new="0">
+      </article><article id="offer-vpsnerds-cloud-geek-2" class="offer card has-official" data-name="VPSNerds" data-tags="paid monthly official ver fixed us" data-disc="0" data-monthly="17.5" data-ram="8.0" data-new="0">
         <div class="officialBadge">رسمي</div>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -2973,118 +2975,18 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       </article>
       </div>
     </section>
-    <section class="sec" data-sec="free">
+    <section class="sec" id="sec-free" data-sec="free">
       <div class="sectionTitle"><h3>🆓 استضافات مجانية</h3><span class="secCount">25</span></div>
       <div class="grid">
-      <article id="offer-vyce-vps-mini" class="offer card" data-name="vyce.cloud" data-tags="free new ver" data-disc="0" data-monthly="0" data-ram="2" data-new="1">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#334155,#64748b)">VC</div>
-          <div class="oTitle">
-            <h4>vyce.cloud <span class="newTag">جديد</span></h4>
-            <div class="oTag">Vps-Mini</div>
-          </div>
-          <span class="disc soft">مجاني دائمًا</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني</span>
-          
-          
-        </div>
-        
-        <ul class="feats"><li>1 نواة · 2 GB RAM · 6 GB قرص · 20 منفذًا</li><li>Linux بـroot عبر SSH · IPv6 عام · بدون بطاقة · دخول GitHub (حساب عمره 30 يومًا+)</li><li>أقوى مجاني بمواصفات حقيقية، لكن المقاعد محدودة والمناطق ممتلئة حاليًا؛ تجديد يدوي من اللوحة ويُحذف بعد 3 أيام من الإيقاف.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>أوروبا + آسيا</b> — أوروبا / آسيا — ممتلئة حاليًا، وأمريكا قريبًا</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="تجديد يدوي من اللوحة">🔄 تجديد يدوي من اللوحة</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://vyce.cloud" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-neoheberg-vps-free" class="offer card" data-name="NeoHeberg" data-tags="free new ver" data-disc="0" data-monthly="0" data-ram="0.5" data-new="1">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#0e7490,#22d3ee)">N</div>
-          <div class="oTitle">
-            <h4>NeoHeberg <span class="newTag">جديد</span></h4>
-            <div class="oTag">VPS Free</div>
-          </div>
-          <span class="disc soft">مجاني دائمًا</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني</span>
-          
-          
-        </div>
-        
-        <ul class="feats"><li>0.25 vCPU · 512 MB RAM · 5 GB SSD · 250 GB ترافيك/شهر · نسخة احتياطية</li><li>حاوية معزولة بـroot وDebian 13 · IPv6 فقط · بدون بطاقة ولا عملات · جمعية فرنسية غير ربحية</li><li>أنظف الشروط: سجّل وخذ فورًا، لكنه صغير وIPv6 فقط؛ تجديد يدوي ويُحذف بعد 4 أيام من الانتهاء.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>أوروبا</b> — باريس — فرنسا</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="تجديد يدوي من اللوحة">🔄 تجديد يدوي من اللوحة</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://neoheberg.fr" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-altare-always-free" class="offer card" data-name="Altare" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="4.0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#0e7490,#22d3ee)">A</div>
-          <div class="oTitle">
-            <h4>Altare </h4>
-            <div class="oTag">Always Free</div>
-          </div>
-          <span class="disc soft">تطبيقات وبوتات</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني بلا انتهاء</span>
-          <span class="per">/ شهر</span>
-          
-        </div>
-        
-        <ul class="feats"><li>4 GB RAM · 125% CPU (1.25 نواة مشتركة) · 15 GB قرص · 1 server slot</li><li>خيار مجاني قوي للتطوير والتطبيقات الخفيفة والبوتات، لكنه ليس VPS KVM تقليديًا والموارد مشتركة ومحدودة.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>أوروبا + أمريكا + آسيا</b> — أمريكا الشمالية / أوروبا / آسيا والمحيط الهادئ</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://altare.gg/en/pricing" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-weeny-cloud-free" class="offer card" data-name="weeny.cloud" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="1.0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#b45309,#f59e0b)">WC</div>
-          <div class="oTitle">
-            <h4>weeny.cloud </h4>
-            <div class="oTag">Free</div>
-          </div>
-          <span class="disc soft">Linux حقيقي</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 0$</span>
-          <span class="per">/ شهر</span>
-          
-        </div>
-        
-        <ul class="feats"><li>1 vCPU · 1 GB RAM · 10 GiB قرص دائم</li><li>خادم Linux حقيقي مجاني للتطبيقات الصغيرة، لكنه لا يصلح للبوتات الدائمة.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>عالمي</b></div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://weeny.cloud/free" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-oracle-cloud-always-free" class="offer card" data-name="Oracle Cloud" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="12.0" data-new="0">
-        
+      <article id="offer-oracle-cloud-always-free" class="offer card has-extra" data-name="Oracle Cloud" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="12.0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">🖥️ VPS حقيقي</span>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0284c7,#38bdf8)">OC</div>
           <div class="oTitle">
             <h4>Oracle Cloud </h4>
             <div class="oTag">Always Free</div>
           </div>
-          <span class="disc soft">VPS حقيقي</span>
+          
         </div>
         <div class="priceRow">
           <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 0$</span>
@@ -3101,15 +3003,15 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://www.oracle.com/cloud/free/" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-google-cloud-e2-micro" class="offer card" data-name="Google Cloud" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="1.0" data-new="0">
-        
+      </article><article id="offer-google-cloud-e2-micro" class="offer card has-extra" data-name="Google Cloud" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="1.0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">🖥️ VPS حقيقي</span>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#15803d,#22c55e)">GC</div>
           <div class="oTitle">
             <h4>Google Cloud </h4>
             <div class="oTag">e2-micro</div>
           </div>
-          <span class="disc soft">VPS حقيقي</span>
+          
         </div>
         <div class="priceRow">
           <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 0$</span>
@@ -3126,15 +3028,65 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://cloud.google.com/free" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-instabox" class="offer card" data-name="InstaBox" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
+      </article><article id="offer-vyce-vps-mini" class="offer card has-extra" data-name="vyce.cloud" data-tags="free new ver" data-disc="0" data-monthly="0" data-ram="2" data-new="1">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">🖥️ VPS حقيقي</span>
         <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#b45309,#f59e0b)">I</div>
+          <div class="oIcon" style="background:linear-gradient(135deg,#334155,#64748b)">VC</div>
           <div class="oTitle">
-            <h4>InstaBox </h4>
-            <div class="oTag">بيئة تطوير</div>
+            <h4>vyce.cloud <span class="newTag">جديد</span></h4>
+            <div class="oTag">Vps-Mini</div>
           </div>
-          <span class="disc soft">بيئة تطوير</span>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني</span>
+          
+          
+        </div>
+        
+        <ul class="feats"><li>1 نواة · 2 GB RAM · 6 GB قرص · 20 منفذًا</li><li>Linux بـroot عبر SSH · IPv6 عام · بدون بطاقة · دخول GitHub (حساب عمره 30 يومًا+)</li><li>أقوى مجاني بمواصفات حقيقية، لكن المقاعد محدودة والمناطق ممتلئة حاليًا؛ تجديد يدوي من اللوحة ويُحذف بعد 3 أيام من الإيقاف.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>أوروبا + آسيا</b> — أوروبا / آسيا — ممتلئة حاليًا، وأمريكا قريبًا</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="تجديد يدوي من اللوحة">🔄 تجديد يدوي من اللوحة</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://vyce.cloud" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-neoheberg-vps-free" class="offer card has-extra" data-name="NeoHeberg" data-tags="free new ver" data-disc="0" data-monthly="0" data-ram="0.5" data-new="1">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">🖥️ VPS حقيقي</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#0e7490,#22d3ee)">N</div>
+          <div class="oTitle">
+            <h4>NeoHeberg <span class="newTag">جديد</span></h4>
+            <div class="oTag">VPS Free</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني</span>
+          
+          
+        </div>
+        
+        <ul class="feats"><li>0.25 vCPU · 512 MB RAM · 5 GB SSD · 250 GB ترافيك/شهر · نسخة احتياطية</li><li>حاوية معزولة بـroot وDebian 13 · IPv6 فقط · بدون بطاقة ولا عملات · جمعية فرنسية غير ربحية</li><li>أنظف الشروط: سجّل وخذ فورًا، لكنه صغير وIPv6 فقط؛ تجديد يدوي ويُحذف بعد 4 أيام من الانتهاء.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>أوروبا</b> — باريس — فرنسا</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="تجديد يدوي من اللوحة">🔄 تجديد يدوي من اللوحة</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://neoheberg.fr" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-weeny-cloud-free" class="offer card has-extra" data-name="weeny.cloud" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="1.0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#334155,#64748b)">🐧 Linux حقيقي</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#b45309,#f59e0b)">WC</div>
+          <div class="oTitle">
+            <h4>weeny.cloud </h4>
+            <div class="oTag">Free</div>
+          </div>
+          
         </div>
         <div class="priceRow">
           <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 0$</span>
@@ -3142,24 +3094,24 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           
         </div>
         
-        <ul class="feats"><li>1 machine · 4 vCPU · 8 GiB RAM · 20 GiB قرص</li><li>مواصفات قوية للتجربة والتطوير، لكنه ليس خادمًا دائمًا.</li></ul>
+        <ul class="feats"><li>1 vCPU · 1 GB RAM · 10 GiB قرص دائم</li><li>خادم Linux حقيقي مجاني للتطبيقات الصغيرة، لكنه لا يصلح للبوتات الدائمة.</li></ul>
         <div class="bbRow">📍 المنطقة: <b>عالمي</b></div>
         
         
         <div class="oFoot">
           <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
           <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://instabox.sh/" target="_blank" rel="noopener nofollow">اشترك ←</a>
+          <a class="dealBtn" href="https://weeny.cloud/free" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-serv00" class="offer card" data-name="Serv00" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
+      </article><article id="offer-serv00" class="offer card has-extra" data-name="Serv00" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#15803d,#22c55e)">🌐 استضافة مشتركة</span>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">S</div>
           <div class="oTitle">
             <h4>Serv00 </h4>
             <div class="oTag">استضافة مشتركة</div>
           </div>
-          <span class="disc soft">استضافة مشتركة</span>
+          
         </div>
         <div class="priceRow">
           <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 0$</span>
@@ -3176,290 +3128,15 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://www.serv00.com/" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-hidencloud-free" class="offer card" data-name="HidenCloud Free" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#334155,#64748b)">HF</div>
-          <div class="oTitle">
-            <h4>HidenCloud Free </h4>
-            <div class="oTag">بوتات وألعاب</div>
-          </div>
-          <span class="disc soft">بوتات وألعاب</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 0$</span>
-          <span class="per">/ شهر</span>
-          
-        </div>
-        
-        <ul class="feats"><li>2 cores Arm64 · 3 GB DDR5 + 1.5 GB swap · 15 GB + 10 GB نسخ احتياطي</li><li>مناسب لبوتات Discord وماينكرافت، لكنه يحتاج متابعة أسبوعية.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>عالمي</b></div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://www.hidencloud.com/free-server" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-github-codespaces" class="offer card" data-name="GitHub Codespaces" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">GC</div>
-          <div class="oTitle">
-            <h4>GitHub Codespaces </h4>
-            <div class="oTag">بيئة تطوير</div>
-          </div>
-          <span class="disc soft">بيئة تطوير</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 120 ساعة</span>
-          <span class="per">/ شهر</span>
-          
-        </div>
-        
-        <ul class="feats"><li>حصة حساب GitHub Free: 120 ساعة/شهر · 15 GB-شهر</li><li>حاوية تطوير سحابية لأي مستودع، من المتصفح أو عبر SSH.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — غير مذكور</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://docs.github.com/en/billing/concepts/product-billing/github-codespaces" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-google-cloud-shell" class="offer card" data-name="Google Cloud Shell" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">GC</div>
-          <div class="oTitle">
-            <h4>Google Cloud Shell </h4>
-            <div class="oTag">بيئة تطوير</div>
-          </div>
-          <span class="disc soft">بيئة تطوير</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 50 ساعة/أسبوع</span>
-          
-          
-        </div>
-        
-        <ul class="feats"><li>آلة Debian تفاعلية · 5 GB مجلد $HOME دائم</li><li>طرفية Debian مجانية داخل المتصفح مع gcloud جاهز.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — غير مذكور</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://shell.cloud.google.com" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-fly-io" class="offer card" data-name="Fly.io" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">FI</div>
-          <div class="oTitle">
-            <h4>Fly.io </h4>
-            <div class="oTag">تطبيقات</div>
-          </div>
-          <span class="disc soft">تطبيقات</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">من $1 رصيد مجاني</span>
-          
-          
-        </div>
-        
-        <ul class="feats"><li>حتى 3 Machines · غير محدد (أرخص Machine دائم 256 MB) · 10 GB لقطات مجانية</li><li>يشغّل صورة Docker كآلات صغيرة (Machines) قريبة من المستخدمين.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — شبكة عالمية (غير محدد)</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://fly.io/docs/about/pricing/" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-render" class="offer card" data-name="Render" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">R</div>
-          <div class="oTitle">
-            <h4>Render </h4>
-            <div class="oTag">تطبيقات</div>
-          </div>
-          <span class="disc soft">تطبيقات</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 750 ساعة</span>
-          <span class="per">/ شهر</span>
-          
-        </div>
-        
-        <ul class="feats"><li>512 MB</li><li>خدمة ويب مجانية بـ HTTPS من مستودع Git أو صورة Docker.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — غير مذكور</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://render.com/docs/free" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-koyeb" class="offer card" data-name="Koyeb" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#15803d,#22c55e)">K</div>
-          <div class="oTitle">
-            <h4>Koyeb </h4>
-            <div class="oTag">تطبيقات</div>
-          </div>
-          <span class="disc soft">تطبيقات</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني نسخة واحدة</span>
-          
-          
-        </div>
-        
-        <ul class="feats"><li>0.1 vCPU · 512 MB · 2 GB SSD</li><li>نسخة مجانية واحدة لخدمة ويب تُنشر من Git أو Docker.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>أوروبا</b> — فرانكفورت أو واشنطن العاصمة</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://www.koyeb.com/docs/reference/instances" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-railway" class="offer card" data-name="Railway" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#0284c7,#38bdf8)">R</div>
-          <div class="oTitle">
-            <h4>Railway </h4>
-            <div class="oTag">تطبيقات</div>
-          </div>
-          <span class="disc soft">تطبيقات</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">$1 استخدام شهري</span>
-          
-          
-        </div>
-        
-        <ul class="feats"><li>حتى 1 vCPU لكل خدمة · حتى 0.5 GB لكل خدمة · 0.5 GB Volume + 10 GB Bucket</li><li>نشر تطبيقات وقواعد بيانات بنقرة واحدة (Postgres وRedis وMySQL وMongoDB) بدون بطاقة.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — غير مذكور</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://docs.railway.com/reference/pricing/free-trial" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-back4app-containers" class="offer card" data-name="Back4App" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">BA</div>
-          <div class="oTitle">
-            <h4>Back4App </h4>
-            <div class="oTag">Containers</div>
-          </div>
-          <span class="disc soft">تطبيقات</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 0.25 CPU</span>
-          
-          
-        </div>
-        
-        <ul class="feats"><li>0.25 CPU مشترك · 256 MB</li><li>تشغيل أي حاوية Docker من مستودع GitHub مجانًا وبدون بطاقة.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>أمريكا</b> — الولايات المتحدة (USA)</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://www.back4app.com/pricing/container-as-a-service" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-northflank-sandbox" class="offer card" data-name="Northflank" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#15803d,#22c55e)">NS</div>
-          <div class="oTitle">
-            <h4>Northflank </h4>
-            <div class="oTag">Sandbox</div>
-          </div>
-          <span class="disc soft">تطبيقات</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">حتى $20 شهريًا</span>
-          
-          
-        </div>
-        
-        <ul class="feats"><li>Sandbox مجاني للخدمات ومهام cron وقاعدة بيانات، ولا ينام.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — غير مذكور</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://northflank.com/pricing" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-wasmer-edge" class="offer card" data-name="Wasmer Edge" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#b45309,#f59e0b)">WE</div>
-          <div class="oTitle">
-            <h4>Wasmer Edge </h4>
-            <div class="oTag">تطبيقات</div>
-          </div>
-          <span class="disc soft">تطبيقات</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني خطة Hobby</span>
-          
-          
-        </div>
-        
-        <ul class="feats"><li>6 ساعات CPU نشطة/شهر</li><li>خطة Hobby مجانية للمواقع والتطبيقات، بما فيها WordPress، على شبكة Edge.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — شبكة Edge عالمية</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://wasmer.io/pricing" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-cloudflare-workers" class="offer card" data-name="Cloudflare" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
-        <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#be123c,#fb7185)">CW</div>
-          <div class="oTitle">
-            <h4>Cloudflare </h4>
-            <div class="oTag">Workers</div>
-          </div>
-          <span class="disc soft">تطبيقات</span>
-        </div>
-        <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني ضمن الحدود</span>
-          
-          
-        </div>
-        
-        <ul class="feats"><li>10 ms CPU لكل طلب · 128 MB · KV: 1 GB</li><li>كود Serverless على شبكة Cloudflare، مناسب للـ APIs والـ webhooks وواجهات البوتات.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — شبكة Cloudflare العالمية</div>
-        
-        
-        <div class="oFoot">
-          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
-          <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://developers.cloudflare.com/workers/platform/limits/" target="_blank" rel="noopener nofollow">اشترك ←</a>
-        </div>
-      </article><article id="offer-alwaysdata-free" class="offer card" data-name="alwaysdata Free" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
+      </article><article id="offer-alwaysdata-free" class="offer card has-extra" data-name="alwaysdata Free" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#15803d,#22c55e)">🌐 استضافة مشتركة</span>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#15803d,#22c55e)">AF</div>
           <div class="oTitle">
             <h4>alwaysdata Free </h4>
             <div class="oTag">استضافة مشتركة</div>
           </div>
-          <span class="disc soft">استضافة مشتركة</span>
+          
         </div>
         <div class="priceRow">
           <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني مدى الحياة</span>
@@ -3476,65 +3153,340 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://www.alwaysdata.com/en/pricing/" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-vortexa-cloud" class="offer card" data-name="Vortexa Cloud" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
+      </article><article id="offer-northflank-sandbox" class="offer card has-extra" data-name="Northflank" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#1d4ed8,#38bdf8)">📱 تطبيقات</span>
         <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#b45309,#f59e0b)">VC</div>
+          <div class="oIcon" style="background:linear-gradient(135deg,#15803d,#22c55e)">NS</div>
           <div class="oTitle">
-            <h4>Vortexa Cloud </h4>
-            <div class="oTag">بوتات وألعاب</div>
+            <h4>Northflank </h4>
+            <div class="oTag">Sandbox</div>
           </div>
-          <span class="disc soft">بوتات وألعاب</span>
+          
         </div>
         <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني $0.00</span>
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">حتى $20 شهريًا</span>
           
           
         </div>
         
-        <ul class="feats"><li>25% CPU · 256 MB · 2048 MB</li><li>خطط Node.js وJava وLavalink مجانية لبوتات Discord والتطبيقات الصغيرة.</li></ul>
+        <ul class="feats"><li>Sandbox مجاني للخدمات ومهام cron وقاعدة بيانات، ولا ينام.</li></ul>
         <div class="bbRow">📍 المنطقة: <b>عالمي</b> — غير مذكور</div>
         
         
         <div class="oFoot">
           <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
           <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://admin.vortexa.cloud/products/discord-bots/free-nodejs-plan" target="_blank" rel="noopener nofollow">اشترك ←</a>
+          <a class="dealBtn" href="https://northflank.com/pricing" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-weirdhost" class="offer card" data-name="Weirdhost" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
+      </article><article id="offer-render" class="offer card has-extra" data-name="Render" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#1d4ed8,#38bdf8)">📱 تطبيقات</span>
         <div class="oHead">
-          <div class="oIcon" style="background:linear-gradient(135deg,#b45309,#f59e0b)">W</div>
+          <div class="oIcon" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">R</div>
           <div class="oTitle">
-            <h4>Weirdhost </h4>
-            <div class="oTag">بوتات وألعاب</div>
+            <h4>Render </h4>
+            <div class="oTag">تطبيقات</div>
           </div>
-          <span class="disc soft">بوتات وألعاب</span>
+          
         </div>
         <div class="priceRow">
-          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني تجديد يدوي</span>
-          
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 750 ساعة</span>
+          <span class="per">/ شهر</span>
           
         </div>
         
-        <ul class="feats"><li>4 GB · 15 GB</li><li>مزوّد كوري: سيرفرات Minecraft Java مجانية وسيرفرات بوتات Python وNode.js.</li></ul>
-        <div class="bbRow">📍 المنطقة: <b>آسيا</b> — كوريا (المزوّد كوري)</div>
+        <ul class="feats"><li>512 MB</li><li>خدمة ويب مجانية بـ HTTPS من مستودع Git أو صورة Docker.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — غير مذكور</div>
         
         
         <div class="oFoot">
           <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
           <span class="verif">✔ تحقق 18 ديسمبر</span>
-          <a class="dealBtn" href="https://weirdhost.xyz" target="_blank" rel="noopener nofollow">اشترك ←</a>
+          <a class="dealBtn" href="https://render.com/docs/free" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-hn-hosting" class="offer card" data-name="HN Hosting" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+      </article><article id="offer-koyeb" class="offer card has-extra" data-name="Koyeb" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#1d4ed8,#38bdf8)">📱 تطبيقات</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#15803d,#22c55e)">K</div>
+          <div class="oTitle">
+            <h4>Koyeb </h4>
+            <div class="oTag">تطبيقات</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني نسخة واحدة</span>
+          
+          
+        </div>
         
+        <ul class="feats"><li>0.1 vCPU · 512 MB · 2 GB SSD</li><li>نسخة مجانية واحدة لخدمة ويب تُنشر من Git أو Docker.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>أوروبا</b> — فرانكفورت أو واشنطن العاصمة</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://www.koyeb.com/docs/reference/instances" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-fly-io" class="offer card has-extra" data-name="Fly.io" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#1d4ed8,#38bdf8)">📱 تطبيقات</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">FI</div>
+          <div class="oTitle">
+            <h4>Fly.io </h4>
+            <div class="oTag">تطبيقات</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">من $1 رصيد مجاني</span>
+          
+          
+        </div>
+        
+        <ul class="feats"><li>حتى 3 Machines · غير محدد (أرخص Machine دائم 256 MB) · 10 GB لقطات مجانية</li><li>يشغّل صورة Docker كآلات صغيرة (Machines) قريبة من المستخدمين.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — شبكة عالمية (غير محدد)</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://fly.io/docs/about/pricing/" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-railway" class="offer card has-extra" data-name="Railway" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#1d4ed8,#38bdf8)">📱 تطبيقات</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#0284c7,#38bdf8)">R</div>
+          <div class="oTitle">
+            <h4>Railway </h4>
+            <div class="oTag">تطبيقات</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">$1 استخدام شهري</span>
+          
+          
+        </div>
+        
+        <ul class="feats"><li>حتى 1 vCPU لكل خدمة · حتى 0.5 GB لكل خدمة · 0.5 GB Volume + 10 GB Bucket</li><li>نشر تطبيقات وقواعد بيانات بنقرة واحدة (Postgres وRedis وMySQL وMongoDB) بدون بطاقة.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — غير مذكور</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://docs.railway.com/reference/pricing/free-trial" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-back4app-containers" class="offer card has-extra" data-name="Back4App" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#1d4ed8,#38bdf8)">📱 تطبيقات</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">BA</div>
+          <div class="oTitle">
+            <h4>Back4App </h4>
+            <div class="oTag">Containers</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 0.25 CPU</span>
+          
+          
+        </div>
+        
+        <ul class="feats"><li>0.25 CPU مشترك · 256 MB</li><li>تشغيل أي حاوية Docker من مستودع GitHub مجانًا وبدون بطاقة.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>أمريكا</b> — الولايات المتحدة (USA)</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://www.back4app.com/pricing/container-as-a-service" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-wasmer-edge" class="offer card has-extra" data-name="Wasmer Edge" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#1d4ed8,#38bdf8)">📱 تطبيقات</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#b45309,#f59e0b)">WE</div>
+          <div class="oTitle">
+            <h4>Wasmer Edge </h4>
+            <div class="oTag">تطبيقات</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني خطة Hobby</span>
+          
+          
+        </div>
+        
+        <ul class="feats"><li>6 ساعات CPU نشطة/شهر</li><li>خطة Hobby مجانية للمواقع والتطبيقات، بما فيها WordPress، على شبكة Edge.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — شبكة Edge عالمية</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://wasmer.io/pricing" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-cloudflare-workers" class="offer card has-extra" data-name="Cloudflare" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#1d4ed8,#38bdf8)">📱 تطبيقات</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#be123c,#fb7185)">CW</div>
+          <div class="oTitle">
+            <h4>Cloudflare </h4>
+            <div class="oTag">Workers</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني ضمن الحدود</span>
+          
+          
+        </div>
+        
+        <ul class="feats"><li>10 ms CPU لكل طلب · 128 MB · KV: 1 GB</li><li>كود Serverless على شبكة Cloudflare، مناسب للـ APIs والـ webhooks وواجهات البوتات.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — شبكة Cloudflare العالمية</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://developers.cloudflare.com/workers/platform/limits/" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-github-codespaces" class="offer card has-extra" data-name="GitHub Codespaces" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#b45309,#f59e0b)">🛠️ بيئة تطوير</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">GC</div>
+          <div class="oTitle">
+            <h4>GitHub Codespaces </h4>
+            <div class="oTag">بيئة تطوير</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 120 ساعة</span>
+          <span class="per">/ شهر</span>
+          
+        </div>
+        
+        <ul class="feats"><li>حصة حساب GitHub Free: 120 ساعة/شهر · 15 GB-شهر</li><li>حاوية تطوير سحابية لأي مستودع، من المتصفح أو عبر SSH.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — غير مذكور</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://docs.github.com/en/billing/concepts/product-billing/github-codespaces" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-google-cloud-shell" class="offer card has-extra" data-name="Google Cloud Shell" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#b45309,#f59e0b)">🛠️ بيئة تطوير</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">GC</div>
+          <div class="oTitle">
+            <h4>Google Cloud Shell </h4>
+            <div class="oTag">بيئة تطوير</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 50 ساعة/أسبوع</span>
+          
+          
+        </div>
+        
+        <ul class="feats"><li>آلة Debian تفاعلية · 5 GB مجلد $HOME دائم</li><li>طرفية Debian مجانية داخل المتصفح مع gcloud جاهز.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — غير مذكور</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://shell.cloud.google.com" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-instabox" class="offer card has-extra" data-name="InstaBox" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#b45309,#f59e0b)">🛠️ بيئة تطوير</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#b45309,#f59e0b)">I</div>
+          <div class="oTitle">
+            <h4>InstaBox </h4>
+            <div class="oTag">بيئة تطوير</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 0$</span>
+          <span class="per">/ شهر</span>
+          
+        </div>
+        
+        <ul class="feats"><li>1 machine · 4 vCPU · 8 GiB RAM · 20 GiB قرص</li><li>مواصفات قوية للتجربة والتطوير، لكنه ليس خادمًا دائمًا.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>عالمي</b></div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://instabox.sh/" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-altare-always-free" class="offer card has-extra" data-name="Altare" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="4.0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#be185d,#f472b6)">🤖 تطبيقات وبوتات</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#0e7490,#22d3ee)">A</div>
+          <div class="oTitle">
+            <h4>Altare </h4>
+            <div class="oTag">Always Free</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني بلا انتهاء</span>
+          <span class="per">/ شهر</span>
+          
+        </div>
+        
+        <ul class="feats"><li>4 GB RAM · 125% CPU (1.25 نواة مشتركة) · 15 GB قرص · 1 server slot</li><li>خيار مجاني قوي للتطوير والتطبيقات الخفيفة والبوتات، لكنه ليس VPS KVM تقليديًا والموارد مشتركة ومحدودة.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>أوروبا + أمريكا + آسيا</b> — أمريكا الشمالية / أوروبا / آسيا والمحيط الهادئ</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://altare.gg/en/pricing" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-hidencloud-free" class="offer card has-extra" data-name="HidenCloud Free" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">🎮 بوتات وألعاب</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#334155,#64748b)">HF</div>
+          <div class="oTitle">
+            <h4>HidenCloud Free </h4>
+            <div class="oTag">بوتات وألعاب</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني 0$</span>
+          <span class="per">/ شهر</span>
+          
+        </div>
+        
+        <ul class="feats"><li>2 cores Arm64 · 3 GB DDR5 + 1.5 GB swap · 15 GB + 10 GB نسخ احتياطي</li><li>مناسب لبوتات Discord وماينكرافت، لكنه يحتاج متابعة أسبوعية.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>عالمي</b></div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://www.hidencloud.com/free-server" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-hn-hosting" class="offer card has-extra" data-name="HN Hosting" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">🎮 بوتات وألعاب</span>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">HH</div>
           <div class="oTitle">
             <h4>HN Hosting </h4>
             <div class="oTag">بوتات وألعاب</div>
           </div>
-          <span class="disc soft">بوتات وألعاب</span>
+          
         </div>
         <div class="priceRow">
           <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني بلا انتهاء</span>
@@ -3551,15 +3503,65 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://hnhost.net/" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-mcserverhost" class="offer card" data-name="MCServerHost" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+      </article><article id="offer-vortexa-cloud" class="offer card has-extra" data-name="Vortexa Cloud" data-tags="free ver us" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">🎮 بوتات وألعاب</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#b45309,#f59e0b)">VC</div>
+          <div class="oTitle">
+            <h4>Vortexa Cloud </h4>
+            <div class="oTag">بوتات وألعاب</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني $0.00</span>
+          
+          
+        </div>
         
+        <ul class="feats"><li>25% CPU · 256 MB · 2048 MB</li><li>خطط Node.js وJava وLavalink مجانية لبوتات Discord والتطبيقات الصغيرة.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>عالمي</b> — غير مذكور</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://admin.vortexa.cloud/products/discord-bots/free-nodejs-plan" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-weirdhost" class="offer card has-extra" data-name="Weirdhost" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">🎮 بوتات وألعاب</span>
+        <div class="oHead">
+          <div class="oIcon" style="background:linear-gradient(135deg,#b45309,#f59e0b)">W</div>
+          <div class="oTitle">
+            <h4>Weirdhost </h4>
+            <div class="oTag">بوتات وألعاب</div>
+          </div>
+          
+        </div>
+        <div class="priceRow">
+          <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني تجديد يدوي</span>
+          
+          
+        </div>
+        
+        <ul class="feats"><li>4 GB · 15 GB</li><li>مزوّد كوري: سيرفرات Minecraft Java مجانية وسيرفرات بوتات Python وNode.js.</li></ul>
+        <div class="bbRow">📍 المنطقة: <b>آسيا</b> — كوريا (المزوّد كوري)</div>
+        
+        
+        <div class="oFoot">
+          <span class="renew" data-full="التجديد غير معلن">🔄 التجديد غير معلن</span>
+          <span class="verif">✔ تحقق 18 ديسمبر</span>
+          <a class="dealBtn" href="https://weirdhost.xyz" target="_blank" rel="noopener nofollow">اشترك ←</a>
+        </div>
+      </article><article id="offer-mcserverhost" class="offer card has-extra" data-name="MCServerHost" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">🎮 بوتات وألعاب</span>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#be123c,#fb7185)">M</div>
           <div class="oTitle">
             <h4>MCServerHost </h4>
             <div class="oTag">بوتات وألعاب</div>
           </div>
-          <span class="disc soft">بوتات وألعاب</span>
+          
         </div>
         <div class="priceRow">
           <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني ينام عند الخمول</span>
@@ -3576,15 +3578,15 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 18 ديسمبر</span>
           <a class="dealBtn" href="https://www.mcserverhost.com/" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-freemchost" class="offer card" data-name="FreeMCHost" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
-        
+      </article><article id="offer-freemchost" class="offer card has-extra" data-name="FreeMCHost" data-tags="free ver" data-disc="0" data-monthly="0.0" data-ram="0" data-new="0">
+        <span class="extraBadge" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">🎮 بوتات وألعاب</span>
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#7c3aed,#a855f7)">F</div>
           <div class="oTitle">
             <h4>FreeMCHost </h4>
             <div class="oTag">بوتات وألعاب</div>
           </div>
-          <span class="disc soft">بوتات وألعاب</span>
+          
         </div>
         <div class="priceRow">
           <span class="price rtl" style="font-size:15px;direction:rtl;unicode-bidi:isolate">مجاني طابور</span>
@@ -3607,9 +3609,9 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 
   <div class="expBox" id="bundles"><h3>🧭 وش أشتري؟ باقات جاهزة للمبتدئ</h3>
 <div class="bundleGrid">
-<div class="bundle"><b class="t">💸 اقتصادية</b>DediRock 2GB سنوي<div class="tot">≈ 48 ر.س / سنة</div><small>أرخص دخول، لكن التجديد غير معلن</small></div>
-<div class="bundle"><b class="t">⚖️ متوازنة</b>ST-Hosting 8GB فرانكفورت<div class="tot">≈ 202 ر.س / سنة</div><small>10TB وتجديد بنفس السعر</small></div>
-<div class="bundle"><b class="t">🏆 أقوى قيمة</b>VPSNerds Cloud Geek 8GB<div class="tot">≈ 113 ر.س / سنة</div><small>256GB تخزين و7TB نقل</small></div>
+<div class="bundle" id="bundle-eco"><b class="t">💸 اقتصادية للتجربة</b><a href="#offer-dedirock-2gb-kvm">DediRock</a> 2GB سنوي<div class="tot" data-cards="offer-dedirock-2gb-kvm">≈ 48 ر.س / سنة</div><small>أرخص دخول للتجربة، لكن التجديد غير معلن</small></div>
+<div class="bundle" id="bundle-best" style="border:2px solid #0f766e;position:relative"><span style="position:absolute;top:-11px;inset-inline-start:12px;background:#0f766e;color:#fff;font-size:11px;font-weight:800;padding:2px 10px;border-radius:999px">⭐ الأنسب لأغلب المبتدئين</span><b class="t">🏆 أقوى قيمة</b><a href="#offer-vpsnerds-cloud-geek">VPSNerds</a> Cloud Geek 8GB سنوي<div class="tot" data-cards="offer-vpsnerds-cloud-geek">≈ 113 ر.س / سنة</div><small>256GB تخزين و7TB نقل وتجديد بنفس السعر</small></div>
+<div class="bundle" id="bundle-eu"><b class="t">⚖️ متوازنة أوروبية</b><a href="#offer-st-hosting-kvm-frankfurt">ST-Hosting</a> 8GB فرانكفورت سنوي<div class="tot" data-cards="offer-st-hosting-kvm-frankfurt">≈ 202 ر.س / سنة</div><small>أغلى لأنها فرانكفورت أوروبا + 10TB + تجديد ثابت بنفس السعر</small></div>
 </div></div>
 <div class="expBox" id="backup"><h3>🛟 عندي سيرفر، وش البديل الأرخص؟</h3>
 <p style="margin:0;color:var(--muted);font-size:13.5px">اختر مزوّدك الحالي ونقترح أرخص عرض بنفس الرام أو أكثر.</p>
@@ -3617,14 +3619,17 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 <div id="backupOut" style="font-weight:800"></div></div>
 <div class="expBox"><h3>ℹ️ تعليمات سريعة</h3>
 <ul style="margin:0;padding-inline-start:18px;display:grid;gap:5px;font-size:13.5px;color:var(--muted)">
-<li><b>زر 📅 جنب عدّاد الانتهاء:</b> يضيف تذكيرًا لتقويم جوالك قبل انتهاء العرض.</li>
+<li><b>زر 📅 بجانب عدّاد الانتهاء:</b> يضيف تذكيرًا لتقويم جوالك قبل انتهاء العرض.</li>
 <li><b>شارة 🏅 أرخص فئة رام:</b> تعني أن هذا أرخص عرض في فئة رامه بين كل العروض. وإذا تراكبت الشارات بزاوية البطاقة اضغط الشارة نفسها لتبدّل للتي بعدها.</li>
 <li><b>علامة ⚠️ بأسفل البطاقة:</b> اضغطها لعرض فخ التجديد ومعلوماته؛ وعلامة 🔄 تعني التجديد بنفس السعر.</li>
 <li><b>سجل السعر:</b> يبين سعر هذا الأسبوع، ومع كل تحديث جمعة يتراكم ويظهر تغيّر السعر.</li>
-<li><b>علامة التوثيق</b> جنب اسم المزوّد: الخضراء ✓ تعني تحققنا من السعر هذا الأسبوع، واضغطها لعرض تاريخ التحقق.</li>
+<li><b>علامة التوثيق</b> بجانب اسم المزوّد: الخضراء ✓ تعني تحققنا من السعر هذا الأسبوع، واضغطها لعرض تاريخ التحقق.</li>
 <li><b>زر 🔗 نسخ العرض:</b> ينسخ رابطًا مباشرًا لهذا العرض، ومن يفتحه تنزل الصفحة عنده للبطاقة نفسها.</li>
 <li><b>كود الخصم:</b> اضغط الكود نفسه وينسخ تلقائيًا.</li>
-<li><b>إخفاء المنتهي:</b> خانة جنب الترتيب تخفي البطاقات المنتهية من العرض.</li>
+<li><b>فلتر 🔄 تجديد ثابت:</b> يعرض فقط العروض التي تجديدها بنفس سعر العرض.</li>
+<li><b>تصنيف المجانيات:</b> الشارة أعلى كل بطاقة مجانية تبين نوعها، مثل VPS حقيقي أو تطبيقات أو بيئة تطوير أو بوتات وألعاب.</li>
+<li><b>البديل الأرخص:</b> اختر مزوّدك الحالي أسفل الصفحة ويظهر لك أرخص بديل وأرخص بديل بتجديد ثابت، مع تنبيه التجديد إن وجد.</li>
+<li><b>إخفاء المنتهي:</b> خانة بجانب الترتيب تخفي البطاقات المنتهية من العرض.</li>
 </ul></div>
 
 <div class="expBox"><h3>🗂️ أرشيف التحديثات</h3>
@@ -3781,7 +3786,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
    var same=full.indexOf('بنفس السعر')>-1||full.indexOf('نفس السعر')>-1;
    var icon=document.createElement('span');
    icon.className='renewWarn'; icon.textContent=same?'🔄':'⚠️';
-   icon.title=same?'التجديد':'فخ التجديد';
+   icon.title=same?'التجديد':'فخ التجديد'; icon.setAttribute('data-full',full);
    icon.addEventListener('click',function(e){ e.preventDefault(); e.stopPropagation();
      toastR((same?'🔄 التجديد: ':'⚠️ فخ التجديد: ')+full+(same?'':' — ألغِ التجديد التلقائي بعد الاشتراك')); });
    r.parentNode.insertBefore(icon,r); r.remove(); });
@@ -3829,10 +3834,35 @@ html[data-theme="dark"] .cd{color:#fbbf24}
     var cur=cards.filter(function(c){return c.dataset.name===sel.value;})[0];
     if(!cur){out.textContent='';return;}
     var curRam=parseFloat(cur.dataset.ram||0);
-    var cands=cards.filter(function(c){return c!==cur&&(c.dataset.tags||'').indexOf('paid')>-1&&parseFloat(c.dataset.ram||0)>=curRam&&parseFloat(c.dataset.monthly)<parseFloat(cur.dataset.monthly);})
+    var seenId={};
+    var cands=cards.filter(function(c){ if(seenId[c.id])return false; seenId[c.id]=1;
+      return c!==cur&&c.dataset.name!==cur.dataset.name&&(c.dataset.tags||'').indexOf('paid')>-1&&parseFloat(c.dataset.ram||0)>=curRam&&parseFloat(c.dataset.monthly)<parseFloat(cur.dataset.monthly);})
       .sort(function(a,b){return parseFloat(a.dataset.monthly)-parseFloat(b.dataset.monthly);});
-    out.innerHTML=cands.length?('بديل أرخص بنفس الرام أو أكثر: '+cands[0].dataset.name+' — '+price(cands[0])+' '+sar(cands[0])):'ما لقينا بديلًا أرخص بنفس الرام — عرضك الحالي قوي.';
+    if(!cands.length){ out.textContent='ما لقينا بديلًا أرخص بنفس الرام — عرضك الحالي قوي.'; return; }
+    function line(label,c){ if(!c) return '';
+      var r=c.querySelector('.renewWarn')||c.querySelector('.renew'); var full=r?(r.getAttribute('data-full')||r.textContent.replace('🔄','').trim()):'';
+      var fixed=(c.dataset.tags||'').indexOf('fixed')>-1;
+      return label+': '+c.dataset.name+' — '+price(c)+' '+sar(c)
+        +(fixed?' 🔄 تجديد ثابت':' ⚠️ انتبه للتجديد: '+full)
+        +' <a href="#'+c.id+'" style="font-weight:800">اذهب للعرض ↑</a>'; }
+    var fixedC=cands.filter(function(c){return (c.dataset.tags||'').indexOf('fixed')>-1;})[0];
+    out.innerHTML=line('💸 أرخص سنة أولى',cands[0])
+      +(fixedC&&fixedC!==cands[0]?'<br>'+line('🔄 أرخص بتجديد ثابت',fixedC):'');
   }); }
+ function cardSar(id){ var c=document.getElementById(id); if(!c) return 0;
+   var m=sar(c).match(/[\d,.]+/); return m?parseFloat(m[0].replace(',','')):0; }
+ document.querySelectorAll('.bundle .tot').forEach(function(t){
+   var sum=0; (t.dataset.cards||'').split(',').forEach(function(id){ sum+=cardSar(id); });
+   if(sum) t.textContent='≈ '+Math.round(sum)+' ر.س / سنة'; });
+ document.querySelectorAll('.bundle').forEach(function(b){
+   var btn=document.createElement('button'); btn.type='button'; btn.textContent='🔗'; btn.title='نسخ التوصية';
+   btn.style.cssText='margin-top:9px;background:none;border:none;font-size:17px;cursor:pointer;padding:2px 4px';
+   btn.addEventListener('click',function(){
+     var txt=location.origin+location.pathname+'#'+b.id;
+     (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject())
+       .then(function(){ toastR('تم نسخ رابط الباقة ✅'); })
+       .catch(function(){ toastR(txt); }); });
+   b.appendChild(btn); });
  cards.forEach(function(c){
    var cd=c.querySelector('.cd[data-until]');
    if(cd){ var b=document.createElement('button'); b.className='calBtn'; b.title='ذكّرني قبل الانتهاء'; b.textContent='📅';
