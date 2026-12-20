@@ -3614,7 +3614,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 <div class="expBox"><h3>ℹ️ تعليمات سريعة</h3>
 <ul style="margin:0;padding-inline-start:18px;display:grid;gap:5px;font-size:13.5px;color:var(--muted)">
 <li><b>زر 📅 جنب عدّاد الانتهاء:</b> يضيف تذكيرًا لتقويم جوالك قبل انتهاء العرض.</li>
-<li><b>شارة 🏅 أرخص فئة رام:</b> تعني أن هذا أرخص عرض في فئة رامه بين كل العروض. وإذا تراكبت الشارات بزاوية البطاقة اضغط أي شارة لتظهر بالمقدمة وتثبت.</li>
+<li><b>شارة 🏅 أرخص فئة رام:</b> تعني أن هذا أرخص عرض في فئة رامه بين كل العروض. وإذا تراكبت الشارات بزاوية البطاقة اضغط الشارة نفسها لتبدّل للتي بعدها.</li>
 <li><b>علامة ⚠️ بأسفل البطاقة:</b> اضغطها لعرض فخ التجديد ومعلوماته؛ وعلامة 🔄 تعني التجديد بنفس السعر.</li>
 <li><b>سجل السعر:</b> يبين سعر هذا الأسبوع، ومع كل تحديث جمعة يتراكم ويظهر تغيّر السعر.</li>
 <li><b>علامة التوثيق</b> جنب اسم المزوّد: الخضراء ✓ تعني تحققنا من السعر هذا الأسبوع، واضغطها لعرض تاريخ التحقق.</li>
@@ -3800,9 +3800,10 @@ html[data-theme="dark"] .cd{color:#fbbf24}
  function layoutBadges(c){ var bs=[].slice.call(c.querySelectorAll('.extraBadge'));
    bs.forEach(function(s,i){ s.style.insetInlineEnd=(i*16)+'px'; s.style.zIndex=10-i; }); }
  function badge(c,text,bg){ if(!c)return; var s=document.createElement('span');
-   s.className='extraBadge'; s.style.background=bg; s.textContent=text; s.title='اضغط لتقديم الشارة';
+   s.className='extraBadge'; s.style.background=bg; s.textContent=text; s.title='اضغط لتبديل الشارة';
    s.style.cursor='pointer';
-   s.addEventListener('click',function(){ c.insertBefore(s,c.firstChild); layoutBadges(c); });
+   s.addEventListener('click',function(){ var bs=[].slice.call(c.querySelectorAll('.extraBadge'));
+     if(bs.length<2) return; c.appendChild(bs[0]); layoutBadges(c); });
    c.classList.add('has-extra'); c.appendChild(s); layoutBadges(c); }
  [2,4,8,16].forEach(function(tier){
    var inTier=cards.filter(function(c){var r=parseFloat(c.dataset.ram||0);
