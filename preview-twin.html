@@ -3605,9 +3605,9 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 
   <div class="expBox" id="bundles"><h3>🧭 وش أشتري؟ باقات جاهزة للمبتدئ</h3>
 <div class="bundleGrid">
-<div class="bundle"><b class="t">💸 اقتصادية</b>DediRock 2GB سنوي<div class="tot">≈ 48 ر.س / سنة</div><small>أرخص دخول، لكن التجديد غير معلن</small><div style="margin-top:8px;display:flex;gap:8px;align-items:center"><a href="#offer-dedirock-2gb-kvm" style="font-weight:800;font-size:13px">اذهب للعرض ↑</a><button type="button" class="bundleCopy" data-card="offer-dedirock-2gb-kvm" title="نسخ رابط العرض" style="background:none;border:none;font-size:16px;cursor:pointer;padding:2px 4px">🔗</button></div></div>
-<div class="bundle" style="outline:2px solid var(--brand)"><b class="t">🏆 أقوى قيمة — الأنسب لأغلب الناس</b>VPSNerds Cloud Geek 8GB<div class="tot">≈ 113 ر.س / سنة</div><small>256GB تخزين و7TB نقل وتجديد بنفس السعر</small><div style="margin-top:8px;display:flex;gap:8px;align-items:center"><a href="#offer-vpsnerds-cloud-geek" style="font-weight:800;font-size:13px">اذهب للعرض ↑</a><button type="button" class="bundleCopy" data-card="offer-vpsnerds-cloud-geek" title="نسخ رابط العرض" style="background:none;border:none;font-size:16px;cursor:pointer;padding:2px 4px">🔗</button></div></div>
-<div class="bundle"><b class="t">⚖️ متوازنة أوروبية</b>ST-Hosting 8GB فرانكفورت<div class="tot">≈ 202 ر.س / سنة</div><small>أغلى لأنها فرانكفورت أوروبا + 10TB + تجديد ثابت بنفس السعر</small><div style="margin-top:8px;display:flex;gap:8px;align-items:center"><a href="#offer-st-hosting-kvm-frankfurt" style="font-weight:800;font-size:13px">اذهب للعرض ↑</a><button type="button" class="bundleCopy" data-card="offer-st-hosting-kvm-frankfurt" title="نسخ رابط العرض" style="background:none;border:none;font-size:16px;cursor:pointer;padding:2px 4px">🔗</button></div></div>
+<div class="bundle" id="bundle-eco"><b class="t">💸 اقتصادية للتجربة</b><a href="#offer-dedirock-2gb-kvm">DediRock</a> 2GB سنوي<div class="tot" data-cards="offer-dedirock-2gb-kvm">≈ 48 ر.س / سنة</div><small>أرخص دخول للتجربة، لكن التجديد غير معلن</small></div>
+<div class="bundle" id="bundle-best" style="border:2px solid #0f766e;position:relative"><span style="position:absolute;top:-11px;inset-inline-start:12px;background:#0f766e;color:#fff;font-size:11px;font-weight:800;padding:2px 10px;border-radius:999px">⭐ الأنسب لأغلب المبتدئين</span><b class="t">🏆 أقوى قيمة</b><a href="#offer-vpsnerds-cloud-geek">VPSNerds</a> Cloud Geek 8GB سنوي<div class="tot" data-cards="offer-vpsnerds-cloud-geek">≈ 113 ر.س / سنة</div><small>256GB تخزين و7TB نقل وتجديد بنفس السعر</small></div>
+<div class="bundle" id="bundle-eu"><b class="t">⚖️ متوازنة أوروبية</b><a href="#offer-st-hosting-kvm-frankfurt">ST-Hosting</a> 8GB فرانكفورت سنوي<div class="tot" data-cards="offer-st-hosting-kvm-frankfurt">≈ 202 ر.س / سنة</div><small>أغلى لأنها فرانكفورت أوروبا + 10TB + تجديد ثابت بنفس السعر</small></div>
 </div></div>
 <div class="expBox" id="backup"><h3>🛟 عندي سيرفر، وش البديل الأرخص؟</h3>
 <p style="margin:0;color:var(--muted);font-size:13.5px">اختر مزوّدك الحالي ونقترح أرخص عرض بنفس الرام أو أكثر.</p>
@@ -3845,12 +3845,20 @@ html[data-theme="dark"] .cd{color:#fbbf24}
     out.innerHTML=line('💸 أرخص سنة أولى',cands[0])
       +(fixedC&&fixedC!==cands[0]?'<br>'+line('🔄 أرخص بتجديد ثابت',fixedC):'');
   }); }
- document.querySelectorAll('.bundleCopy').forEach(function(b){
-   b.addEventListener('click',function(){
-     var txt=location.origin+location.pathname+'#'+b.getAttribute('data-card');
+ function cardSar(id){ var c=document.getElementById(id); if(!c) return 0;
+   var m=sar(c).match(/[\d,.]+/); return m?parseFloat(m[0].replace(',','')):0; }
+ document.querySelectorAll('.bundle .tot').forEach(function(t){
+   var sum=0; (t.dataset.cards||'').split(',').forEach(function(id){ sum+=cardSar(id); });
+   if(sum) t.textContent='≈ '+Math.round(sum)+' ر.س / سنة'; });
+ document.querySelectorAll('.bundle').forEach(function(b){
+   var btn=document.createElement('button'); btn.type='button'; btn.textContent='🔗'; btn.title='نسخ التوصية';
+   btn.style.cssText='margin-top:9px;background:none;border:none;font-size:17px;cursor:pointer;padding:2px 4px';
+   btn.addEventListener('click',function(){
+     var txt=location.origin+location.pathname+'#'+b.id;
      (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject())
-       .then(function(){ toastR('تم نسخ رابط العرض ✅'); })
-       .catch(function(){ toastR(txt); }); }); });
+       .then(function(){ toastR('تم نسخ رابط الباقة ✅'); })
+       .catch(function(){ toastR(txt); }); });
+   b.appendChild(btn); });
  cards.forEach(function(c){
    var cd=c.querySelector('.cd[data-until]');
    if(cd){ var b=document.createElement('button'); b.className='calBtn'; b.title='ذكّرني قبل الانتهاء'; b.textContent='📅';
