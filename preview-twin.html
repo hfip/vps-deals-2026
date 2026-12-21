@@ -3625,7 +3625,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 <div class="expBox"><h3>ℹ️ تعليمات سريعة</h3>
 <ul style="margin:0;padding-inline-start:18px;display:grid;gap:5px;font-size:13.5px;color:var(--muted)">
 <li><b>زر 📅 بجانب عدّاد الانتهاء:</b> يضيف تذكيرًا لتقويم جوالك قبل انتهاء العرض.</li>
-<li><b>شارة 🏅 أرخص فئة رام:</b> تعني أن هذا أرخص عرض في فئة رامه بين كل العروض. وإذا تراكبت الشارات بزاوية البطاقة اضغط الشارة نفسها لتبدّل للتي بعدها.</li>
+<li><b>شارة 🏅 أرخص عرض:</b> تعني أن هذا أرخص عرض في فئة رامه، مثل «أرخص عرض 8GB» أرخص ما يعطيك 8GB رام، وشارة 🧠 أعلى رام على أكبر رام بالصفحة كلها. وإذا تراكبت الشارات بزاوية البطاقة اضغط الشارة نفسها لتبدّل للتي بعدها.</li>
 <li style="color:#dc2626"><b>علامة ⚠️ بأسفل البطاقة:</b> اضغطها لعرض فخ التجديد ومعلوماته قبل الاشتراك؛ وعلامة 🔄 تعني التجديد بنفس السعر.</li>
 <li><b>سجل السعر:</b> يبين سعر هذا الأسبوع، ومع كل تحديث جمعة يتراكم ويظهر تغيّر السعر.</li>
 <li><b>علامة التوثيق</b> بجانب اسم المزوّد: الخضراء ✓ تعني تحققنا من السعر هذا الأسبوع، واضغطها لعرض تاريخ التحقق.</li>
@@ -3853,7 +3853,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
  var cheapest=paid.slice().sort(function(a,b){return parseFloat(a.dataset.monthly)-parseFloat(b.dataset.monthly);})[0];
  badge(cheapest,'🔥 سعر استثنائي','linear-gradient(135deg,#dc2626,#f97316)');
  var highRam=paid.slice().sort(function(a,b){return parseFloat(b.dataset.ram||0)-parseFloat(a.dataset.ram||0);})[0];
- badge(highRam,'🧠 أعلى رام','linear-gradient(135deg,#0e7490,#22d3ee)');
+ badge(highRam,'🧠 أعلى رام '+(highRam.dataset.ram||'')+'GB','linear-gradient(135deg,#0e7490,#22d3ee)');
  var sel=document.getElementById('curProv'), out=document.getElementById('backupOut');
  if(sel){ var seen={};
    cards.filter(function(c){return (c.dataset.tags||'').indexOf('paid')>-1;})
