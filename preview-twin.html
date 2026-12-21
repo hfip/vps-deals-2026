@@ -3626,7 +3626,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 <ul style="margin:0;padding-inline-start:18px;display:grid;gap:5px;font-size:13.5px;color:var(--muted)">
 <li><b>زر 📅 بجانب عدّاد الانتهاء:</b> يضيف تذكيرًا لتقويم جوالك قبل انتهاء العرض.</li>
 <li><b>شارة 🏅 أرخص فئة رام:</b> تعني أن هذا أرخص عرض في فئة رامه بين كل العروض. وإذا تراكبت الشارات بزاوية البطاقة اضغط الشارة نفسها لتبدّل للتي بعدها.</li>
-<li><b>علامة ⚠️ بأسفل البطاقة:</b> اضغطها لعرض فخ التجديد ومعلوماته؛ وعلامة 🔄 تعني التجديد بنفس السعر.</li>
+<li style="color:#dc2626"><b>علامة ⚠️ بأسفل البطاقة:</b> اضغطها لعرض فخ التجديد ومعلوماته قبل الاشتراك؛ وعلامة 🔄 تعني التجديد بنفس السعر.</li>
 <li><b>سجل السعر:</b> يبين سعر هذا الأسبوع، ومع كل تحديث جمعة يتراكم ويظهر تغيّر السعر.</li>
 <li><b>علامة التوثيق</b> بجانب اسم المزوّد: الخضراء ✓ تعني تحققنا من السعر هذا الأسبوع، واضغطها لعرض تاريخ التحقق.</li>
 <li><b>زر 🔗 نسخ العرض:</b> ينسخ رابطًا مباشرًا لهذا العرض، ومن يفتحه تنزل الصفحة عنده للبطاقة نفسها.</li>
@@ -3634,6 +3634,9 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 <li><b>فلتر 🔄 تجديد ثابت:</b> يعرض فقط العروض التي تجديدها بنفس سعر العرض.</li>
 <li><b>تصنيف المجانيات:</b> الشارة أعلى كل بطاقة مجانية تبين نوعها، مثل VPS حقيقي أو تطبيقات أو بيئة تطوير أو بوتات وألعاب.</li>
 <li><b>البديل الأرخص:</b> اختر مزوّدك الحالي أسفل الصفحة ويظهر لك أرخص بديل وأرخص بديل بتجديد ثابت، مع تنبيه التجديد إن وجد.</li>
+<li><b>أزرار القفز أعلى الصفحة:</b> تنقلك مباشرة للباقات أو البديل الأرخص أو المجانيات، وزرا ↑ ↓ العائمان أسفل الشاشة للقمة وآخر الصفحة.</li>
+<li><b>⏳ مواعيد الانتهاء:</b> قسم قبل الباقات يجمع العروض التي تنتهي قريبًا بتواريخها.</li>
+<li style="color:#dc2626"><b>الأسعار بالريال تقديرية</b> بسعر الصرف المعلن أعلى الصفحة، والمبلغ النهائي حسب عملة المزوّد والضرائب.</li>
 <li><b>إخفاء المنتهي:</b> خانة بجانب الترتيب تخفي البطاقات المنتهية من العرض.</li>
 </ul></div>
 
@@ -3654,6 +3657,10 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       <li>لا نتحمّل مسؤولية محتوى أو سياسات المواقع الخارجية، واستخدامك لها على مسؤوليتك.</li>
     </ul>
   </div>
+<div id="navFloat" style="position:fixed;bottom:18px;inset-inline-end:14px;z-index:900;display:flex;flex-direction:column;gap:8px">
+<button type="button" id="goTop" title="إلى القمة" style="width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:19px;font-weight:900;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.18)">↑</button>
+<button type="button" id="goBottom" title="إلى آخر الصفحة" style="width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:19px;font-weight:900;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.18)">↓</button>
+</div>
 <footer class="site-author">
     <p>إعداد وتنسيق: <a class="telegram" href="https://t.me/Abdulluh_X" target="_blank" rel="noopener noreferrer">عبدالله <span class="tg-handle">@Abdulluh_X</span></a> — للتواصل والجديد</p>
     <p class="dua">هذه الصفحة مجانية، ولا تنسونا من صالح دعواتكم 🤍</p>
@@ -3902,6 +3909,9 @@ html[data-theme="dark"] .cd{color:#fbbf24}
      el.style.boxShadow=on?'0 0 0 3px #f59e0b, 0 0 26px #f59e0b':'0 0 0 1px #f59e0b'; },450);
    setTimeout(function(){ clearInterval(iv); el.style.boxShadow=''; },7000); }
   window.addEventListener('hashchange',glow); setTimeout(glow,350); })();
+
+ document.getElementById('goTop').addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+ document.getElementById('goBottom').addEventListener('click',function(){ window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'}); });
 
 })();
 </script>
