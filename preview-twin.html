@@ -3961,8 +3961,8 @@ html[data-theme="dark"] .cd{color:#fbbf24}
  cmpBar.innerHTML='<span id="cmpN"></span><button type="button" id="cmpClear" title="إلغاء المقارنة" style="border:none;background:transparent;color:var(--muted);font-size:15px;font-weight:900;cursor:pointer;padding:4px 6px">✕</button><button type="button" id="cmpGo" style="border:none;background:#0f766e;color:#fff;border-radius:999px;padding:7px 14px;font-weight:800;cursor:pointer;font-family:inherit">قارن</button>';
  document.body.appendChild(cmpBar);
  function toggleCompare(c,btn){ var i=cmpSel.indexOf(c.id);
-   if(i>-1){ cmpSel.splice(i,1); btn.style.background='var(--card)'; }
-   else{ if(cmpSel.length>=3){ toastR('الحد الأقصى 3 عروض للمقارنة'); return; } cmpSel.push(c.id); btn.style.background='#ccfbf1'; }
+   if(i>-1){ cmpSel.splice(i,1); }
+   else{ if(cmpSel.length>=3){ toastR('الحد الأقصى 3 عروض للمقارنة'); return; } cmpSel.push(c.id); } document.querySelectorAll('article.offer').forEach(function(x){ if(x.id===c.id){ var b=x.querySelector('[title="قارن"]'); if(b) b.style.background=cmpSel.indexOf(c.id)>-1?'#ccfbf1':'var(--card)'; } });
    cmpBar.style.display=cmpSel.length?'flex':'none';
    document.getElementById('cmpN').textContent='⚖️ '+cmpSel.length+' للمقارنة'; }
  document.getElementById('cmpClear').addEventListener('click',function(){
@@ -3978,7 +3978,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
    var html='<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px">';
    rows.forEach(function(r){ html+='<tr><td style="padding:8px;font-weight:800;border-bottom:1px solid var(--line)">'+r[0]+'</td>'
      +cmpSel.map(function(id){ var c=document.getElementById(id);
-       return '<td style="padding:8px;border-bottom:1px solid var(--line)">'+r[1](c)+'</td>'; }).join('')+'</tr>'; });
+       var v=document.createElement('td'); v.style.cssText='padding:8px;border-bottom:1px solid var(--line)'; v.textContent=r[1](c); return v.outerHTML; }).join('')+'</tr>'; });
    html+='</table></div>';
    var ov=document.createElement('div');
    ov.style.cssText='position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px';
@@ -4000,6 +4000,41 @@ html[data-theme="dark"] .cd{color:#fbbf24}
    var renew=parseFloat(m[1])/(m[2]==='سنة'?12:1), monthly=parseFloat(c.dataset.monthly);
    if(renew>monthly*1.2){ var pct=Math.round((1-monthly/renew)*100);
      if(pct>=20) badge(c,'💸 خصم '+pct+'% أول سنة','linear-gradient(135deg,#b45309,#f59e0b)'); } });
+
+ // unified filter re-apply: every filter respects the others + counter + pergb sort
+ function applyAll(){
+   var q=(document.getElementById('q').value||'').trim().toLowerCase();
+   var chip=document.querySelector('#chips .chip.on');
+   var cat=chip?chip.dataset.cat:'all';
+   var bb=document.getElementById('bbSel'); var wantBb=bb?bb.value:'';
+   var he=document.getElementById('hideExpired');
+   var seen={}, shown=0;
+   cards.forEach(function(c){
+     var ok=true;
+     if(cat&&cat!=='all'&&(c.dataset.tags||'').split(' ').indexOf(cat)<0) ok=false;
+     if(q&&c.textContent.toLowerCase().indexOf(q)<0) ok=false;
+     if(wantBb&&bb(c).indexOf(wantBb)<0) ok=false;
+     if(ramSel&&parseFloat(c.dataset.ram||0)<ramSel) ok=false;
+     if(favOnly&&favs.indexOf(c.id)<0) ok=false;
+     if(he&&he.checked&&c.classList.contains('is-expired')) ok=false;
+     c.classList.toggle('hide',!ok); c.style.display=ok?'':'none';
+     if(ok&&!seen[c.id]){ seen[c.id]=1; shown++; }
+   });
+   var cnt=document.getElementById('count');
+   if(cnt) cnt.innerHTML='يظهر <b>'+shown+'</b> من 126';
+   document.querySelectorAll('.sec').forEach(function(sec){
+     var any=[].slice.call(sec.querySelectorAll('.offer')).some(function(c){return c.style.display!=='none';});
+     sec.style.display=any?'':'none'; });
+   var sortEl2=document.getElementById('sort');
+   if(sortEl2&&sortEl2.value==='pergb'){
+     document.querySelectorAll('.grid').forEach(function(g){
+       [...g.querySelectorAll('article.offer')].sort(function(a,b){
+         var ra=parseFloat(a.dataset.ram||0), rb=parseFloat(b.dataset.ram||0);
+         return (ra?parseFloat(a.dataset.monthly)/ra:1e9)-(rb?parseFloat(b.dataset.monthly)/rb:1e9);
+       }).forEach(function(c){ g.appendChild(c); }); }); }
+ }
+ ['input','change','click'].forEach(function(ev){
+   document.querySelector('.filters').addEventListener(ev,function(){ setTimeout(applyAll,0); }); });
 
 })();
 </script>
