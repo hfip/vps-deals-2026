@@ -3991,8 +3991,9 @@ html[data-theme="dark"] .cd{color:#fbbf24}
        return va-vb; }).forEach(function(c){ g.appendChild(c); }); }); });
  // discount badge: first-year vs renewal where renewal price known
  cards.forEach(function(c){ var t=c.querySelector('.renew'); if(!t) return;
-   var m=t.textContent.match(/\$\s?([\d.]+)/); if(!m) return;
-   var renew=parseFloat(m[1]), monthly=parseFloat(c.dataset.monthly);
+   var full=t.dataset.full||t.textContent;
+   var m=full.match(/\$\s?([\d.]+)\s*\/(شهر|سنة)/); if(!m) return;
+   var renew=parseFloat(m[1])/(m[2]==='سنة'?12:1), monthly=parseFloat(c.dataset.monthly);
    if(renew>monthly*1.2){ var pct=Math.round((1-monthly/renew)*100);
      if(pct>=20) badge(c,'💸 خصم '+pct+'% أول سنة','linear-gradient(135deg,#b45309,#f59e0b)'); } });
 
