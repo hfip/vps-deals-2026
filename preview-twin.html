@@ -285,11 +285,6 @@ html[data-theme="dark"] .cd{color:#fbbf24}
   </div>
 
   <div style="display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:14px 0"><a href="#bundles" style="background:var(--card);color:var(--text);border:1px solid var(--line);text-decoration:none;font-weight:800;padding:10px 18px;border-radius:999px">🧭 باقات للمبتدئ</a><a href="#backup" style="background:var(--card);color:var(--text);border:1px solid var(--line);text-decoration:none;font-weight:800;padding:10px 18px;border-radius:999px">🛟 البديل الأرخص</a><a href="#sec-free" style="background:var(--card);color:var(--text);border:1px solid var(--line);text-decoration:none;font-weight:800;padding:10px 18px;border-radius:999px">🆓 المجانيات</a></div>
-  <div class="shareRow" style="display:flex;gap:9px;flex-wrap:wrap;margin:0 0 14px">
-    <a id="shareTg" href="#" target="_blank" rel="noopener" style="flex:1;text-align:center;text-decoration:none;font-weight:800;color:#fff;border-radius:12px;padding:12px;background:#229ed9">✈️ شارك بتيليجرام</a>
-    <a id="shareWa" href="#" target="_blank" rel="noopener" style="flex:1;text-align:center;text-decoration:none;font-weight:800;color:#fff;border-radius:12px;padding:12px;background:#25d366">💬 شارك بواتساب</a>
-    <button id="copySummary" type="button" style="flex:1;border:none;cursor:pointer;font-weight:800;color:#fff;border-radius:12px;padding:12px;background:#0f766e;font-family:inherit;font-size:15px">📋 انسخ الملخص</button>
-  </div>
   <a class="xlink" href="https://hfip.github.io/usenet-deals-2026/" target="_blank" rel="noopener">
     <span class="xi">🛰️</span>
     <span class="xt"><b>عروض اليوزنت</b><small>دليل منفصل محدّث — اشتراكات وبلوكات وفهارس بأسعار مخفّضة</small></span>
@@ -3907,17 +3902,6 @@ html[data-theme="dark"] .cd{color:#fbbf24}
      el.style.boxShadow=on?'0 0 0 3px #f59e0b, 0 0 26px #f59e0b':'0 0 0 1px #f59e0b'; },450);
    setTimeout(function(){ clearInterval(iv); el.style.boxShadow=''; },7000); }
   window.addEventListener('hashchange',glow); setTimeout(glow,350); })();
- var news=cards.filter(function(c){return c.dataset.new==='1';}).slice(0,3)
-   .map(function(c){return '• '+c.dataset.name;}).join('\n');
- var summary='🖥️ الدليل الشامل لعروض VPS — تحديث أسبوعي\nأبرز الجديد:\n'+news+'\nhttps://hfip.github.io/vps-deals-2026/';
- var tg=document.getElementById('shareTg'), wa=document.getElementById('shareWa');
- if(tg) tg.href='https://t.me/share/url?url='+encodeURIComponent('https://hfip.github.io/vps-deals-2026/')+'&text='+encodeURIComponent(summary);
- if(wa) wa.href='https://wa.me/?text='+encodeURIComponent(summary);
- var cs=document.getElementById('copySummary');
- if(cs) cs.addEventListener('click',function(){
-   (navigator.clipboard?navigator.clipboard.writeText(summary):Promise.reject())
-     .then(function(){ toastR('تم نسخ ملخص التحديث ✅'); })
-     .catch(function(){ toastR(summary); }); });
 
 })();
 </script>
