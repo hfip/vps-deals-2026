@@ -314,6 +314,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
         <select id="sort">
           <option value="default">الافتراضي</option>
           <option value="price">الأرخص شهريًا</option>
+          <option value="pergb">الأرخص لكل 1GB رام</option>
           <option value="new">الجديد أولًا</option>
         </select>
       </label>
@@ -3603,6 +3604,15 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       </div>
     </section>
 
+  <div class="sectionTitle" style="margin-top:26px"><h3>🗺️ مراجع ومجتمعات</h3></div>
+  <div class="infoBox"><ul>
+    <li><b><a href="https://lowendtalk.com/" target="_blank" rel="noopener">LowEndTalk</a></b> — أكبر مجتمع لعروض VPS الرخيصة ومراجعات المزوّدين.</li>
+    <li><b><a href="https://lowendbox.com/" target="_blank" rel="noopener">LowEndBox</a></b> — نشر عروض المزوّدين الصغار وعروض نهاية العام.</li>
+    <li><b><a href="https://www.reddit.com/r/VPS/" target="_blank" rel="noopener">r/VPS</a></b> — نقاشات وتجارب المستخدمين.</li>
+    <li><b><a href="https://bench.sh/" target="_blank" rel="noopener">bench.sh</a></b> — سكربت قياس أداء السيرفر وسرعة الشبكة بعد الشراء.</li>
+    <li><b><a href="https://yabs.sh/" target="_blank" rel="noopener">YABS</a></b> — قياس شامل للمعالج والقرص والشبكة.</li>
+  </ul></div>
+
   <div class="sectionTitle" style="margin-top:26px"><h3>⏳ مواعيد الانتهاء</h3></div>
   <div class="infoBox">
     <ul>
@@ -3908,6 +3918,83 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 
  document.getElementById('goTop').addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
  document.getElementById('goBottom').addEventListener('click',function(){ window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'}); });
+
+ // RAM filter chips
+ var ramSel=0;
+ var ramRow=document.createElement('div'); ramRow.className='chips'; ramRow.style.marginTop='8px';
+ ramRow.innerHTML=[0,1,2,4,8].map(function(r){
+   return '<button class="chip'+(r===0?' on':'')+'" data-ram="'+r+'">'+(r===0?'كل الرام':'🧠 '+r+'GB'+(r===8?'+':''))+'</button>';}).join('');
+ document.getElementById('chips').after(ramRow);
+ ramRow.addEventListener('click',function(e){ var b=e.target.closest('[data-ram]'); if(!b) return;
+   ramSel=parseFloat(b.dataset.ram);
+   ramRow.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===b);});
+   cards.forEach(function(c){ var r=parseFloat(c.dataset.ram||0);
+     var ok=!ramSel||(ramSel===8?r>=8:r===ramSel);
+     c.dataset.ramhide=ok?'':'1'; c.style.display=ok?'':'none'; }); });
+ // favorites
+ var favs=[]; try{ favs=JSON.parse(localStorage.getItem('vpsFavs')||'[]'); }catch(e){}
+ var favChip=document.createElement('button'); favChip.className='chip'; favChip.textContent='⭐ مفضلة';
+ document.getElementById('chips').appendChild(favChip);
+ var favOnly=false;
+ favChip.addEventListener('click',function(){ favOnly=!favOnly; favChip.classList.toggle('on',favOnly);
+   cards.forEach(function(c){ c.style.display=(!favOnly||favs.indexOf(c.id)>-1)?'':'none'; }); });
+ cards.forEach(function(c){
+   var foot=c.querySelector('.oFoot'); if(!foot) return;
+   var star=document.createElement('button'); star.type='button'; star.title='مفضلة';
+   star.style.cssText='border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 10px;cursor:pointer;font-size:15px';
+   function paint(){ star.textContent=favs.indexOf(c.id)>-1?'⭐':'☆'; } paint();
+   star.addEventListener('click',function(){ var i=favs.indexOf(c.id);
+     if(i>-1) favs.splice(i,1); else favs.push(c.id);
+     try{ localStorage.setItem('vpsFavs',JSON.stringify(favs)); }catch(e){}
+     document.querySelectorAll('article.offer').forEach(function(x){ if(x.id===c.id){ var b=x.querySelector('[title="مفضلة"]'); if(b) b.textContent=favs.indexOf(c.id)>-1?'⭐':'☆'; } }); });
+   foot.insertBefore(star,foot.firstChild);
+   var cmp=document.createElement('button'); cmp.type='button'; cmp.title='قارن'; cmp.textContent='⚖️';
+   cmp.style.cssText='border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 10px;cursor:pointer;font-size:15px';
+   cmp.addEventListener('click',function(){ toggleCompare(c,cmp); });
+   foot.insertBefore(cmp,foot.firstChild);
+ });
+ // compare
+ var cmpSel=[];
+ var cmpBar=document.createElement('div');
+ cmpBar.style.cssText='position:fixed;bottom:16px;inset-inline-start:12px;z-index:901;display:none;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 10px;box-shadow:0 3px 12px rgba(0,0,0,.14);font-weight:800;font-size:13px';
+ cmpBar.innerHTML='<span id="cmpN"></span><button type="button" id="cmpGo" style="border:none;background:#0f766e;color:#fff;border-radius:999px;padding:7px 14px;font-weight:800;cursor:pointer;font-family:inherit">قارن</button>';
+ document.body.appendChild(cmpBar);
+ function toggleCompare(c,btn){ var i=cmpSel.indexOf(c.id);
+   if(i>-1){ cmpSel.splice(i,1); btn.style.background='var(--card)'; }
+   else{ if(cmpSel.length>=3){ toastR('الحد الأقصى 3 عروض للمقارنة'); return; } cmpSel.push(c.id); btn.style.background='#ccfbf1'; }
+   cmpBar.style.display=cmpSel.length?'flex':'none';
+   document.getElementById('cmpN').textContent='⚖️ '+cmpSel.length+' للمقارنة'; }
+ document.getElementById('cmpGo').addEventListener('click',function(){
+   if(cmpSel.length<2){ toastR('اختر عرضين على الأقل'); return; }
+   var rows=[['المزوّد',function(c){return c.dataset.name;}],
+     ['الرام',function(c){return (c.dataset.ram||'—')+'GB';}],
+     ['المعادل الشهري',function(c){return '$'+parseFloat(c.dataset.monthly).toFixed(2);}],
+     ['سعر كل 1GB',function(c){var r=parseFloat(c.dataset.ram||0);return r?'$'+(parseFloat(c.dataset.monthly)/r).toFixed(2):'—';}],
+     ['التجديد',function(c){var t=c.querySelector('.renew');return t?t.textContent.trim()||'—':'—';}]];
+   var html='<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px">';
+   rows.forEach(function(r){ html+='<tr><td style="padding:8px;font-weight:800;border-bottom:1px solid var(--line)">'+r[0]+'</td>'
+     +cmpSel.map(function(id){ var c=document.getElementById(id);
+       return '<td style="padding:8px;border-bottom:1px solid var(--line)">'+r[1](c)+'</td>'; }).join('')+'</tr>'; });
+   html+='</table></div>';
+   var ov=document.createElement('div');
+   ov.style.cssText='position:fixed;inset:0;z-index:1000;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px';
+   ov.innerHTML='<div style="background:var(--card);color:var(--text);border-radius:18px;padding:18px;max-width:640px;width:100%"><h3 style="margin:0 0 10px">⚖️ مقارنة العروض</h3>'+html+'<button type="button" style="margin-top:14px;border:none;background:#0f766e;color:#fff;border-radius:12px;padding:10px 22px;font-weight:800;cursor:pointer;font-family:inherit">إغلاق</button></div>';
+   ov.addEventListener('click',function(e){ if(e.target===ov||e.target.tagName==='BUTTON') ov.remove(); });
+   document.body.appendChild(ov); });
+ // sort by price per GB
+ var sortEl=document.getElementById('sort');
+ if(sortEl) sortEl.addEventListener('change',function(){ if(sortEl.value!=='pergb') return;
+   document.querySelectorAll('.grid').forEach(function(g){
+     [...g.querySelectorAll('article.offer')].sort(function(a,b){
+       var ra=parseFloat(a.dataset.ram||0), rb=parseFloat(b.dataset.ram||0);
+       var va=ra?parseFloat(a.dataset.monthly)/ra:1e9, vb=rb?parseFloat(b.dataset.monthly)/rb:1e9;
+       return va-vb; }).forEach(function(c){ g.appendChild(c); }); }); });
+ // discount badge: first-year vs renewal where renewal price known
+ cards.forEach(function(c){ var t=c.querySelector('.renew'); if(!t) return;
+   var m=t.textContent.match(/\$\s?([\d.]+)/); if(!m) return;
+   var renew=parseFloat(m[1]), monthly=parseFloat(c.dataset.monthly);
+   if(renew>monthly*1.2){ var pct=Math.round((1-monthly/renew)*100);
+     if(pct>=20) badge(c,'💸 خصم '+pct+'% أول سنة','linear-gradient(135deg,#b45309,#f59e0b)'); } });
 
 })();
 </script>
