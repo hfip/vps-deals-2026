@@ -3634,7 +3634,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 <li><b>فلتر 🔄 تجديد ثابت:</b> يعرض فقط العروض التي تجديدها بنفس سعر العرض.</li>
 <li><b>تصنيف المجانيات:</b> الشارة أعلى كل بطاقة مجانية تبين نوعها، مثل VPS حقيقي أو تطبيقات أو بيئة تطوير أو بوتات وألعاب.</li>
 <li><b>البديل الأرخص:</b> اختر مزوّدك الحالي أسفل الصفحة ويظهر لك أرخص بديل وأرخص بديل بتجديد ثابت، مع تنبيه التجديد إن وجد.</li>
-<li><b>أزرار القفز أعلى الصفحة:</b> تنقلك مباشرة للباقات أو البديل الأرخص أو المجانيات، والسهم العائم أسفل الشاشة ينزلك لآخر الصفحة من القمة ويرجعك لها من الأسفل، ويختفي أثناء التصفح.</li>
+<li><b>أزرار القفز أعلى الصفحة:</b> تنقلك مباشرة للباقات أو البديل الأرخص أو المجانيات، وزرا ↑ ↓ الصغيران الثابتان أسفل الشاشة للقمة وآخر الصفحة.</li>
 <li><b>⏳ مواعيد الانتهاء:</b> قسم قبل الباقات يجمع العروض التي تنتهي قريبًا بتواريخها.</li>
 <li style="color:#dc2626"><b>الأسعار بالريال تقديرية</b> بسعر الصرف المعلن أعلى الصفحة، والمبلغ النهائي حسب عملة المزوّد والضرائب.</li>
 <li><b>إخفاء المنتهي:</b> خانة بجانب الترتيب تخفي البطاقات المنتهية من العرض.</li>
@@ -3657,7 +3657,10 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       <li>لا نتحمّل مسؤولية محتوى أو سياسات المواقع الخارجية، واستخدامك لها على مسؤوليتك.</li>
     </ul>
   </div>
-<button type="button" id="navFloat" title="تنقل" style="position:fixed;bottom:18px;inset-inline-end:14px;z-index:900;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:20px;font-weight:900;cursor:pointer;box-shadow:0 4px 16px rgba(0,0,0,.18);transition:opacity .3s">↓</button>
+<div id="navFloat" style="position:fixed;bottom:16px;inset-inline-end:12px;z-index:900;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:999px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.14);opacity:.92">
+<button type="button" id="goTop" title="إلى القمة" style="width:34px;height:30px;border:none;border-bottom:1px solid var(--line);background:transparent;color:var(--muted);font-size:14px;font-weight:900;cursor:pointer;padding:0">↑</button>
+<button type="button" id="goBottom" title="إلى آخر الصفحة" style="width:34px;height:30px;border:none;background:transparent;color:var(--muted);font-size:14px;font-weight:900;cursor:pointer;padding:0">↓</button>
+</div>
 <footer class="site-author">
     <p>إعداد وتنسيق: <a class="telegram" href="https://t.me/Abdulluh_X" target="_blank" rel="noopener noreferrer">عبدالله <span class="tg-handle">@Abdulluh_X</span></a> — للتواصل والجديد</p>
     <p class="dua">هذه الصفحة مجانية، ولا تنسونا من صالح دعواتكم 🤍</p>
@@ -3912,13 +3915,8 @@ html[data-theme="dark"] .cd{color:#fbbf24}
    setTimeout(function(){ clearInterval(iv); el.style.boxShadow=''; },7000); }
   window.addEventListener('hashchange',glow); setTimeout(glow,350); })();
 
- var navF=document.getElementById('navFloat');
- function navUpdate(){ var y=window.scrollY, max=document.body.scrollHeight-window.innerHeight;
-   if(y<300){ navF.textContent='↓'; navF.style.opacity='1'; navF.style.pointerEvents='auto'; navF.dataset.go='bottom'; }
-   else if(y>max-300){ navF.textContent='↑'; navF.style.opacity='1'; navF.style.pointerEvents='auto'; navF.dataset.go='top'; }
-   else { navF.style.opacity='0'; navF.style.pointerEvents='none'; } }
- window.addEventListener('scroll',navUpdate,{passive:true}); navUpdate();
- navF.addEventListener('click',function(){ window.scrollTo({top:navF.dataset.go==='top'?0:document.body.scrollHeight,behavior:'smooth'}); });
+ document.getElementById('goTop').addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+ document.getElementById('goBottom').addEventListener('click',function(){ window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'}); });
 
 })();
 </script>
