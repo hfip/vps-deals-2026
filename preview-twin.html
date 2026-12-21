@@ -3958,13 +3958,16 @@ html[data-theme="dark"] .cd{color:#fbbf24}
  var cmpSel=[];
  var cmpBar=document.createElement('div');
  cmpBar.style.cssText='position:fixed;bottom:16px;inset-inline-start:12px;z-index:901;display:none;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 10px;box-shadow:0 3px 12px rgba(0,0,0,.14);font-weight:800;font-size:13px';
- cmpBar.innerHTML='<span id="cmpN"></span><button type="button" id="cmpGo" style="border:none;background:#0f766e;color:#fff;border-radius:999px;padding:7px 14px;font-weight:800;cursor:pointer;font-family:inherit">قارن</button>';
+ cmpBar.innerHTML='<span id="cmpN"></span><button type="button" id="cmpClear" title="إلغاء المقارنة" style="border:none;background:transparent;color:var(--muted);font-size:15px;font-weight:900;cursor:pointer;padding:4px 6px">✕</button><button type="button" id="cmpGo" style="border:none;background:#0f766e;color:#fff;border-radius:999px;padding:7px 14px;font-weight:800;cursor:pointer;font-family:inherit">قارن</button>';
  document.body.appendChild(cmpBar);
  function toggleCompare(c,btn){ var i=cmpSel.indexOf(c.id);
    if(i>-1){ cmpSel.splice(i,1); btn.style.background='var(--card)'; }
    else{ if(cmpSel.length>=3){ toastR('الحد الأقصى 3 عروض للمقارنة'); return; } cmpSel.push(c.id); btn.style.background='#ccfbf1'; }
    cmpBar.style.display=cmpSel.length?'flex':'none';
    document.getElementById('cmpN').textContent='⚖️ '+cmpSel.length+' للمقارنة'; }
+ document.getElementById('cmpClear').addEventListener('click',function(){
+   cmpSel=[]; cmpBar.style.display='none';
+   document.querySelectorAll('[title="قارن"]').forEach(function(b){ b.style.background='var(--card)'; }); });
  document.getElementById('cmpGo').addEventListener('click',function(){
    if(cmpSel.length<2){ toastR('اختر عرضين على الأقل'); return; }
    var rows=[['المزوّد',function(c){return c.dataset.name;}],
