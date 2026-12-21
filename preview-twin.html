@@ -3639,6 +3639,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 <li><b>علامة التوثيق بجانب اسم المزوّد:</b> الدائرة الخضراء <svg viewBox="0 0 24 24" width="15" height="15" style="vertical-align:-2px" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#16a34a"/><path d="M7 12.5l3.2 3.2L17 9" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg> تعني تحققنا من السعر هذا الأسبوع، واضغطها لعرض تاريخ التحقق.</li>
 <li><b>زر 📅 بجانب عدّاد الانتهاء:</b> يضيف تذكيرًا لتقويم جوالك قبل انتهاء العرض.</li>
 <li><b>سجل السعر:</b> يبين سعر هذا الأسبوع، ومع كل تحديث جمعة يتراكم ويظهر تغيّر السعر.</li>
+<li><b>⭐ مفضلة و⚖️ مقارنة:</b> النجمة أسفل البطاقة تحفظ العرض بمتصفحك، و⚖️ تختار حتى 3 عروض لجدول مقارنة. وفلتر الرام يعرض الحجم المختار فأكثر.</li>
 <li><b>تصنيف المجانيات:</b> الشارة أعلى كل بطاقة مجانية تبين نوعها، مثل VPS حقيقي أو تطبيقات أو بيئة تطوير أو بوتات وألعاب.</li>
 <li style="color:#dc2626"><b>الأسعار بالريال تقديرية</b> بسعر الصرف المعلن أعلى الصفحة، والمبلغ النهائي حسب عملة المزوّد والضرائب.</li>
 </ul></div>
@@ -3923,20 +3924,20 @@ html[data-theme="dark"] .cd{color:#fbbf24}
  var ramSel=0;
  var ramRow=document.createElement('div'); ramRow.className='chips'; ramRow.style.marginTop='8px';
  ramRow.innerHTML=[0,1,2,4,8].map(function(r){
-   return '<button class="chip'+(r===0?' on':'')+'" data-ram="'+r+'">'+(r===0?'كل الرام':'🧠 '+r+'GB'+(r===8?'+':''))+'</button>';}).join('');
+   return '<button class="chip'+(r===0?' on':'')+'" data-ram="'+r+'">'+(r===0?'كل الرام':'🧠 '+r+'GB فأكثر')+'</button>';}).join('');
  document.getElementById('chips').after(ramRow);
  ramRow.addEventListener('click',function(e){ var b=e.target.closest('[data-ram]'); if(!b) return;
    ramSel=parseFloat(b.dataset.ram);
    ramRow.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===b);});
    cards.forEach(function(c){ var r=parseFloat(c.dataset.ram||0);
-     var ok=!ramSel||(ramSel===8?r>=8:r===ramSel);
+     var ok=!ramSel||r>=ramSel;
      c.dataset.ramhide=ok?'':'1'; c.style.display=ok?'':'none'; }); });
  // favorites
  var favs=[]; try{ favs=JSON.parse(localStorage.getItem('vpsFavs')||'[]'); }catch(e){}
  var favChip=document.createElement('button'); favChip.className='chip'; favChip.textContent='⭐ مفضلة';
- document.getElementById('chips').appendChild(favChip);
+ document.getElementById('chips').after(favChip); favChip.style.marginTop='8px';
  var favOnly=false;
- favChip.addEventListener('click',function(){ favOnly=!favOnly; favChip.classList.toggle('on',favOnly);
+ favChip.addEventListener('click',function(e){ e.stopPropagation(); favOnly=!favOnly; favChip.classList.toggle('on',favOnly);
    cards.forEach(function(c){ c.style.display=(!favOnly||favs.indexOf(c.id)>-1)?'':'none'; }); });
  cards.forEach(function(c){
    var foot=c.querySelector('.oFoot'); if(!foot) return;
@@ -3970,7 +3971,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
      ['الرام',function(c){return (c.dataset.ram||'—')+'GB';}],
      ['المعادل الشهري',function(c){return '$'+parseFloat(c.dataset.monthly).toFixed(2);}],
      ['سعر كل 1GB',function(c){var r=parseFloat(c.dataset.ram||0);return r?'$'+(parseFloat(c.dataset.monthly)/r).toFixed(2):'—';}],
-     ['التجديد',function(c){var t=c.querySelector('.renew');return t?t.textContent.trim()||'—':'—';}]];
+     ['التجديد',function(c){var t=c.querySelector('.renewWarn');return t?(t.dataset.full||'—'):'—';}]];
    var html='<div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;font-size:14px">';
    rows.forEach(function(r){ html+='<tr><td style="padding:8px;font-weight:800;border-bottom:1px solid var(--line)">'+r[0]+'</td>'
      +cmpSel.map(function(id){ var c=document.getElementById(id);
@@ -3990,7 +3991,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
        var va=ra?parseFloat(a.dataset.monthly)/ra:1e9, vb=rb?parseFloat(b.dataset.monthly)/rb:1e9;
        return va-vb; }).forEach(function(c){ g.appendChild(c); }); }); });
  // discount badge: first-year vs renewal where renewal price known
- cards.forEach(function(c){ var t=c.querySelector('.renew'); if(!t) return;
+ cards.forEach(function(c){ var t=c.querySelector('.renewWarn'); if(!t) return;
    var full=t.dataset.full||t.textContent;
    var m=full.match(/\$\s?([\d.]+)\s*\/(شهر|سنة)/); if(!m) return;
    var renew=parseFloat(m[1])/(m[2]==='سنة'?12:1), monthly=parseFloat(c.dataset.monthly);
