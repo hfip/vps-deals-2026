@@ -3920,15 +3920,15 @@ html[data-theme="dark"] .cd{color:#fbbf24}
  document.getElementById('goTop').addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
  document.getElementById('goBottom').addEventListener('click',function(){ window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'}); });
 
- // RAM filter chips
+ // RAM filter as select beside sort
  var ramSel=0;
- var ramRow=document.createElement('div'); ramRow.className='chips'; ramRow.style.marginTop='8px';
- ramRow.innerHTML=[0,1,2,4,8].map(function(r){
-   return '<button class="chip'+(r===0?' on':'')+'" data-ram="'+r+'">'+(r===0?'كل الرام':'🧠 '+r+'GB فأكثر')+'</button>';}).join('');
- document.getElementById('chips').after(ramRow);
- ramRow.addEventListener('click',function(e){ var b=e.target.closest('[data-ram]'); if(!b) return;
-   ramSel=parseFloat(b.dataset.ram);
-   ramRow.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===b);});
+ var ramLab=document.createElement('label'); ramLab.className='selWrap';
+ ramLab.innerHTML='الرام <select id="ramSel"><option value="0">الكل</option>'
+   +[1,2,4,8].map(function(r){return '<option value="'+r+'">'+r+'GB فأكثر</option>';}).join('')+'</select>';
+ var sortWrap=document.getElementById('sort').closest('.selWrap');
+ sortWrap.parentNode.insertBefore(ramLab,sortWrap.nextSibling);
+ ramLab.querySelector('select').addEventListener('change',function(){
+   ramSel=parseFloat(this.value);
    cards.forEach(function(c){ var r=parseFloat(c.dataset.ram||0);
      var ok=!ramSel||r>=ramSel;
      c.dataset.ramhide=ok?'':'1'; c.style.display=ok?'':'none'; }); });
