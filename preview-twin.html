@@ -4036,6 +4036,23 @@ html[data-theme="dark"] .cd{color:#fbbf24}
  ['input','change','click'].forEach(function(ev){
    document.querySelector('.filters').addEventListener(ev,function(){ setTimeout(applyAll,0); }); });
 
+ // waves effect on favorite press
+ var waveStyle=document.createElement('style');
+ waveStyle.textContent='@keyframes favWave{0%{transform:scale(.4);opacity:.85}100%{transform:scale(2.6);opacity:0}}'
+  +'@keyframes favPop{0%{transform:scale(1)}40%{transform:scale(1.45) rotate(18deg)}100%{transform:scale(1)}}'
+  +'.favWaveRing{position:absolute;inset:0;border-radius:50%;border:3px solid #f59e0b;pointer-events:none;animation:favWave .65s ease-out forwards}';
+ document.head.appendChild(waveStyle);
+ document.querySelectorAll('[title="مفضلة"]').forEach(function(star){
+   star.style.position='relative'; star.style.overflow='visible';
+   star.addEventListener('click',function(){
+     if(star.textContent.indexOf('⭐')<0) return;
+     star.style.animation='none'; void star.offsetWidth; star.style.animation='favPop .45s ease';
+     [0,140,280].forEach(function(delay){
+       var ring=document.createElement('span'); ring.className='favWaveRing';
+       ring.style.animationDelay=delay+'ms'; star.appendChild(ring);
+       setTimeout(function(){ ring.remove(); },1000+delay); });
+   }); });
+
 })();
 </script>
 <script>
