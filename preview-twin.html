@@ -4036,23 +4036,26 @@ html[data-theme="dark"] .cd{color:#fbbf24}
  ['input','change','click'].forEach(function(ev){
    document.querySelector('.filters').addEventListener(ev,function(){ setTimeout(applyAll,0); }); });
 
- // waves effect on favorite press
+ // distortion wave across whole card from favorite star
  var waveStyle=document.createElement('style');
- waveStyle.textContent='@keyframes favWave{0%{transform:scale(.4);opacity:.85}100%{transform:scale(2.6);opacity:0}}'
+ waveStyle.textContent='@keyframes cardWave{0%{clip-path:circle(0% at var(--wx) var(--wy));opacity:.95}70%{opacity:.75}100%{clip-path:circle(150% at var(--wx) var(--wy));opacity:0}}'
   +'@keyframes favPop{0%{transform:scale(1)}40%{transform:scale(1.45) rotate(18deg)}100%{transform:scale(1)}}'
-  +'.favWaveRing{position:absolute;inset:0;border-radius:50%;border:3px solid #f59e0b;pointer-events:none;animation:favWave .65s ease-out forwards}';
+  +'.cardWave{position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:8;'
+  +'background:radial-gradient(circle at var(--wx) var(--wy),rgba(255,255,255,.95),rgba(245,158,11,.85) 22%,rgba(236,72,153,.75) 45%,rgba(59,130,246,.7) 68%,rgba(16,185,129,.65) 88%,transparent 100%);'
+  +'mix-blend-mode:screen;animation:cardWave 1.15s cubic-bezier(.22,.8,.3,1) forwards}';
  document.head.appendChild(waveStyle);
  document.querySelectorAll('[title="مفضلة"]').forEach(function(star){
-   star.style.position='relative'; star.style.overflow='visible';
    star.addEventListener('click',function(){
      if(star.textContent.indexOf('⭐')<0) return;
+     var card=star.closest('article.offer'); if(!card) return;
      star.style.animation='none'; void star.offsetWidth; star.style.animation='favPop .45s ease';
-     [0,140,280].forEach(function(delay){
-       var ring=document.createElement('span'); ring.className='favWaveRing';
-       ring.style.animationDelay=delay+'ms'; star.appendChild(ring);
-       setTimeout(function(){ ring.remove(); },1000+delay); });
+     var cr=card.getBoundingClientRect(), sr=star.getBoundingClientRect();
+     var wave=document.createElement('div'); wave.className='cardWave';
+     wave.style.setProperty('--wx',((sr.left+sr.width/2-cr.left)/cr.width*100)+'%');
+     wave.style.setProperty('--wy',((sr.top+sr.height/2-cr.top)/cr.height*100)+'%');
+     card.appendChild(wave);
+     setTimeout(function(){ wave.remove(); },1250);
    }); });
-
 })();
 </script>
 <script>
