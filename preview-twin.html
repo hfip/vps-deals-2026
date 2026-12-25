@@ -4251,8 +4251,9 @@ html[data-theme="dark"] .cd{color:#fbbf24}
    var cnt=document.getElementById('count');
    if(cnt) cnt.innerHTML='يظهر <b>'+shown+'</b> من 135';
    document.querySelectorAll('.sec').forEach(function(sec){
-     var any=[].slice.call(sec.querySelectorAll('.offer')).some(function(c){return c.style.display!=='none';});
-     sec.style.display=any?'':'none'; });
+     var vis=[].slice.call(sec.querySelectorAll('.offer')).filter(function(c){return c.style.display!=='none';});
+     sec.style.display=vis.length?'':'none';
+     var sc=sec.querySelector('.secCount'); if(sc) sc.textContent=vis.length; });
    var sortEl2=document.getElementById('sort');
    if(sortEl2&&sortEl2.value==='pergb'){
      document.querySelectorAll('.grid').forEach(function(g){
@@ -4263,6 +4264,10 @@ html[data-theme="dark"] .cd{color:#fbbf24}
  }
  ['input','change','click'].forEach(function(ev){
    document.querySelector('.filters').addEventListener(ev,function(){ setTimeout(applyAll,0); }); });
+ var allChip=document.querySelector('#chips .chip[data-cat="all"]');
+ if(allChip) allChip.addEventListener('click',function(){
+   if(favOnly){ favOnly=false; favChip.classList.remove('on'); } });
+ applyAll();
 
  // distortion wave across whole card from favorite star
  var waveStyle=document.createElement('style');
