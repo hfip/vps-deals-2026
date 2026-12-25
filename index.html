@@ -273,7 +273,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
 
   <div class="notice">
     <div class="ni">⏳</div>
-    <div><b>ينتهي قريبًا: </b><span>عروض VPSNerds السنوية حتى 2 يناير 2027 — متبقٍ <span class="cd" data-until="2027-01-02T23:59:59+03:00"><b>—</b></span></span></div>
+    <div><b>ينتهي قريبًا: </b><span>عروض PomeloHost وHostishere وEpiture وLiveTerminal حتى 31 ديسمبر 2026 — متبقٍ <span class="cd" data-until="2026-12-31T23:59:59+03:00"><b>—</b></span></span></div>
   </div>
 
   <div class="hero">
@@ -305,7 +305,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       <button class="chip" data-cat="monthly" aria-pressed="false">شهرية <span class="c">69</span></button>
       <button class="chip" data-cat="official" aria-pressed="false">🏷️ أسعار رسمية <span class="c">4</span></button>
       <button class="chip" data-cat="free" aria-pressed="false">🆓 مجانية <span class="c">29</span></button>
-      <button class="chip" data-cat="soon" aria-pressed="false">⏳ ينتهي قريبًا <span class="c">10</span></button>
+      <button class="chip" data-cat="soon" aria-pressed="false">⏳ ينتهي قريبًا <span class="c">11</span></button>
       <button class="chip" data-cat="fixed" aria-pressed="false">🔄 تجديد ثابت <span class="c">18</span></button>
       <button class="chip" data-cat="ver" aria-pressed="false">✔ متحقق <span class="c">135</span></button>
       <button class="chip" data-cat="eu" aria-pressed="false">يورو €</button>
@@ -328,7 +328,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
     <section class="sec" id="sec-best" data-sec="best">
       <div class="sectionTitle"><h3>🏆 أفضل قيمة هذا الأسبوع</h3><span class="secCount">4</span></div>
       <div class="grid">
-      <article id="offer-vpsnerds-cloud-geek" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver fixed us" data-disc="0" data-monthly="2.5" data-ram="8.0" data-new="0">
+      <article id="best-offer-vpsnerds-cloud-geek" class="offer card" data-name="VPSNerds" data-tags="paid annual soon ver fixed us" data-disc="0" data-monthly="2.5" data-ram="8.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">V</div>
@@ -353,7 +353,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 25 ديسمبر</span>
           <a class="dealBtn" href="https://vpsnerds.com/christmas-specials" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-servitro-virtual-1" class="offer card" data-name="Servitro" data-tags="paid annual ver us" data-disc="0" data-monthly="1.667" data-ram="4.0" data-new="0">
+      </article><article id="best-offer-servitro-virtual-1" class="offer card" data-name="Servitro" data-tags="paid annual ver us" data-disc="0" data-monthly="1.667" data-ram="4.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#be123c,#fb7185)">S</div>
@@ -378,7 +378,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 25 ديسمبر</span>
           <a class="dealBtn" href="https://my.servitro.com/store/virtual-servers/usd1-server" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-tencent-cloud-lighthouse-2c2g" class="offer card" data-name="Tencent Cloud" data-tags="paid annual ver us" data-disc="0" data-monthly="0.84" data-ram="2.0" data-new="0">
+      </article><article id="best-offer-tencent-cloud-lighthouse-2c2g" class="offer card" data-name="Tencent Cloud" data-tags="paid annual ver us" data-disc="0" data-monthly="0.84" data-ram="2.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#0f766e,#14b8a6)">TC</div>
@@ -403,7 +403,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
           <span class="verif">✔ تحقق 25 ديسمبر</span>
           <a class="dealBtn" href="https://www.tencentcloud.com/act/pro/lighthouse" target="_blank" rel="noopener nofollow">اشترك ←</a>
         </div>
-      </article><article id="offer-contabo-cloud-vps-12" class="offer card" data-name="Contabo" data-tags="paid monthly ver eu" data-disc="0" data-monthly="22.0" data-ram="48.0" data-new="0">
+      </article><article id="best-offer-contabo-cloud-vps-12" class="offer card" data-name="Contabo" data-tags="paid monthly ver eu" data-disc="0" data-monthly="22.0" data-ram="48.0" data-new="0">
         
         <div class="oHead">
           <div class="oIcon" style="background:linear-gradient(135deg,#b45309,#f59e0b)">C</div>
@@ -4098,7 +4098,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
     var curRam=parseFloat(cur.dataset.ram||0);
     var seenId={};
     var cands=cards.filter(function(c){ if(seenId[c.id])return false; seenId[c.id]=1;
-      return c!==cur&&c.dataset.name!==cur.dataset.name&&(c.dataset.tags||'').indexOf('paid')>-1&&parseFloat(c.dataset.ram||0)>=curRam&&parseFloat(c.dataset.monthly)<parseFloat(cur.dataset.monthly);})
+      return c!==cur&&c.dataset.name!==cur.dataset.name&&(c.dataset.tags||'').indexOf('paid')>-1&&c.textContent.indexOf('IPv6 فقط')<0&&parseFloat(c.dataset.ram||0)>=curRam&&parseFloat(c.dataset.monthly)<parseFloat(cur.dataset.monthly);})
       .sort(function(a,b){return parseFloat(a.dataset.monthly)-parseFloat(b.dataset.monthly);});
     if(!cands.length){ out.textContent='ما لقينا بديلًا أرخص بنفس الرام — عرضك الحالي قوي.'; return; }
     function line(label,c){ if(!c) return '';
@@ -4112,7 +4112,7 @@ html[data-theme="dark"] .cd{color:#fbbf24}
       +(fixedC&&fixedC!==cands[0]?'<br>'+line('🔄 أرخص بتجديد ثابت',fixedC):'');
   }); }
  function cardSar(id){ var c=document.getElementById(id); if(!c) return 0;
-   var m=sar(c).match(/[\d,.]+/); return m?parseFloat(m[0].replace(',','')):0; }
+   var m=sar(c).match(/([\d,.]+)\s*ر\.س/); return m?parseFloat(m[1].replace(',','')):0; }
  document.querySelectorAll('.bundle .tot').forEach(function(t){
    var sum=0; (t.dataset.cards||'').split(',').forEach(function(id){ sum+=cardSar(id); });
    if(sum) t.textContent='≈ '+Math.round(sum)+' ر.س / سنة'; });
@@ -4168,17 +4168,16 @@ html[data-theme="dark"] .cd{color:#fbbf24}
  var favChip=document.createElement('button'); favChip.className='chip'; favChip.textContent='⭐ مفضلة';
  document.getElementById('chips').after(favChip); favChip.style.marginTop='8px';
  var favOnly=false;
- favChip.addEventListener('click',function(e){ e.stopPropagation(); favOnly=!favOnly; favChip.classList.toggle('on',favOnly);
-   cards.forEach(function(c){ c.style.display=(!favOnly||favs.indexOf(c.id)>-1)?'':'none'; }); });
+ favChip.addEventListener('click',function(e){ e.stopPropagation(); favOnly=!favOnly; favChip.classList.toggle('on',favOnly); applyAll(); });
  cards.forEach(function(c){
    var foot=c.querySelector('.oFoot'); if(!foot) return;
    var star=document.createElement('button'); star.type='button'; star.title='مفضلة';
    star.style.cssText='border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 10px;cursor:pointer;font-size:15px';
-   function paint(){ star.textContent=favs.indexOf(c.id)>-1?'⭐':'☆'; } paint();
-   star.addEventListener('click',function(){ var i=favs.indexOf(c.id);
-     if(i>-1) favs.splice(i,1); else favs.push(c.id);
+   function paint(){ star.textContent=favs.indexOf(c.id.replace(/^best-/,''))>-1?'⭐':'☆'; } paint();
+   star.addEventListener('click',function(){ var i=favs.indexOf(c.id.replace(/^best-/,''));
+     if(i>-1) favs.splice(i,1); else favs.push(c.id.replace(/^best-/,''));
      try{ localStorage.setItem('vpsFavs',JSON.stringify(favs)); }catch(e){}
-     document.querySelectorAll('article.offer').forEach(function(x){ if(x.id===c.id){ var b=x.querySelector('[title="مفضلة"]'); if(b) b.textContent=favs.indexOf(c.id)>-1?'⭐':'☆'; } }); });
+     document.querySelectorAll('article.offer').forEach(function(x){ if(x.id.replace(/^best-/,'')===c.id.replace(/^best-/,'')){ var b=x.querySelector('[title="مفضلة"]'); if(b) b.textContent=favs.indexOf(c.id.replace(/^best-/,''))>-1?'⭐':'☆'; } }); });
    foot.insertBefore(star,foot.firstChild);
    var cmp=document.createElement('button'); cmp.type='button'; cmp.title='قارن'; cmp.textContent='⚖️';
    cmp.style.cssText='border:1px solid var(--line);background:var(--card);border-radius:10px;padding:6px 10px;cursor:pointer;font-size:15px';
@@ -4191,9 +4190,9 @@ html[data-theme="dark"] .cd{color:#fbbf24}
  cmpBar.style.cssText='position:fixed;bottom:16px;inset-inline-start:12px;z-index:901;display:none;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 10px;box-shadow:0 3px 12px rgba(0,0,0,.14);font-weight:800;font-size:13px';
  cmpBar.innerHTML='<span id="cmpN"></span><button type="button" id="cmpClear" title="إلغاء المقارنة" style="border:none;background:transparent;color:var(--muted);font-size:15px;font-weight:900;cursor:pointer;padding:4px 6px">✕</button><button type="button" id="cmpGo" style="border:none;background:#0f766e;color:#fff;border-radius:999px;padding:7px 14px;font-weight:800;cursor:pointer;font-family:inherit">قارن</button>';
  document.body.appendChild(cmpBar);
- function toggleCompare(c,btn){ var i=cmpSel.indexOf(c.id);
+ function toggleCompare(c,btn){ var i=cmpSel.indexOf(c.id.replace(/^best-/,''));
    if(i>-1){ cmpSel.splice(i,1); }
-   else{ if(cmpSel.length>=3){ toastR('الحد الأقصى 3 عروض للمقارنة'); return; } cmpSel.push(c.id); } document.querySelectorAll('article.offer').forEach(function(x){ if(x.id===c.id){ var b=x.querySelector('[title="قارن"]'); if(b) b.style.background=cmpSel.indexOf(c.id)>-1?'#ccfbf1':'var(--card)'; } });
+   else{ if(cmpSel.length>=3){ toastR('الحد الأقصى 3 عروض للمقارنة'); return; } cmpSel.push(c.id.replace(/^best-/,'')); } document.querySelectorAll('article.offer').forEach(function(x){ if(x.id.replace(/^best-/,'')===c.id.replace(/^best-/,'')){ var b=x.querySelector('[title="قارن"]'); if(b) b.style.background=cmpSel.indexOf(c.id.replace(/^best-/,''))>-1?'#ccfbf1':'var(--card)'; } });
    cmpBar.style.display=cmpSel.length?'flex':'none';
    document.getElementById('cmpN').textContent='⚖️ '+cmpSel.length+' للمقارنة'; }
  document.getElementById('cmpClear').addEventListener('click',function(){
@@ -4246,10 +4245,10 @@ html[data-theme="dark"] .cd{color:#fbbf24}
      if(q&&c.textContent.toLowerCase().indexOf(q)<0) ok=false;
      if(wantBb&&bb(c).indexOf(wantBb)<0) ok=false;
      if(ramSel&&parseFloat(c.dataset.ram||0)<ramSel) ok=false;
-     if(favOnly&&favs.indexOf(c.id)<0) ok=false;
+     if(favOnly&&favs.indexOf(c.id.replace(/^best-/,''))<0) ok=false;
      if(he&&he.checked&&c.classList.contains('is-expired')) ok=false;
      c.classList.toggle('hide',!ok); c.style.display=ok?'':'none';
-     if(ok&&!seen[c.id]){ seen[c.id]=1; shown++; }
+     var bid=c.id.replace(/^best-/,''); if(ok&&!seen[bid]){ seen[bid]=1; shown++; }
    });
    var cnt=document.getElementById('count');
    if(cnt) cnt.innerHTML='يظهر <b>'+shown+'</b> من 135';
